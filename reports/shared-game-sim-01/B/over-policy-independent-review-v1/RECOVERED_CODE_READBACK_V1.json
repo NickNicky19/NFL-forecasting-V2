@@ -1,0 +1,62 @@
+{
+  "id": "B-C-DEN-RECOVERED-CODE-READBACK-v1",
+  "UTC": "2026-11-28T19:18:22.318279+00:00",
+  "C_commit": "da04664cef34635aa1e8a9385f8707e09ec0667b",
+  "bodies": [
+    {
+      "path": "src/m3_reception_delivery.py",
+      "expected_bytes": 20831,
+      "actual_bytes": 20831,
+      "SHA256": "c393df58c6c6d84475c3f6b0076cf20c900b51cfa6cdf7fbe3f3a96df2a9c36f",
+      "expected_SHA256": "c393df58c6c6d84475c3f6b0076cf20c900b51cfa6cdf7fbe3f3a96df2a9c36f",
+      "state": "PASS_EXACT_BODY_REOPEN"
+    },
+    {
+      "path": "src/m3_reception_delivery_inputs.py",
+      "expected_bytes": 11138,
+      "actual_bytes": 11138,
+      "SHA256": "7639f621f434a23aa36553770957b895e70c63236a7f5746d0b9154b852a5155",
+      "expected_SHA256": "7639f621f434a23aa36553770957b895e70c63236a7f5746d0b9154b852a5155",
+      "state": "PASS_EXACT_BODY_REOPEN"
+    },
+    {
+      "path": "src/m3_reception_delivery_io.py",
+      "expected_bytes": 12328,
+      "actual_bytes": 12328,
+      "SHA256": "db06f999b9aafeddd312bb16ba85b2ca2d518669e8db023bb8b84b199bbc0434",
+      "expected_SHA256": "db06f999b9aafeddd312bb16ba85b2ca2d518669e8db023bb8b84b199bbc0434",
+      "state": "PASS_EXACT_BODY_REOPEN"
+    },
+    {
+      "path": "src/m3_reception_delivery_manual.py",
+      "expected_bytes": 19228,
+      "actual_bytes": 19228,
+      "SHA256": "761ac765a22724fee01546a1b7b699e6055dabeee1711e4043659ef55570a4d1",
+      "expected_SHA256": "761ac765a22724fee01546a1b7b699e6055dabeee1711e4043659ef55570a4d1",
+      "state": "PASS_EXACT_BODY_REOPEN"
+    },
+    {
+      "path": "src/m3_reception_delivery_window.py",
+      "expected_bytes": 17474,
+      "actual_bytes": 17474,
+      "SHA256": "cc75841c67edd28552ad50dfd4a704c5a2d7ee6850cb80f54236f819277cef86",
+      "expected_SHA256": "cc75841c67edd28552ad50dfd4a704c5a2d7ee6850cb80f54236f819277cef86",
+      "state": "PASS_EXACT_BODY_REOPEN"
+    },
+    {
+      "path": "tests/test_m3_reception_window_control.py",
+      "expected_bytes": 3655,
+      "actual_bytes": 3655,
+      "SHA256": "da4b00d7ea3809ba789f82c9afcb2e0b4c5e32ff6ce997b24f2fb6e9834c9119",
+      "expected_SHA256": "da4b00d7ea3809ba789f82c9afcb2e0b4c5e32ff6ce997b24f2fb6e9834c9119",
+      "state": "PASS_EXACT_BODY_REOPEN"
+    }
+  ],
+  "state": "PASS_SIX_CODE_BODIES_ONLY",
+  "scope": "Actual retrieved source/test bytes independently reopened. Not execution, raw source/design/model/fit restoration or current forecast parity.",
+  "W12_design": "624020bytes/hash34184745 is owner expected identity only; actual body not supplied/reopened here",
+  "DEN_PIT": "CLOSED_UNOPENED;zero fits/forecasts, no packet",
+  "HTTP_reads": 6,
+  "source_or_model_loading": 0,
+  "tests_executed": 0
+}

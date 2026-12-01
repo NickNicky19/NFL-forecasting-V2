@@ -47,6 +47,18 @@ class WeeklyTests(unittest.TestCase):
         del self.artifacts['origin-admission']
         r=w.assemble_cycle(self.freeze,self.roster,[self.row],self.artifacts,self.at)['records'][0]
         self.assertEqual(r['status'],'SHADOW_NATIVE_HORIZON_UNADMITTED')
+    def test_source_adapter_successor_needs_its_own_admission_binding(self):
+        self.row['adapter_SHA256']='synthetic-new-adapter'
+        self.artifacts['synthetic-new-adapter']={}
+        out=w.assemble_cycle(self.freeze,self.roster,[self.row],self.artifacts,self.at)
+        self.assertEqual(out['records'][0]['status'],'SHADOW_NATIVE_HORIZON_UNADMITTED')
+        self.artifacts['origin-admission']['payload']['compatible_adapter_SHA256']=['synthetic-new-adapter']
+        del self.artifacts['synthetic-new-adapter']
+        out=w.assemble_cycle(self.freeze,self.roster,[self.row],self.artifacts,self.at)
+        self.assertEqual(out['records'][0]['status'],'SHADOW_NATIVE_HORIZON_UNADMITTED')
+        self.artifacts['synthetic-new-adapter']={}
+        out=w.assemble_cycle(self.freeze,self.roster,[self.row],self.artifacts,self.at)
+        self.assertEqual(out['records'][0]['status'],'PENDING_SERVER_PROOF_COMMON_ORIGIN_CANDIDATE')
     def test_unregistered_fallback_stays_shadow(self):
         self.row.update(attribution='FALLBACK',fallback_procedure_id='invented')
         r=w.assemble_cycle(self.freeze,self.roster,[self.row],self.artifacts,self.at)['records'][0]

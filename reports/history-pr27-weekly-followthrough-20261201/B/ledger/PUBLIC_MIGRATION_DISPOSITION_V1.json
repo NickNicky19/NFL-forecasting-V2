@@ -1,0 +1,31 @@
+{
+  "migration_id": "B-LEGACY-LIFECYCLE-SPLIT-20261201-v1",
+  "source_SHA256": "dc5f35d4561c94f940d9e0a0de65f3019591a85dea07509baa9de0214a465bc6",
+  "source_bytes": 417296,
+  "source_lines": 636,
+  "execution_SHA256": "c4db632f1d08737e03c4554cebeec56e15b2ac66cc20779cbac09f0f08cee4a0",
+  "execution_bytes": 407015,
+  "execution_records": 616,
+  "lifecycle_SHA256": "bf57edb0afadb34093430a96c129bf11108b2d8f9f59baa93f6ed9eb82ca2e8b",
+  "lifecycle_bytes": 10281,
+  "lifecycle_records": 20,
+  "original_reconstruction": "BYTE_EXACT_PASS",
+  "invented_execution_ids": 0,
+  "validator_changed": false,
+  "state": "APPLIED_EXACT_SPLIT",
+  "UTC": "2026-12-01T21:24:04.275485+00:00",
+  "preservation_scope": "Owner-local exact snapshot plus original Git history; no offhost durability or public disclosure claim.",
+  "scope": "B owner-local applied migration and self-check; raw original/lifecycle ledger, allowlist and documentary locators retained privately. No historical execution identity inferred.",
+  "unchanged_guard_validation": {
+    "state": "PASS",
+    "JSON_files_parsed": 32231,
+    "grid_cells": 5408,
+    "request_index_items": 103,
+    "validator_SHA256": "5d41bdbe38a830c0e3a2a07885bc94e377c96c3ec723374183beae0becfd86e8"
+  },
+  "current_guard_block": "NONE_AFTER_EXACT_SPLIT; no weekly numerical authority or source readiness follows",
+  "record_mirrors": "12 lifecycle records already mirror REQUEST_EVENTS; keep20raw lines and original accounting once, not new runs or charges.",
+  "tool": "tools/migrate_execution_lifecycle_v1.py",
+  "tests": "tests/test_execution_lifecycle_migration.py",
+  "public_original_bodies": false
+}

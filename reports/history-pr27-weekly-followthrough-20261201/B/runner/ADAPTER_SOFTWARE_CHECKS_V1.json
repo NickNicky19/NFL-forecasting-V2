@@ -1,0 +1,43 @@
+{
+  "tests": 15,
+  "state": "PASS_SYNTHETIC_ONLY",
+  "CPU_seconds": 0.027496744000000004,
+  "controlled_wall_seconds": 0.027535859000636265,
+  "synthetic_test_peak_RSS_bytes": 16076800,
+  "id": "B-SAFE-EMPIRICAL-CURRENT-ADAPTER-CHECKS-v1",
+  "UTC": "2026-12-01T21:42:21.695318+00:00",
+  "adapter": {
+    "path": "nfl_v2/empirical_current_adapter.py",
+    "bytes": 19226,
+    "SHA256": "04ac4b96c08d4cd863b2572a4c7739decba60522cb8c2a09557f0b502c12a9ee"
+  },
+  "kernel": {
+    "path": "nfl_v2/empirical_benchmark.py",
+    "bytes": 24136,
+    "SHA256": "53ea90595bdc83a11289ef4daeec795b0bb320ce23b8c8ee8dddcdb6ca88d085",
+    "changed": false
+  },
+  "tests_path": "tests/test_empirical_current_adapter.py",
+  "new_NFL_fits": 0,
+  "new_NFL_forecasts": 0,
+  "new_source_GETs": 0,
+  "new_canonical_grades": 0,
+  "current_packet": "NO_PACKET",
+  "scientific_scope": "Software current-origin adapter/parity on synthetic observations only. No current source, query, model, approved private recipient or active numerical grant was supplied. No historical score/study rerun.",
+  "tests_scope": [
+    "Unchanged Series lower median, same-position and literal0 fallbacks",
+    "H-RECENT two-season window, strict7day/source-observed/source-available boundary",
+    "Knownzero vsNone, signedyards and event-time position",
+    "Duplicate/conflicting identities, explicit source/query namespace",
+    "Target/future-label mutation with full legitimate teammate/query context held fixed",
+    "SafeJSON state/input immutability, closed/unbound account and wrong source family rejection",
+    "Qualified query blocked_reason stays unavailable; no fallback fills an IR/stale/unavailable case"
+  ],
+  "preparation_limit": "Selected test process only; shell, earlier test invocations and authoring overhead incomplete. Prior measured test invocations0.033668602CPU and0.026574784CPU retained; two intermediate unittest invocations were not CPU metered.",
+  "failure_scope": "No failed scientific execution. No initial test failures; subsequent source/account/recipient/limit binding refinements were separately regression checked.",
+  "previous_final_meter_retained": {
+    "tests": 14,
+    "CPU_seconds": 0.027732246000000002,
+    "controlled_wall_seconds": 0.027828968999529025
+  }
+}

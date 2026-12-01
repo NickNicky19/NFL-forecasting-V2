@@ -30,7 +30,10 @@ def common_origin_admitted(freeze, reg, row, artifacts):
             and a.get('issue_deadline_UTC')==freeze['issue_deadline_UTC']
             and row.get('native_horizon_id')==reg.get('native_horizon_id')
             and row.get('native_horizon_id')in a.get('compatible_native_horizon_ids',[])
-            and row.get('conditioning_id')in a.get('compatible_conditioning_ids',[]))
+            and row.get('conditioning_id')in a.get('compatible_conditioning_ids',[])
+            and (not row.get('adapter_SHA256') or
+                 (row['adapter_SHA256'] in artifacts and
+                  row['adapter_SHA256'] in a.get('compatible_adapter_SHA256',[]))))
 def law_admitted(row, reg, artifacts):
     a=payload(artifacts,row.get('law_validator_receipt_SHA256'))
     return (a.get('schema')=='B_TYPED_LAW_CHECK_v1' and a.get('state')=='PASS'

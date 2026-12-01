@@ -1,0 +1,31 @@
+# B safe current-origin empirical adapter
+
+Implemented a current-capable adapter for **one already-frozen nominee**: `B-SIM01-42da71d8bb5df4f101`, reception yards, `H-RECENT`, `LOWER_MEDIAN_POINT`. It is prepared software, **not a current forecast, qualified source route or opened execution account**. The separately planned thirteen learned-fit attempts and other product families are not implemented by this zero-fit wrapper.
+
+[Exact adapter/kernel bindings](ADAPTER_BINDING_V1.json) · [Fifteen synthetic checks](ADAPTER_SOFTWARE_CHECKS_V1.json) · [Runnable adapter](../../../../nfl_v2/empirical_current_adapter.py).
+
+The original `empirical_benchmark.Series` bytes and formula are unchanged: use the earlier eligible own-history lower median; otherwise the same-position lower median; otherwise literal zero with explicit fallback. The window is 2025–2026 for a 2026 query. No optimizer, numerical learner fit, model search, seed, feature or selection policy was added. Signed yards and explicit zeros remain valid; unknown values are excluded rather than filled.
+
+The new source interface is separately versioned. Its qualified observation view must be bound to the original NFLverse basic weekly-statistics and games family, actual 2025/2026 statistics and schedule hashes, stable event-time identities/positions and qualified participation. Source/query namespaces must match explicitly; the adapter does not guess GSIS, Sleeper or ESPN mappings. A current-roster proxy is not accepted as historical position evidence. Website/Sleeper values cannot be substituted for missing NFLverse inputs. Actual source admission and its upstream identity/clock/rights validation remain the supplier's responsibility; a typed declaration is not independent proof of those facts.
+
+Future consumption applies the **maximum** of the original kickoff-plus-seven-days gate, real source availability and real observation time, strictly before the frozen cutoff. Target-game and future labels are filtered before their values are accessed. The mutation test kept legitimate teammate/query context, identities, order and denominators fixed while changing prohibited values; consumed design and predictions were unchanged. These are synthetic boundary checks, not a newly executed NFL-data leakage test or authentic historical-vintage claim.
+
+The CLI requires actual hash-bound account, source-admission, source-view, roster and expected-case freeze bodies. The account must bind this controlling V2 task, candidate, source family/contract, namespace, source/query/roster/adapter/kernel hashes, actual execution window, CPU/wall remainder and the private recipient path hash. Source admission must bind the exact code and source bodies plus validator/rights/retention references. It cannot be launched before the frozen cutoff or after the issuance deadline. The account gate validates supplied declarations mechanically; it **does not create or independently authenticate user approval**. The real opened account and approved source/retention route are currently absent.
+
+The computational kernel uses one ordinary Python worker/thread and safe JSON only. It does not load pickle or execute a historical W8 worker. It honors the actual narrower declared memory/storage limits, within B's requested maximum 75 CPU / 510 controlled-wall seconds with 20 CPU / 120 wall reserve, 2 GiB RSS, 32 MiB total inputs, 64 MiB retained and 256 MiB peak private footprint. The existing outer owner controller still must meter preparation, failed commands and cumulative charges. Exclusive attempt/output paths prevent silently overwriting a completed attempt; no cap or budget is renewed here.
+
+The output is a safe empirical state, original typed values and self-check receipt. It is deliberately **not issued** and has no server-proof, independent-review or release claim. All expected cases for other nominees are retained as unavailable. The existing `weekly_producer assemble` stage, actual publisher/source/catalog admission, genuine immutable persistence and C's independent review remain required. Fallback aliases require admission under the existing frozen rule; this wrapper does not silently whitelist them or change the roster. The new adapter hash must be admitted alongside the unchanged kernel before any common-origin claim.
+
+Fifteen synthetic parity/boundary tests passed, with no NFL source reads, fits, predictions or grades. The final measured test process used 0.027496744 CPU / 0.027535859 controlled-wall seconds; a preceding run observed 16,076,800 bytes peak RSS on synthetic data. Earlier measured test runs used 0.033668602 and 0.026574784 CPU seconds; two intermediate runs and preparation overhead were not fully metered. These fixtures add no NFL evidence and do not reproduce a private fit.
+
+Invocation after genuine bindings exist:
+
+```sh
+python -m nfl_v2.empirical_current_adapter --history ADMITTED_HISTORY.json --history-sha256 ACTUAL_HASH --source-admission ACTUAL_ADMISSION.json --source-admission-sha256 ACTUAL_HASH --freeze ACTUAL_EXPECTED_FREEZE.json --freeze-sha256 ACTUAL_HASH --roster FROZEN_ROSTER.json --roster-sha256 ACTUAL_HASH --account ACTUAL_OPEN_ACCOUNT.json --account-sha256 ACTUAL_HASH --private-output APPROVED_PRIVATE_ATTEMPT
+```
+
+The uppercase arguments are missing bindings, not supplied artifacts or permission to fabricate them. No new collector, scheduler, recurring grant or future chat attendance is promised. A source/interface successor requires C/Website's actual compatibility decision; output-preserving kernel parity does not itself qualify direction, probabilities, Top Picks or a primary release.
+
+Upstream blocked queries retain their unavailable reason and receive no fallback value. The expected-case freeze must carry a genuine earlier recorded clock, and source/recipient/authority receipts remain externally verified prerequisites.
+
+The source interface has an explicit successor version and exact execution-recipe ID, while retaining its parent method lineage. The existing export admission now requires the actual new adapter hash in the C/Website receipt; a prior native-horizon admission cannot silently qualify the changed wrapper. This changes no original forecast or frozen roster. Forty final targeted tests passed across the new runner, export and migration guards.

@@ -1,0 +1,333 @@
+{
+  "id": "B-FOCUSED-C-PUBLIC-SUMMARY-REVIEW-20261201-v1",
+  "UTC": "2026-12-01T18:58:53.702079+00:00",
+  "scope": "NEW_PUBLIC_SUMMARY_ARITHMETIC_AND_STATIC_SOURCE_ONLY_NOT_RAW_ROW_LIST_VERIFICATION",
+  "state": "PASS_SCOPED_SUMMARY_ARITHMETIC_RAW_AND_MEMBERSHIP_UNKNOWN",
+  "C_commit": "53e001c7f74035be475b8b48e4dc5d5edc8047d0",
+  "input_body": {
+    "path": "reports/shared-game-sim-01/focused-over-policy-v1/COMPARISON.json.gz",
+    "bytes": 207641,
+    "SHA256": "8b23b757749339222eaf8671fe9168eadf0f886dbcea1a0433e7e5a1db1dc886",
+    "decoded_bytes": 5868771
+  },
+  "assertions": 85676,
+  "policy_periods": 1274,
+  "paired_own_list_summaries": 2352,
+  "strata_summaries": 840,
+  "private_raw_rows_checked": 0,
+  "actual_selection_lists_checked": 0,
+  "interesting_own_records": [
+    {
+      "abstained": 68,
+      "available": 90,
+      "cap_excluded": 0,
+      "capacity": 1.0,
+      "category": "pass_td",
+      "coverage_available": 0.24444444444444444,
+      "coverage_full": 0.14864864864864866,
+      "decided": 16,
+      "direction_tie_or_missing": 0,
+      "eligible": 148,
+      "games_board": 74,
+      "games_decided": 13,
+      "games_selected": 19,
+      "losses": 2,
+      "method": "B::B-SIM-pass_td-D2_LEAF::PRIMARY",
+      "policy": "OVER_ALL",
+      "pushes": 0,
+      "rate": 0.875,
+      "selected": 22,
+      "selected_fallback": 0,
+      "selected_native": 22,
+      "selected_unattributed": 0,
+      "unavailable": 58,
+      "unavailable_reasons": {
+        "MISSING_FROZEN_ORIGIN_OR_QUERY": 58
+      },
+      "under_excluded": 68,
+      "unique_player_games_selected": 22,
+      "unknown": 6,
+      "unknown_board": 33,
+      "voids": 0,
+      "week": "ALL",
+      "weeks_available": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "weeks_decided": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "weeks_selected": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "wins": 14,
+      "zero_selection_weeks": [
+        8,
+        9
+      ]
+    },
+    {
+      "abstained": 442,
+      "available": 638,
+      "cap_excluded": 0,
+      "capacity": 1.0,
+      "category": "rec",
+      "coverage_available": 0.3072100313479624,
+      "coverage_full": 0.21258134490238612,
+      "decided": 166,
+      "direction_tie_or_missing": 0,
+      "eligible": 922,
+      "games_board": 74,
+      "games_decided": 64,
+      "games_selected": 65,
+      "losses": 51,
+      "method": "C-M3-v1.1::rec::M3-0::base::LAW",
+      "policy": "OVER_ALL",
+      "pushes": 0,
+      "rate": 0.6927710843373494,
+      "selected": 196,
+      "selected_fallback": 0,
+      "selected_native": 196,
+      "selected_unattributed": 0,
+      "unavailable": 284,
+      "unavailable_reasons": {
+        "NO_EXACT_SAVED_ORIGIN_PREDICTION": 29,
+        "UNAVAILABLE_CANONICAL_IDENTITY": 49,
+        "UNSUPPORTED_ROLE": 206
+      },
+      "under_excluded": 442,
+      "unique_player_games_selected": 196,
+      "unknown": 30,
+      "unknown_board": 142,
+      "voids": 0,
+      "week": "ALL",
+      "weeks_available": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "weeks_decided": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "weeks_selected": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "wins": 115,
+      "zero_selection_weeks": []
+    },
+    {
+      "abstained": 315,
+      "available": 638,
+      "cap_excluded": 0,
+      "capacity": 1.0,
+      "category": "rec",
+      "coverage_available": 0.5062695924764891,
+      "coverage_full": 0.35032537960954446,
+      "decided": 282,
+      "direction_tie_or_missing": 0,
+      "eligible": 922,
+      "games_board": 74,
+      "games_decided": 73,
+      "games_selected": 73,
+      "losses": 105,
+      "method": "C-M3-v1.1::rec::M3-0::base::MEAN_POINT",
+      "policy": "OVER_ALL",
+      "pushes": 0,
+      "rate": 0.6276595744680851,
+      "selected": 323,
+      "selected_fallback": 0,
+      "selected_native": 323,
+      "selected_unattributed": 0,
+      "unavailable": 284,
+      "unavailable_reasons": {
+        "NO_EXACT_SAVED_ORIGIN_PREDICTION": 29,
+        "UNAVAILABLE_CANONICAL_IDENTITY": 49,
+        "UNSUPPORTED_ROLE": 206
+      },
+      "under_excluded": 315,
+      "unique_player_games_selected": 323,
+      "unknown": 41,
+      "unknown_board": 142,
+      "voids": 0,
+      "week": "ALL",
+      "weeks_available": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "weeks_decided": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "weeks_selected": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "wins": 177,
+      "zero_selection_weeks": []
+    },
+    {
+      "abstained": 442,
+      "available": 638,
+      "cap_excluded": 0,
+      "capacity": 1.0,
+      "category": "rec",
+      "coverage_available": 0.3072100313479624,
+      "coverage_full": 0.21258134490238612,
+      "decided": 166,
+      "direction_tie_or_missing": 0,
+      "eligible": 922,
+      "games_board": 74,
+      "games_decided": 64,
+      "games_selected": 65,
+      "losses": 51,
+      "method": "C-M3-v1.1::rec::M3-0::base::MEDIAN_POINT",
+      "policy": "OVER_ALL",
+      "pushes": 0,
+      "rate": 0.6927710843373494,
+      "selected": 196,
+      "selected_fallback": 0,
+      "selected_native": 196,
+      "selected_unattributed": 0,
+      "unavailable": 284,
+      "unavailable_reasons": {
+        "NO_EXACT_SAVED_ORIGIN_PREDICTION": 29,
+        "UNAVAILABLE_CANONICAL_IDENTITY": 49,
+        "UNSUPPORTED_ROLE": 206
+      },
+      "under_excluded": 442,
+      "unique_player_games_selected": 196,
+      "unknown": 30,
+      "unknown_board": 142,
+      "voids": 0,
+      "week": "ALL",
+      "weeks_available": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "weeks_decided": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "weeks_selected": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "wins": 115,
+      "zero_selection_weeks": []
+    }
+  ],
+  "A_public_commitments_checked": [
+    {
+      "output_id": "pass_td__COUNT_A_MEAN",
+      "OVER": {
+        "wins": 28,
+        "losses": 11,
+        "decided": 39
+      },
+      "available": 90,
+      "unknown_both_sides": 16,
+      "Over_selected_unknown": "NOT_RETAINED_PUBLICLY",
+      "Over_mask_hash": "NOT_DELIVERED"
+    },
+    {
+      "output_id": "pass_td__CATBOOST_MEDIUM",
+      "OVER": {
+        "wins": 28,
+        "losses": 11,
+        "decided": 39
+      },
+      "available": 90,
+      "unknown_both_sides": 16,
+      "Over_selected_unknown": "NOT_RETAINED_PUBLICLY",
+      "Over_mask_hash": "NOT_DELIVERED"
+    },
+    {
+      "output_id": "pass_td__LEAF_CDF",
+      "OVER": {
+        "wins": 26,
+        "losses": 13,
+        "decided": 39
+      },
+      "available": 90,
+      "unknown_both_sides": 16,
+      "Over_selected_unknown": "NOT_RETAINED_PUBLICLY",
+      "Over_mask_hash": "NOT_DELIVERED"
+    }
+  ],
+  "source_body_bindings": [
+    {
+      "path": "POLICY_FREEZE.json",
+      "bytes": 6143,
+      "SHA256": "a97424f13db13371fa383d29459da4893719adba8f531ff66f3c56aeef74eacf"
+    },
+    {
+      "path": "A_PASSING_TD_OVER_POLICY_HANDOFF_V1.json",
+      "bytes": 28214,
+      "SHA256": "1fdc2ec0ff1b08e68882748c481336680a919ec43d2965d04e0993b34e3c1029"
+    },
+    {
+      "path": "shared_game_sim01_over_view.py",
+      "bytes": 11722,
+      "SHA256": "55cfed20fa49db5ea0105c5677f90cc1bccc543b86f37be40f5aef9e18dcd2a1"
+    }
+  ],
+  "checks_not_run": [
+    "Actual private raw rows and exact selected membership",
+    "Independent eligibility/offer origin/source clocks and fit reproduction",
+    "Empirical identical-Over settlement on raw cases",
+    "Independent re-ranking/matched-capacity membership",
+    "Bootstrap interval endpoint/cluster reproduction"
+  ],
+  "CPU_seconds": 0.287639755,
+  "controlled_wall_seconds": 0.2878528680003001,
+  "new_fits": 0,
+  "new_football_inference": 0,
+  "new_canonical_grades": 0,
+  "new_source_collection": 0,
+  "account": "Existing B read-only metadata/scientific reporting; no historical raw-worker allocation or closed-delivery-account transfer"
+}

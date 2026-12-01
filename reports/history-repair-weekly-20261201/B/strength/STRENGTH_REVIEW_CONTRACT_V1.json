@@ -1,0 +1,39 @@
+{
+  "id": "B-MATCHUP-STRENGTH-REVIEW-CONTRACT-v1",
+  "UTC": "2026-12-01T19:06:29.371826+00:00",
+  "owner": "Website executes; C coordinates; B independently checks",
+  "state": "ARITHMETIC_CHECKER_PREPARED_WEBSITE_CONTROL_FREEZE_AND_RESULTS_NOT_DELIVERED",
+  "settings": [
+    0,
+    0.5,
+    1
+  ],
+  "views": [
+    "immutable published reference",
+    "corrected-input same-formula control alpha=1",
+    "literal raw provider where present",
+    "corrected-base alpha=0",
+    "corrected-base alpha=0.5"
+  ],
+  "formula": {
+    "factor": "round(clip(1+alpha*(saved_clipped_rounded_f_v-1),0.75,1.25),3)",
+    "forecast": "round(explicit_b_v*f_alpha_v,2)",
+    "rounding": "native production Python; never recover base by division",
+    "alpha_one": "Reproduces the declared control, not necessarily the immutable publication"
+  },
+  "requirements": [
+    "One exact input/control version across all three settings; raw-provider and historical-fallback strata separate",
+    "Pin exogenous offers/settlement/earlier selector before scoring; preserve each arm own lists/occupied slots",
+    "Freeze peer/shrinkage/recency/cap rules and chronological objectives; no input-repair effect credited to alpha",
+    "Common-case and full-system weekly denominators; game-aware uncertainty; W12 exposed and historical variants counterfactual",
+    "Leg direction/numerical/probability/Top Picks/ticket success remain distinct; no primary policy qualification from MAE alone"
+  ],
+  "missing": "Website has not delivered a corrected-control feature-history implementation, frozen experiment/result or genuine future trace in examined ab10 main. B source-only zero sensitivity is a different counterfactual audit, not this executed alpha comparison.",
+  "checker": "nfl_v2/multiplier_strength_review.py",
+  "checks": {
+    "synthetic_tests": 4,
+    "saved_factor_grid": 501,
+    "NFL_samples": 0
+  },
+  "next_owner_action": "Website delivers exact control/base/factor/inputs/code and original saved selector/offers/results through existing route; C binds finite review account if uncovered. No B substitute experiment or tuning."
+}

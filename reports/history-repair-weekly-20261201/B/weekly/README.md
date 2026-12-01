@@ -34,10 +34,12 @@ Local readback is self-check only and does not replace server proof or C/Website
 
 **W12:** no original 2026 W12 B packet was located within the listed retained sources. Older-season W12 fits and W10 forecast-only captures are excluded. No later line, refit or inferred zero was attached. This is an explicit evidence gap, not a zero-accuracy result.
 
-**Next deadline:** C/Website have not yet pinned the new common cutoff/issuance deadline and current expected board. Those exact bindings, current source/model restoration and applicable execution/retention account are required before invoking numerical production. The recurring objective is authorized; closed event and one-use balances are not recurring allocations. [One uncovered two-cycle subpackage for C’s consolidated request](UNCOVERED_WEEKLY_SUBPACKAGE_V1.json) gives limits, reserves, cost evidence and renewal.
+**Next deadline:** C/Website have not yet pinned the new common cutoff/issuance deadline and current expected board. Those exact bindings, current source/model restoration and applicable execution/retention account are required before invoking numerical production. The recurring objective is authorized; closed event and one-use balances are not recurring allocations. [One uncovered two-cycle subpackage for C’s consolidated request](UNCOVERED_WEEKLY_SUBPACKAGE_V2.json) gives limits, reserves, cost evidence and renewal.
 
 [Full readiness and limitations](WEEKLY_READINESS_V1.json) · [All twelve states CSV](WEEKLY_CATEGORY_STATUS_V1.csv). No new primary website replacement is established.
 
 Final independent software review tightened the gate: inference outcome fields and changed kickoff/conditioning are rejected; an actual reopened C/Website admission body must bind the native horizon before common-origin candidacy. Exact offers must match a frozen contract and reopened admitted offer body; a law requires a typed, case/model/query/law-bound PASS receipt. Unknown fallback identities stay shadow. Account and reviewer strings are declarations, not proof of authorization. These checks do not turn this export stage into a fitted model or primary release.
 
 Producer expiry is required explicitly and survives export; the adapter does not extend an unknown expiry to kickoff.
+
+Final scope correction: the unchanged FTN B2 producer needs its B0 fallback companion. The controlling ungranted request is V2: 13 fit attempts and 33 handoff-body reads per cycle (26/66 across two cycles), with CPU/wall/reserves unchanged. V1 remains historical and does not add allowances. [Exact correction](../PACKAGE_ACCOUNTING_CORRECTION_V1.json).

@@ -1,0 +1,1333 @@
+{
+  "study": "NFL-PROBABILITY-FIRST-2026-V1",
+  "reviewer": "Session B",
+  "source_revision": "07afdb8db45b99516ad19744671663015822ae7b",
+  "publication_inspection_utc": "2026-12-02T22:27:29.060377+00:00",
+  "disposition": "PANEL_COUNTS_AND_SUPPORT_VERIFIED; RANKING_BINDINGS_NEED_CLARIFICATION; HISTORICAL_PROBABILITY_RESULTS_NOT_PUBLISHED; SHADOW",
+  "opened_C": [
+    {
+      "path": "reports/abc-championship/CURRENT_PROTOCOL.json",
+      "sha256": "1906d92835908aa85351a4b8601fc840f6c2a2347b0659a4be7f4ecb68331c0a",
+      "git_blob": "97c9dad1cf50122e5f8dc0fae65c9ac5465c1bee",
+      "bytes": 199144
+    },
+    {
+      "path": "reports/abc-championship/weekly-forecast-20261201/probability-first-v1/CANDIDATES.json",
+      "sha256": "a3792316c38390e9acb50aa204edd1961ad5f8fc8fdeb70b8de9c95144c72120",
+      "git_blob": "aee0c9994f2b80f3b136d6a570561c016f60aa4b",
+      "bytes": 20816
+    },
+    {
+      "path": "reports/abc-championship/weekly-forecast-20261201/probability-first-v1/INVENTORY.json.gz",
+      "sha256": "b56c72f5b2b613f10f5d687055948775dac546686a298278da787fdec494a8d7",
+      "git_blob": "aede075c843535c1705d51c9896652a08973dfe6",
+      "bytes": 467101
+    },
+    {
+      "path": "reports/abc-championship/weekly-forecast-20261201/probability-first-v1/PANEL_READINESS.json",
+      "sha256": "7fb3cf7c6b5ee8e693f77113acf126e9a163dd4383523e904df473d01feb9829",
+      "git_blob": "1bf07fec1e9bce0804361da00cdab3e5ec93611b",
+      "bytes": 27664
+    },
+    {
+      "path": "reports/abc-championship/weekly-forecast-20261201/probability-first-v1/PROTOCOL.md",
+      "sha256": "e94e4ccf4f86fdf4498f7e9061421dec89a4b1e551fd8b1d9193f57eb7819210",
+      "git_blob": "496f14d96f14204fd37669135eecaa5974a6e500",
+      "bytes": 17620
+    },
+    {
+      "path": "reports/abc-championship/weekly-forecast-20261201/probability-first-v1/README.md",
+      "sha256": "740015805eea9233b2bb8ed806424b715a372969ac85b210eab8d444da8e08e8",
+      "git_blob": "71222aad1f674b7a06e48bedc10239d52f6aa56c",
+      "bytes": 8860
+    }
+  ],
+  "registered_candidates": [
+    {
+      "id": "C-WEB-RESIDUAL-NONE-v1::RAW",
+      "owner": "C",
+      "categories": [
+        "pass_yd",
+        "pass_td",
+        "pass_cmp",
+        "pass_att",
+        "pass_int",
+        "rush_yd",
+        "rush_att",
+        "rec",
+        "rec_yd",
+        "rush_rec_yd"
+      ],
+      "product": "Played integer outcome law (RAW); calibrated exact half-point event when qualified (calibrated product)",
+      "artifact_state": "NEW_FROZEN_SPECIFICATION; sources and historical board reopened; probability worker not executed under this registration",
+      "period": "W6–7 residuals; W8 calibrate; W9–12 exposed test; prospective W14–18 conditional on issuance",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "Literal saved strength 0. Conditional historical and prospective versions are labeled separately. Fit no football model."
+    },
+    {
+      "id": "C-WEB-RESIDUAL-NONE-v1::W8-INTERCEPT-WITH-RAW-FALLBACK",
+      "owner": "C",
+      "categories": [
+        "pass_yd",
+        "pass_td",
+        "pass_cmp",
+        "pass_att",
+        "pass_int",
+        "rush_yd",
+        "rush_att",
+        "rec",
+        "rec_yd",
+        "rush_rec_yd"
+      ],
+      "product": "Played integer outcome law (RAW); calibrated exact half-point event when qualified (calibrated product)",
+      "artifact_state": "NEW_FROZEN_SPECIFICATION; sources and historical board reopened; probability worker not executed under this registration",
+      "period": "W6–7 residuals; W8 calibrate; W9–12 exposed test; prospective W14–18 conditional on issuance",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "Literal saved strength 0. Conditional historical and prospective versions are labeled separately. Fit no football model."
+    },
+    {
+      "id": "C-WEB-RESIDUAL-HALF-v1::RAW",
+      "owner": "C",
+      "categories": [
+        "pass_yd",
+        "pass_td",
+        "pass_cmp",
+        "pass_att",
+        "pass_int",
+        "rush_yd",
+        "rush_att",
+        "rec",
+        "rec_yd",
+        "rush_rec_yd"
+      ],
+      "product": "Played integer outcome law (RAW); calibrated exact half-point event when qualified (calibrated product)",
+      "artifact_state": "NEW_FROZEN_SPECIFICATION; sources and historical board reopened; probability worker not executed under this registration",
+      "period": "W6–7 residuals; W8 calibrate; W9–12 exposed test; prospective W14–18 conditional on issuance",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "Literal saved strength 0.5. Conditional historical and prospective versions are labeled separately. Fit no football model."
+    },
+    {
+      "id": "C-WEB-RESIDUAL-HALF-v1::W8-INTERCEPT-WITH-RAW-FALLBACK",
+      "owner": "C",
+      "categories": [
+        "pass_yd",
+        "pass_td",
+        "pass_cmp",
+        "pass_att",
+        "pass_int",
+        "rush_yd",
+        "rush_att",
+        "rec",
+        "rec_yd",
+        "rush_rec_yd"
+      ],
+      "product": "Played integer outcome law (RAW); calibrated exact half-point event when qualified (calibrated product)",
+      "artifact_state": "NEW_FROZEN_SPECIFICATION; sources and historical board reopened; probability worker not executed under this registration",
+      "period": "W6–7 residuals; W8 calibrate; W9–12 exposed test; prospective W14–18 conditional on issuance",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "Literal saved strength 0.5. Conditional historical and prospective versions are labeled separately. Fit no football model."
+    },
+    {
+      "id": "C-WEB-RESIDUAL-FULL-v1::RAW",
+      "owner": "C",
+      "categories": [
+        "pass_yd",
+        "pass_td",
+        "pass_cmp",
+        "pass_att",
+        "pass_int",
+        "rush_yd",
+        "rush_att",
+        "rec",
+        "rec_yd",
+        "rush_rec_yd"
+      ],
+      "product": "Played integer outcome law (RAW); calibrated exact half-point event when qualified (calibrated product)",
+      "artifact_state": "NEW_FROZEN_SPECIFICATION; sources and historical board reopened; probability worker not executed under this registration",
+      "period": "W6–7 residuals; W8 calibrate; W9–12 exposed test; prospective W14–18 conditional on issuance",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "Literal saved strength 1. Conditional historical and prospective versions are labeled separately. Fit no football model."
+    },
+    {
+      "id": "C-WEB-RESIDUAL-FULL-v1::W8-INTERCEPT-WITH-RAW-FALLBACK",
+      "owner": "C",
+      "categories": [
+        "pass_yd",
+        "pass_td",
+        "pass_cmp",
+        "pass_att",
+        "pass_int",
+        "rush_yd",
+        "rush_att",
+        "rec",
+        "rec_yd",
+        "rush_rec_yd"
+      ],
+      "product": "Played integer outcome law (RAW); calibrated exact half-point event when qualified (calibrated product)",
+      "artifact_state": "NEW_FROZEN_SPECIFICATION; sources and historical board reopened; probability worker not executed under this registration",
+      "period": "W6–7 residuals; W8 calibrate; W9–12 exposed test; prospective W14–18 conditional on issuance",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "Literal saved strength 1. Conditional historical and prospective versions are labeled separately. Fit no football model."
+    },
+    {
+      "id": "C-WEB-FULL-DIRECT-REC-BINS-v1",
+      "owner": "C",
+      "categories": [
+        "rec"
+      ],
+      "product": "Direct offered Over event frequency at the full-strength scaled gap",
+      "artifact_state": "New bounded five-bin table; distinct from football-only direct HGB and prior empirical outcome laws. Fit only earlier exact offer labels.",
+      "period": "W6–7 train; fixed W9–12 evaluation",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "No probability from an untrained gap; earlier pooled fallback or unavailable."
+    },
+    {
+      "id": "C-M3-v1.1::rec::M3-0::base::LAW",
+      "owner": "C",
+      "categories": [
+        "rec"
+      ],
+      "product": "Exact U/P/O from empirical Leaf law",
+      "artifact_state": "Already fitted and scored; safe full values, weights and prior in reopened 3,648,884-byte saved forecast binding. Separate MEAN_POINT adapter/delivery.",
+      "period": "H2 W4–9; W2–3 separate prior evidence. H1 exact identity/role/horizon match required.",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "638 available; 578 known. Matching eligibility precedes new comparison. No new arbitrary-origin inference."
+    },
+    {
+      "id": "C-ALL12-LAW-THRESHOLD-v2.1::rec::H-MULTI::P3_HGB::E0_OP::LAW",
+      "owner": "C",
+      "categories": [
+        "rec"
+      ],
+      "product": "Threshold-classifier probability law at retained lattice/threshold",
+      "artifact_state": "Existing fitted procedure, exact-offer aggregate grades; captured grid is not arbitrary-line model state.",
+      "period": "H2 W4–7 (495 available, 442 known); W8–9 unavailable in archive. W2–3 separate diagnostic.",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "H1 exact grid, event, prior-state and horizon bindings required. Zero interpolations or copied means."
+    },
+    {
+      "id": "B::B-SIM-pass_cmp-R3_FTN_LEAF::PRIMARY",
+      "owner": "B",
+      "categories": [
+        "pass_cmp"
+      ],
+      "product": "Exact FTN B2 count law",
+      "artifact_state": "Retained B-FTN-BALL-QUALITY-COMPLETION-v1:B2; typed original B ordinal bindings and C public score receipt.",
+      "period": "H2 W4–9; W1–9 other typed panels separate. H1 coverage requires actual offer and origin parity.",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "Kickoff-left-limit input policy cannot be relabeled pre-slate. Secondary diagnostic at distinct horizon when incompatible."
+    },
+    {
+      "id": "B::B-SIM-pass_cmp-DIRECT_GLM::PRIMARY",
+      "owner": "B",
+      "categories": [
+        "pass_cmp"
+      ],
+      "product": "Regularized count GLM law (not the direct binary classifier)",
+      "artifact_state": "Existing reconstructed regularized_glm_law with strict-current known-target-time semantics; use frozen B ordinal probabilities.",
+      "period": "H2 W4–9; no W10–12 output proved for H1.",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "Same H2 B population and matching clocks/thresholds required."
+    },
+    {
+      "id": "A::rec__LEAF_CDF::FOOTBALL",
+      "owner": "A",
+      "categories": [
+        "rec"
+      ],
+      "product": "Published LEAF_CDF football exact-line/proper-score reference",
+      "artifact_state": "Owner-trained law with published aggregate and original-offer evidence. Current shortlist exports points without arbitrary-line laws.",
+      "period": "A W1–7 actual-probability panel; W4–7 distinct frozen shortlist.",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "Inventory/archive comparator only unless an already-authorized exact shared binding exists. No A request, new protected join or activation."
+    },
+    {
+      "id": "NEUTRAL-DECISIVE-0.5-v1",
+      "owner": "C",
+      "categories": [
+        "pass_yd",
+        "pass_td",
+        "pass_cmp",
+        "pass_att",
+        "pass_int",
+        "rush_yd",
+        "rush_att",
+        "rec",
+        "rec_yd",
+        "rush_rec_yd"
+      ],
+      "product": "Binary 0.5 conditional on played/decisive",
+      "artifact_state": "Analytic constant; no learned calibration",
+      "period": "All supported half-points, same masks",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "No probability of push or participation implied."
+    },
+    {
+      "id": "webproc:paper-odds-study-v1::SAME_BOOK",
+      "owner": "Website precedent; C compares",
+      "categories": [
+        "pass_yd",
+        "pass_td",
+        "pass_cmp",
+        "pass_att",
+        "pass_int",
+        "rush_yd",
+        "rush_att",
+        "rec",
+        "rec_yd",
+        "rush_rec_yd"
+      ],
+      "product": "De-vig exact same-book two-sided probability",
+      "artifact_state": "Existing market arithmetic only; qualified current W6–12 historical price rows unestablished.",
+      "period": "Same threshold/time and market contract only.",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "Same-book assistance; no substituted quotes."
+    },
+    {
+      "id": "webproc:paper-odds-study-v1::EXCLUDED_BOOK",
+      "owner": "Website precedent; C compares",
+      "categories": [
+        "pass_yd",
+        "pass_td",
+        "pass_cmp",
+        "pass_att",
+        "pass_int",
+        "rush_yd",
+        "rush_att",
+        "rec",
+        "rec_yd",
+        "rush_rec_yd"
+      ],
+      "product": "Independent other-book reference conditional on decisive settlement",
+      "artifact_state": "Existing qualified-pair rule, evaluated book excluded from complete path.",
+      "period": "No qualified contemporaneous W6–12 price rows in reopened archive.",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "Report participant conditioning, price clocks, exact market contract and zero coverage. Historical A market/hybrid and B M4 retain separate scopes."
+    },
+    {
+      "id": "webproc:backend-top:original_sleeper_matchup_baseline::REGISTERED_PERIOD_WRAPPER",
+      "owner": "Website",
+      "categories": [
+        "pass_yd",
+        "pass_td",
+        "pass_cmp",
+        "pass_att",
+        "pass_int",
+        "rush_yd",
+        "rush_att",
+        "rec",
+        "rec_yd",
+        "rush_rec_yd"
+      ],
+      "product": "Unchanged eligible scaled-gap ranking and first-six Under",
+      "artifact_state": "Existing points, ordered lists, policy, complete-board bindings. This arm has no ordinary probability.",
+      "period": "W6–12 original-input pre-slate; incomplete historical sequential prefixes separately.",
+      "activation": "SHADOW_PROGRAMME_ONLY",
+      "admission": "Use pinned actual Website strength wrapper and original FULL ordered controls; stable native ordering."
+    }
+  ],
+  "panel": {
+    "bindings": {
+      "PANEL_READINESS.json": {
+        "bytes": 27664,
+        "sha256": "7fb3cf7c6b5ee8e693f77113acf126e9a163dd4383523e904df473d01feb9829"
+      },
+      "points.json.gz": {
+        "bytes": 1781241,
+        "sha256": "47310cd5db75a14eabb473567078863bdeef141e149c84c8be83fce77c615bbd"
+      },
+      "graded-cases.json.gz": {
+        "bytes": 2138109,
+        "sha256": "74bc2c517e4d6e78ebe658bd1d19e35d981a1c701aafa8e692edc8bdf5ab48fb"
+      },
+      "boards.json": {
+        "bytes": 53820,
+        "sha256": "a1234644954e9f788ab5487d71480e9057ff27f75772dfe8220bd1e9c8c69d9b"
+      }
+    },
+    "origins": {
+      "6": {
+        "model": "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "origin": "6/COMMON/5a0d664e40dfce8626a581b3371ccd8d43e92cb4/ORIGINAL_INPUT",
+        "cutoff": "2026-10-15T23:45:00.000Z",
+        "board_age_seconds": 53.0,
+        "quote_clock": "UNKNOWN",
+        "persistence": "NOT_AUTHENTICATED_BY_GIT_COMMIT_CLOCK",
+        "source": {
+          "path": "output/data/week.json",
+          "revision": "5a0d664e40dfce8626a581b3371ccd8d43e92cb4",
+          "sha256": "17e5dca0b067aad98ebe11ae7075347c06604bde3183d1fe5a99832d8cf3da8a"
+        },
+        "bytes": 1641894,
+        "policy": "CURRENT_POLICY_ON_HISTORICAL_INPUTS"
+      },
+      "7": {
+        "model": "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "origin": "7/COMMON/a57b529862a6ea84b57eae77758cf3a95714a3b9/ORIGINAL_INPUT",
+        "cutoff": "2026-10-22T23:45:00.000Z",
+        "board_age_seconds": 20974.0,
+        "quote_clock": "UNKNOWN",
+        "persistence": "NOT_AUTHENTICATED_BY_GIT_COMMIT_CLOCK",
+        "source": {
+          "path": "output/data/week.json",
+          "revision": "a57b529862a6ea84b57eae77758cf3a95714a3b9",
+          "sha256": "85c648c87526cab765205ed307f6964c775c273cb1271b90eb1db51455580527"
+        },
+        "bytes": 1812206,
+        "policy": "CURRENT_POLICY_ON_HISTORICAL_INPUTS"
+      },
+      "8": {
+        "model": "sleeper-matchup-classic-fg-identity-v1",
+        "origin": "8/COMMON/911a81a31f822de58e0f9c04ded070f8c9752670/ORIGINAL_INPUT",
+        "cutoff": "2026-10-29T23:45:00.000Z",
+        "board_age_seconds": 17367.0,
+        "quote_clock": "UNKNOWN",
+        "persistence": "NOT_AUTHENTICATED_BY_GIT_COMMIT_CLOCK",
+        "source": {
+          "path": "output/data/week.json",
+          "revision": "911a81a31f822de58e0f9c04ded070f8c9752670",
+          "sha256": "12638b545ade73e91d2a6312731491e61c8225949546afb39eba71d5d908ae40"
+        },
+        "bytes": 2033939,
+        "policy": "CURRENT_POLICY_ON_HISTORICAL_INPUTS"
+      },
+      "9": {
+        "model": "sleeper-matchup-classic-presence-strict-v2",
+        "origin": "9/COMMON/a478db86e2702d9fa632a23bfaf9c575a67ea902/ORIGINAL_INPUT",
+        "cutoff": "2026-11-06T00:45:00.000Z",
+        "board_age_seconds": 413.0,
+        "quote_clock": "UNKNOWN",
+        "persistence": "NOT_AUTHENTICATED_BY_GIT_COMMIT_CLOCK",
+        "source": {
+          "path": "output/data/week.json",
+          "revision": "a478db86e2702d9fa632a23bfaf9c575a67ea902",
+          "sha256": "6f24faded73f29e72a98f8eb13c419f7b79d76be2420cf075c14e0ba5ac1b5a5"
+        },
+        "bytes": 3344678,
+        "policy": "CURRENT_POLICY_ON_HISTORICAL_INPUTS"
+      },
+      "10": {
+        "model": "sleeper-matchup-classic-presence-strict-v2",
+        "origin": "10/COMMON/b2dcc88604ccf925a2f0a144ffb8f3d57018fb3f/ORIGINAL_INPUT",
+        "cutoff": "2026-11-13T00:45:00.000Z",
+        "board_age_seconds": 1364.0,
+        "quote_clock": "UNKNOWN",
+        "persistence": "NOT_AUTHENTICATED_BY_GIT_COMMIT_CLOCK",
+        "source": {
+          "path": "output/data/week.json",
+          "revision": "b2dcc88604ccf925a2f0a144ffb8f3d57018fb3f",
+          "sha256": "d37acb08cd3a65158440816997f0f696edb3b6f83d68d8ec89d936808e1aea2a"
+        },
+        "bytes": 3394226,
+        "policy": "CURRENT_POLICY_ON_HISTORICAL_INPUTS"
+      },
+      "11": {
+        "model": "sleeper-matchup-classic-presence-strict-v2",
+        "origin": "11/COMMON/04257ea7c21f59db6bb47d39b59f6ce72d60d77c/ORIGINAL_INPUT",
+        "cutoff": "2026-11-20T00:45:00.000Z",
+        "board_age_seconds": 9591.0,
+        "quote_clock": "UNKNOWN",
+        "persistence": "NOT_AUTHENTICATED_BY_GIT_COMMIT_CLOCK",
+        "source": {
+          "path": "output/data/week.json",
+          "revision": "04257ea7c21f59db6bb47d39b59f6ce72d60d77c",
+          "sha256": "2d96d44223014a8911f49e9069c42b56fb6e919b19848a62c8100233aca6a700"
+        },
+        "bytes": 3368121,
+        "policy": "CURRENT_POLICY_ON_HISTORICAL_INPUTS"
+      },
+      "12": {
+        "model": "sleeper-matchup-classic-presence-strict-v2",
+        "origin": "12/COMMON/6815eaa3e3b57eacc4833f43a5710c7bc09d49a5/ORIGINAL_INPUT",
+        "cutoff": "2026-11-26T00:30:00.000Z",
+        "board_age_seconds": 5265.0,
+        "quote_clock": "UNKNOWN",
+        "persistence": "NOT_AUTHENTICATED_BY_GIT_COMMIT_CLOCK",
+        "source": {
+          "path": "output/data/week.json",
+          "revision": "6815eaa3e3b57eacc4833f43a5710c7bc09d49a5",
+          "sha256": "2e2a0b478d9b9bf6a108765f5cb03b280ccf9caf396735a0439ee8b8a49e72bc"
+        },
+        "bytes": 4418691,
+        "policy": "CURRENT_POLICY_ON_HISTORICAL_INPUTS"
+      }
+    },
+    "roster_input_total": {
+      "board": 10517,
+      "external_line": 3830,
+      "dk": 3657,
+      "UNCLASSIFIED": 3830,
+      "literal_saved_provider_projection": 3826,
+      "halfpoint": 3830,
+      "known_played": 3290,
+      "different_book_raw_pair": 2386,
+      "unknown": 538,
+      "sleeper": 173,
+      "same_book_raw_pair": 173,
+      "reconstructed_exact_saved_history_values": 4,
+      "dnp": 2
+    },
+    "weekly": [
+      {
+        "week": 6,
+        "board": 1476,
+        "external_line": 504,
+        "dk": 473,
+        "UNCLASSIFIED": 504,
+        "literal_saved_provider_projection": 502,
+        "halfpoint": 504,
+        "known_played": 438,
+        "different_book_raw_pair": 317,
+        "sleeper": 31,
+        "same_book_raw_pair": 31,
+        "unknown": 66,
+        "reconstructed_exact_saved_history_values": 2
+      },
+      {
+        "week": 7,
+        "board": 1533,
+        "external_line": 517,
+        "dk": 494,
+        "UNCLASSIFIED": 517,
+        "literal_saved_provider_projection": 517,
+        "halfpoint": 517,
+        "known_played": 459,
+        "sleeper": 23,
+        "same_book_raw_pair": 23,
+        "different_book_raw_pair": 332,
+        "unknown": 58
+      },
+      {
+        "week": 8,
+        "board": 1584,
+        "external_line": 506,
+        "dk": 489,
+        "UNCLASSIFIED": 506,
+        "literal_saved_provider_projection": 506,
+        "halfpoint": 506,
+        "known_played": 433,
+        "different_book_raw_pair": 307,
+        "unknown": 73,
+        "sleeper": 17,
+        "same_book_raw_pair": 17
+      },
+      {
+        "week": 9,
+        "board": 1473,
+        "external_line": 603,
+        "dk": 567,
+        "UNCLASSIFIED": 603,
+        "literal_saved_provider_projection": 601,
+        "halfpoint": 603,
+        "known_played": 517,
+        "different_book_raw_pair": 358,
+        "unknown": 86,
+        "sleeper": 36,
+        "same_book_raw_pair": 36,
+        "reconstructed_exact_saved_history_values": 2
+      },
+      {
+        "week": 10,
+        "board": 1417,
+        "external_line": 580,
+        "dk": 557,
+        "UNCLASSIFIED": 580,
+        "literal_saved_provider_projection": 580,
+        "halfpoint": 580,
+        "known_played": 494,
+        "different_book_raw_pair": 383,
+        "unknown": 86,
+        "sleeper": 23,
+        "same_book_raw_pair": 23
+      },
+      {
+        "week": 11,
+        "board": 1363,
+        "external_line": 502,
+        "dk": 482,
+        "UNCLASSIFIED": 502,
+        "literal_saved_provider_projection": 502,
+        "halfpoint": 502,
+        "known_played": 427,
+        "different_book_raw_pair": 303,
+        "unknown": 75,
+        "sleeper": 20,
+        "same_book_raw_pair": 20
+      },
+      {
+        "week": 12,
+        "board": 1671,
+        "external_line": 618,
+        "dk": 595,
+        "UNCLASSIFIED": 618,
+        "literal_saved_provider_projection": 618,
+        "halfpoint": 618,
+        "known_played": 522,
+        "different_book_raw_pair": 386,
+        "sleeper": 23,
+        "same_book_raw_pair": 23,
+        "unknown": 94,
+        "dnp": 2
+      }
+    ],
+    "category_week_cells_reconciled": 70,
+    "training_support_per_strength": [
+      {
+        "category": "pass_att",
+        "source": "literal_saved_provider_projection",
+        "known": 55,
+        "games": 28,
+        "qualifies": true
+      },
+      {
+        "category": "pass_att",
+        "source": "reconstructed_exact_saved_history_values",
+        "known": 3,
+        "games": 3,
+        "qualifies": false
+      },
+      {
+        "category": "pass_cmp",
+        "source": "literal_saved_provider_projection",
+        "known": 55,
+        "games": 28,
+        "qualifies": true
+      },
+      {
+        "category": "pass_cmp",
+        "source": "reconstructed_exact_saved_history_values",
+        "known": 3,
+        "games": 3,
+        "qualifies": false
+      },
+      {
+        "category": "pass_int",
+        "source": "literal_saved_provider_projection",
+        "known": 45,
+        "games": 25,
+        "qualifies": true
+      },
+      {
+        "category": "pass_int",
+        "source": "reconstructed_exact_saved_history_values",
+        "known": 2,
+        "games": 2,
+        "qualifies": false
+      },
+      {
+        "category": "pass_td",
+        "source": "literal_saved_provider_projection",
+        "known": 44,
+        "games": 24,
+        "qualifies": true
+      },
+      {
+        "category": "pass_td",
+        "source": "reconstructed_exact_saved_history_values",
+        "known": 2,
+        "games": 2,
+        "qualifies": false
+      },
+      {
+        "category": "pass_yd",
+        "source": "literal_saved_provider_projection",
+        "known": 55,
+        "games": 28,
+        "qualifies": true
+      },
+      {
+        "category": "pass_yd",
+        "source": "reconstructed_exact_saved_history_values",
+        "known": 3,
+        "games": 3,
+        "qualifies": false
+      },
+      {
+        "category": "rec",
+        "source": "literal_saved_provider_projection",
+        "known": 375,
+        "games": 28,
+        "qualifies": true
+      },
+      {
+        "category": "rec",
+        "source": "reconstructed_exact_saved_history_values",
+        "known": 7,
+        "games": 7,
+        "qualifies": false
+      },
+      {
+        "category": "rec_yd",
+        "source": "literal_saved_provider_projection",
+        "known": 371,
+        "games": 28,
+        "qualifies": true
+      },
+      {
+        "category": "rec_yd",
+        "source": "reconstructed_exact_saved_history_values",
+        "known": 7,
+        "games": 7,
+        "qualifies": false
+      },
+      {
+        "category": "rush_att",
+        "source": "literal_saved_provider_projection",
+        "known": 119,
+        "games": 28,
+        "qualifies": true
+      },
+      {
+        "category": "rush_att",
+        "source": "reconstructed_exact_saved_history_values",
+        "known": 4,
+        "games": 4,
+        "qualifies": false
+      },
+      {
+        "category": "rush_rec_yd",
+        "source": "literal_saved_provider_projection",
+        "known": 107,
+        "games": 28,
+        "qualifies": true
+      },
+      {
+        "category": "rush_rec_yd",
+        "source": "reconstructed_exact_saved_history_values",
+        "known": 3,
+        "games": 3,
+        "qualifies": false
+      },
+      {
+        "category": "rush_yd",
+        "source": "literal_saved_provider_projection",
+        "known": 167,
+        "games": 28,
+        "qualifies": true
+      },
+      {
+        "category": "rush_yd",
+        "source": "reconstructed_exact_saved_history_values",
+        "known": 9,
+        "games": 7,
+        "qualifies": false
+      }
+    ],
+    "W8_support_and_W9_12_eligibility_per_strength": [
+      {
+        "category": "pass_att",
+        "W8_known": 28,
+        "games": 14,
+        "overs": 12,
+        "unders": 16,
+        "intercept_support": false,
+        "heldout_offers": 111,
+        "heldout_known": 109,
+        "heldout_dnp": 0,
+        "raw_supported": 111,
+        "calibration_fallback_support": 111,
+        "known_supported": 109,
+        "heldout_games": 56
+      },
+      {
+        "category": "pass_cmp",
+        "W8_known": 26,
+        "games": 14,
+        "overs": 13,
+        "unders": 13,
+        "intercept_support": false,
+        "heldout_offers": 111,
+        "heldout_known": 109,
+        "heldout_dnp": 0,
+        "raw_supported": 111,
+        "calibration_fallback_support": 111,
+        "known_supported": 109,
+        "heldout_games": 56
+      },
+      {
+        "category": "pass_int",
+        "W8_known": 19,
+        "games": 11,
+        "overs": 14,
+        "unders": 5,
+        "intercept_support": false,
+        "heldout_offers": 101,
+        "heldout_known": 67,
+        "heldout_dnp": 0,
+        "raw_supported": 101,
+        "calibration_fallback_support": 101,
+        "known_supported": 67,
+        "heldout_games": 52
+      },
+      {
+        "category": "pass_td",
+        "W8_known": 20,
+        "games": 12,
+        "overs": 14,
+        "unders": 6,
+        "intercept_support": false,
+        "heldout_offers": 112,
+        "heldout_known": 80,
+        "heldout_dnp": 0,
+        "raw_supported": 112,
+        "calibration_fallback_support": 112,
+        "known_supported": 80,
+        "heldout_games": 56
+      },
+      {
+        "category": "pass_yd",
+        "W8_known": 26,
+        "games": 14,
+        "overs": 14,
+        "unders": 12,
+        "intercept_support": false,
+        "heldout_offers": 112,
+        "heldout_known": 110,
+        "heldout_dnp": 0,
+        "raw_supported": 112,
+        "calibration_fallback_support": 112,
+        "known_supported": 110,
+        "heldout_games": 56
+      },
+      {
+        "category": "rec",
+        "W8_known": 105,
+        "games": 14,
+        "overs": 59,
+        "unders": 46,
+        "intercept_support": true,
+        "heldout_offers": 583,
+        "heldout_known": 485,
+        "heldout_dnp": 1,
+        "raw_supported": 582,
+        "calibration_fallback_support": 0,
+        "known_supported": 485,
+        "heldout_games": 56
+      },
+      {
+        "category": "rec_yd",
+        "W8_known": 105,
+        "games": 14,
+        "overs": 62,
+        "unders": 43,
+        "intercept_support": true,
+        "heldout_offers": 587,
+        "heldout_known": 483,
+        "heldout_dnp": 1,
+        "raw_supported": 586,
+        "calibration_fallback_support": 0,
+        "known_supported": 483,
+        "heldout_games": 56
+      },
+      {
+        "category": "rush_att",
+        "W8_known": 28,
+        "games": 13,
+        "overs": 17,
+        "unders": 11,
+        "intercept_support": false,
+        "heldout_offers": 162,
+        "heldout_known": 156,
+        "heldout_dnp": 0,
+        "raw_supported": 162,
+        "calibration_fallback_support": 162,
+        "known_supported": 156,
+        "heldout_games": 56
+      },
+      {
+        "category": "rush_rec_yd",
+        "W8_known": 21,
+        "games": 12,
+        "overs": 8,
+        "unders": 13,
+        "intercept_support": false,
+        "heldout_offers": 134,
+        "heldout_known": 99,
+        "heldout_dnp": 0,
+        "raw_supported": 134,
+        "calibration_fallback_support": 134,
+        "known_supported": 99,
+        "heldout_games": 52
+      },
+      {
+        "category": "rush_yd",
+        "W8_known": 55,
+        "games": 14,
+        "overs": 23,
+        "unders": 32,
+        "intercept_support": true,
+        "heldout_offers": 290,
+        "heldout_known": 262,
+        "heldout_dnp": 0,
+        "raw_supported": 290,
+        "calibration_fallback_support": 0,
+        "known_supported": 262,
+        "heldout_games": 56
+      }
+    ],
+    "W6_7_direct_rec_bin_support": [
+      {
+        "bin": 0,
+        "n": 15,
+        "games": 13,
+        "qualifies": true
+      },
+      {
+        "bin": 1,
+        "n": 66,
+        "games": 27,
+        "qualifies": true
+      },
+      {
+        "bin": 2,
+        "n": 102,
+        "games": 25,
+        "qualifies": true
+      },
+      {
+        "bin": 3,
+        "n": 26,
+        "games": 15,
+        "qualifies": true
+      },
+      {
+        "bin": 4,
+        "n": 5,
+        "games": 5,
+        "qualifies": false
+      }
+    ],
+    "W9_12_ratio_gate_disagreements_before_other_filters": {
+      "9": 2,
+      "10": 5,
+      "11": 5,
+      "12": 6
+    },
+    "external_unknown_substates": {
+      "played": 447,
+      "unresolved": 91
+    },
+    "outcome_version_counts": {
+      "NATIVE_STRICT": 10447,
+      "VERIFIED_THROWN_INT": 66,
+      "REVIEWED_EXPLICIT_COMPONENT": 1,
+      "REVIEWED_PARTICIPATION": 3
+    },
+    "unique_players_eval": 284,
+    "distinct_player_games_eval": 753,
+    "distinct_games_eval": 56,
+    "worker_seconds_before_output_write": {
+      "cpu": 2.9018828059999997,
+      "wall": 2.9035618489979242
+    }
+  },
+  "B_owner_archive": {
+    "source": {
+      "path": "reports/shared-game-sim-01/B/execution-follow-through-v1/B_ORDINAL_FROZEN_OUTPUTS_V3.json.gz",
+      "sha256": "4847b6a6152e7db3830f93bf451e27c6127fec274b6631e7c6055bb6daaec60d",
+      "bytes": 90346
+    },
+    "products": [
+      {
+        "id": "B-SIM-pass_cmp-R3_FTN_LEAF",
+        "exact_procedure_id": "B-FTN-BALL-QUALITY-COMPLETION-v1:B2",
+        "output": "exact_count_law",
+        "available_laws": 148,
+        "source_clock_states": {
+          "DECLARED_KICKOFF_LEFT_LIMIT;OBSERVED_LATEST_BEFORE_T90": 104,
+          "DECLARED_KICKOFF_LEFT_LIMIT;SOURCE_AVAILABILITY_PARTIAL_OR_NOT_T90": 44
+        }
+      },
+      {
+        "id": "B-SIM-pass_cmp-DIRECT_GLM",
+        "exact_procedure_id": "v2-distribution-controls-reconstruction-v2:regularized_glm_law:strict-current-inputs:weekly-kickoff-retrospective-extension-v1",
+        "output": "exact_count_law",
+        "available_laws": 148,
+        "source_clock_states": {
+          "DECLARED_KICKOFF_LEFT_LIMIT;OBSERVED_LATEST_BEFORE_T90": 87,
+          "DECLARED_KICKOFF_LEFT_LIMIT;SOURCE_AVAILABILITY_PARTIAL_OR_NOT_T90": 61
+        }
+      }
+    ],
+    "scope": "owner self-identification only"
+  },
+  "findings": [
+    {
+      "id": "PB-1",
+      "owner": "C",
+      "disposition": "B roster description needs correction",
+      "evidence": "The resident ordinal body binds DIRECT_GLM to the weekly-kickoff retrospective extension. The roster calls its artifact known-target-time. Preserve exact ID and published row-clock states. H2 only unless common-origin eligibility is separately proved."
+    },
+    {
+      "id": "PB-2",
+      "owner": "C",
+      "disposition": "Ranking freeze incomplete",
+      "evidence": "Six residual output IDs exist, two per strength. products.rank names three strengths without a raw/calibrated suffix. Name one existing ID for each before scoring. Bind the center used by the retained projection/line ratio gate and distinguish fixed Website-side reranking from the complete alternative policy."
+    },
+    {
+      "id": "PB-3",
+      "owner": "Website/C",
+      "disposition": "Qualification limited",
+      "evidence": "H1 provides exact external thresholds with unknown original quote clocks, unclassified tiers and no admitted price pairs. Prove the selected bookmaker offered the evaluated side under the matched settlement, or keep statistical threshold decisions and mark unauthenticated bet/ticket claims unavailable."
+    },
+    {
+      "id": "PB-4",
+      "owner": "Lab/C",
+      "disposition": "Metrics need explicit translation",
+      "evidence": "Lab brier_multiclass_sum uses the sum, twice C half-sum; a missing law is labeled ABSTENTION; graded/eligible coverage conflates forecast availability and known outcomes. Preserve source metric IDs and translate only against original counts and conditioning."
+    },
+    {
+      "id": "PB-5",
+      "owner": "B",
+      "disposition": "Result check awaits C",
+      "evidence": "No C estimator, masses, calibration fit, frozen list, scored case/result or uncertainty body delivered at checked revision. Scope covers specification and NFL input readiness only."
+    }
+  ],
+  "C_output_bodies_opened": {
+    "residual_banks": [],
+    "direct_tables": [],
+    "calibration": [],
+    "probability_forecasts": [],
+    "ordered_lists": [],
+    "C_grades": [],
+    "C_intervals": []
+  },
+  "Lab": {
+    "revision": "ae7d2e612cb86c285ac9a686fa86f7d780a61582",
+    "opened": [
+      {
+        "path": "lab/exchange.py",
+        "bytes": 2287,
+        "sha256": "0480eab9c9d369ab0a5007268e2db82666b975f9857275df2152ce1f52f817f6",
+        "git_blob": "1590e37a212fe17c3ef9e8c84b9779ed5f88fb2b"
+      },
+      {
+        "path": "registry/experiments.json",
+        "bytes": 3972,
+        "sha256": "294323c0f44c1461a97adabae4241d23f4ad5825be64f7213334c4ebac67b130",
+        "git_blob": "6832576eb224fd9df0e36fa56717c7250520e586"
+      },
+      {
+        "path": "releases/2026/w13/6894e30222fd6523c31a4bcc726deadd91375fb3/factor_input.json",
+        "bytes": 260,
+        "sha256": "263553fe651d0ed2bb9bdd9fcd6e49b30250e51b5a3e5c016fe5b26cf905c8ab",
+        "git_blob": "fa7dbb4aa676291d51c517e6c1a4d6fe73a7e31e"
+      },
+      {
+        "path": "releases/2026/w13/6894e30222fd6523c31a4bcc726deadd91375fb3/origin.json",
+        "bytes": 113385,
+        "sha256": "1e0dc2fcc71030579526e84e962d4f892ea7c73ad90d79201a8cecf1c5eca9fb",
+        "git_blob": "1ebeac844e37fe56d937673ac3c4f3556d421f90"
+      },
+      {
+        "path": "releases/2026/w13/6894e30222fd6523c31a4bcc726deadd91375fb3/producer.json",
+        "bytes": 628,
+        "sha256": "956d8e292c72f9c0788f432f0777751ab14b4b7d4b4c9413f8a9350840be0ddd",
+        "git_blob": "15bb29f7e32f34349587552b154875dad03d8617"
+      },
+      {
+        "path": "releases/2026/w13/6894e30222fd6523c31a4bcc726deadd91375fb3/sources.json",
+        "bytes": 5031,
+        "sha256": "201f5ff1051930618faa74a67cd2365e5d8601fed586894b069a8e9cfae5b5a4",
+        "git_blob": "7aff4fd8bd8bce15add62e4b40e72a125cd8c1cc"
+      },
+      {
+        "path": "schemas/consumer-v1.json",
+        "bytes": 1799,
+        "sha256": "3e6153f274300541afc09ce08a38495741d7fd7b42409ead9a4110a0a9d12c1d",
+        "git_blob": "accdae1ec96a256fdd4daafc61f3cc3843ad917c"
+      },
+      {
+        "path": "schemas/exact-offer-v1.json",
+        "bytes": 2351,
+        "sha256": "9791c7668b3819cd3395f2455695e7de819aae6121440bc8bdb3e178ecdee88e",
+        "git_blob": "0da9f1899f8921c8a515f09d92dfb1fe4b1a0e2d"
+      },
+      {
+        "path": "site/data/monitoring/forward_grading.json",
+        "bytes": 3845,
+        "sha256": "2c4b142c515cfcda8b197b69eadfd1fe799535b4a71926121a4262047cb805bd",
+        "git_blob": "e5aca8f4519e057e34a6257a1c077ed358923253"
+      },
+      {
+        "path": "site/data/monitoring/index.json",
+        "bytes": 3412,
+        "sha256": "8f8db5beaee6772118c9852115db8874cf337f4916ea1033023d2073e6f80d69",
+        "git_blob": "c4a400ed84e0a92c2de26e4223bbee5bb8a269fe"
+      },
+      {
+        "path": "site/data/monitoring/probability_research.json",
+        "bytes": 303,
+        "sha256": "c4d8656d571bc1651636e8c3b5c24e7208ed4069c14c193d4b96b9bec028d1ad",
+        "git_blob": "55b2b47eb21f6f647ef5232494a80fc1ec0c0c71"
+      },
+      {
+        "path": "site/data/research/coverage/2026-w13.json",
+        "bytes": 1830,
+        "sha256": "e8444ce4db98b016eb98b7b955f60a143b392ddb13f7c538d8aefb54e329de1f",
+        "git_blob": "41db4d003718d556f1d6e78d092d14323a5de76c"
+      },
+      {
+        "path": "site/data/research/sources/2026-w13.json",
+        "bytes": 9479,
+        "sha256": "0d8c7aae6efabd034d616ce80bb2dc0f482a4476a1da9520768b84f3c3d976e2",
+        "git_blob": "2a5de3b4fe95886c6a2ecbd63edac9c0ce9712db"
+      },
+      {
+        "path": "lab/evaluate.py",
+        "bytes": 7198,
+        "sha256": "bac5eed12db9a605588de497e49fa3f0cd2b49ab514ca8842ba22dfebd71bf0c",
+        "git_blob": "3458caf8a9b544a3fe9601e33e1062e85ec39d5a"
+      },
+      {
+        "path": "site/data/research/manifest.json",
+        "bytes": 33263,
+        "sha256": "b67fb5ac2ffffbd12f6ba1ffd92b687d0662e75b01f9ed42f565a50ec0b7195c",
+        "git_blob": "3cba001b7746b5f36873f15d0885c8afffd1eb3d"
+      },
+      {
+        "path": "site/data/research/players/2026-w13.json",
+        "bytes": 483555,
+        "sha256": "eb9d4ee9491859850b7f49a4a780bbfae01cf5749aeef6fe17a62f87c4fa1173",
+        "git_blob": "684d8ec2b4113e4fca6bd02887c2a98dabe62aa4"
+      },
+      {
+        "path": "lab/export.py",
+        "bytes": 23518,
+        "sha256": "6a7adf61a9fcef0f0745493e888cb4ba31ebb0ea6d7d836922f94276cd50ca43",
+        "git_blob": "5775e0c30678006890726ee37d488627b4bcb52f"
+      },
+      {
+        "path": "site/data/research/offers/2026-w13.json",
+        "bytes": 82317,
+        "sha256": "dab3b249133e4d6de6611aec6cbfd7882c4aebaf715a717f5bedbdfe029ba69b",
+        "git_blob": "265aaaadbab472aaede05aaa7bfd34c5b7903a83"
+      }
+    ],
+    "result": {
+      "revision": "6894e30222fd6523c31a4bcc726deadd91375fb3",
+      "board_binding": {
+        "bytes": 5351570,
+        "git_blob": "58414b695b8937d78ff6dcf582da21b23889bb3f",
+        "path": "output/data/week.json",
+        "sha256": "37e907a800133ccdb52f3a0794023746aea91eb28bef9dfda257e63f3301c133"
+      },
+      "origin_count": 1499,
+      "distinct_player_games": 449,
+      "games": 14,
+      "external_primary": 433,
+      "source_book_offer_views": 837,
+      "forward_known": 0,
+      "forecast_field": "literal Website adj",
+      "factor_companions": 1499,
+      "lab_capture": "2026-12-02T22:21:59.193637+00:00",
+      "upstream_generated": "2026-12-02T12:24:12.954391+00:00",
+      "source_cutoff": "2026-12-02T12:24:07.051918+00:00",
+      "monitor": {
+        "calibrated": 0,
+        "eligible_for_new_fit": 0,
+        "model": "exact-offer-probability-01",
+        "reason": "Exact quote times, complete action and settlement rules, and calibrated model delivery remain unqualified.",
+        "season": 2026,
+        "source_reported_offers": 837,
+        "status": "Unqualified for probability publication",
+        "week": 13
+      },
+      "software_fixture": {
+        "sample": {
+          "eligible": 3,
+          "issued_law": 2,
+          "graded": 1,
+          "lab_sum_brier": 0.125,
+          "C_binary_brier": 0.0625,
+          "lab_ABSTENTION_for_missing_law": 1,
+          "lab_coverage": 0.3333333333333333,
+          "known_only_in_reliability_bins": 1
+        },
+        "weekly_ticket_status": {
+          "WIN": "ALL_HIT",
+          "LOSS": "HAS_LOSS",
+          "DNP": "UNRESOLVED",
+          "UNKNOWN": "UNRESOLVED",
+          "PUSH": "PUSH_OR_VOID_CONTRACT_REQUIRED",
+          "VOID": "PUSH_OR_VOID_CONTRACT_REQUIRED"
+        }
+      }
+    },
+    "scope": "Pinned release lineage, point/role/factor/peer-count and book-count parity, forward monitor and small software scoring fixture. No independent Lab fit, new contextual effect, Website release or source-vintage authentication."
+  },
+  "weekly_B": {
+    "frozen_roster": {
+      "path": "reports/history-repair-weekly-20261201/B/weekly/WEEKLY_ROSTER_V1.json",
+      "sha256": "c25040f46575029ef5c516d66acc291dde180285f4cdddbc067e3402075503c5",
+      "bytes": 46923
+    },
+    "origin": "2026-W13-THU-T30",
+    "event": "401873096",
+    "teams": "KC at LAR",
+    "prepare": "2026-12-04T00:15:00Z",
+    "cutoff": "2026-12-04T00:45:00Z",
+    "persistent_by": "2026-12-04T01:00:00Z",
+    "kickoff": "2026-12-04T01:15:00Z",
+    "status": "UPCOMING; NO_PACKET; NUMERICAL_ACCOUNT_UNOPENED",
+    "expected_declarations": 14,
+    "supported_primaries": 11,
+    "unsupported_exact_chart_ppr": 1,
+    "challengers": [
+      "pass_td HGB mean",
+      "pass_cmp DIRECT_GLM count law"
+    ],
+    "player_case_count": null,
+    "issued": 0,
+    "independently_reviewed": 0,
+    "graded": 0,
+    "scored_weeks": 0,
+    "prepared_adapter": "empirical-player-history-control-v1:known-target-time-v1::B-EMPIRICAL-REC-YD-CURRENT-ADAPTER-v1",
+    "reopened_code": [
+      {
+        "path": "nfl_v2/empirical_current_adapter.py",
+        "sha256": "68a4684f66b323c13c9f8b2cd84e66e1cd867db9c5fa85d0237ffdb52845bfb9",
+        "bytes": 19653
+      },
+      {
+        "path": "nfl_v2/weekly_producer.py",
+        "sha256": "69592586d0c54260aaf3be47ba0d7f968f8124e9695afaec6b40167afe19eb56",
+        "bytes": 13307
+      },
+      {
+        "path": "nfl_v2/empirical_benchmark.py",
+        "sha256": "53ea90595bdc83a11289ef4daeec795b0bb320ce23b8c8ee8dddcdb6ca88d085",
+        "bytes": 24136
+      }
+    ],
+    "source": "Both located 2026 stats CSVs end before W13 preparation (regular-season maxima W7 and W9). Historical 2025 stats through W18 and a schedule covering W13 do not complete the current typed query/source packet. Source-owner temporal receipt and event/player/role bridge remain unbound.",
+    "current_native_horizon": "MUST_BIND_AND_ADMIT; common T-30/T-15 alone cannot convert native kickoff-left-limit",
+    "receipt_requirements": "Opened V2 account, qualified eligible sources and expected player queries, specific private durable recipient, native-horizon/expiry and C/Website receipt; immutable output with server proof by deadline.",
+    "role_accounts": {
+      "B": {
+        "cpu": 75,
+        "controlled_wall": 510,
+        "reserve": [
+          20,
+          120
+        ]
+      },
+      "C": {
+        "cpu": 15,
+        "controlled_wall": 90,
+        "reserve": [
+          10,
+          60
+        ]
+      },
+      "two_cycle_scope": [
+        "W13",
+        "W14"
+      ],
+      "per_cycle_fit_attempts_including_companion": 13,
+      "fit_total": 26,
+      "body_metadata_reads_per_cycle": [
+        33,
+        4
+      ]
+    },
+    "C_receipts": [
+      {
+        "path": "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/ACCOUNTING.json",
+        "bytes": 6540,
+        "sha256": "5698373dcb73bbc832567807b0e7d26b2885c2cf657e5b15ec4fa5a32c3de081"
+      },
+      {
+        "path": "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/C_OWNER_ACKNOWLEDGMENTS.json",
+        "bytes": 10114,
+        "sha256": "8b0c3337d9d64dd4d64bb30e3d4d6eb28ee0a1ffe8627484d36770e008bcbb4a"
+      },
+      {
+        "path": "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/EXECUTION_DECISION.json",
+        "bytes": 41032,
+        "sha256": "7fbf18aadd1df42d6420602a77c5c381421d428d82aff7dfc12587581937a4b1"
+      },
+      {
+        "path": "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/EXPECTED.csv.gz",
+        "bytes": 2498,
+        "sha256": "fa4524032169aa03dc677c2c2043dab3ff3e783ee2b78529c9d78a5f530a46db"
+      },
+      {
+        "path": "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/ORIGIN_ADOPTIONS.json",
+        "bytes": 10689,
+        "sha256": "b86e4fc985cb8554c6c318c503d66e0edbcf4d64ff84f4035b7f0982efdbeb17"
+      },
+      {
+        "path": "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/OWNER_ORIGIN_HANDOFF.json",
+        "bytes": 7233,
+        "sha256": "3fe57b2370c1e88524edd9c7e2f40fec0e09e2feede16fa736df7daafb7eb6c6"
+      },
+      {
+        "path": "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/SOURCE_RECEIPTS.json",
+        "bytes": 59146,
+        "sha256": "5d02e011b4f534e34f758c8e873f24a8c6faa2abcff844defc8feb858be0e3ed"
+      },
+      {
+        "path": "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/W13_READINESS_20261202.json",
+        "bytes": 4717,
+        "sha256": "a7607d3e4cbe82aad80c1308ffc5ec2b4da34a8ce2e9707e3b42d60b07c74a1f"
+      },
+      {
+        "path": "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/W13_STATUS.csv",
+        "bytes": 6425,
+        "sha256": "e65d11041faa4068f99c8762938350800502da638395b0c1e7ff0f92d8f30f55"
+      },
+      {
+        "path": "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/WEEKLY_ROSTER.json",
+        "bytes": 81307,
+        "sha256": "4cbf3373dddaeeb99db767c2e6077436697b997d4192d5fd14e8fcb7ac4ffc6c"
+      }
+    ]
+  },
+  "resource_account": {
+    "account": "B existing public deterministic review and reporting",
+    "children": [
+      {
+        "cpu": 2.207507,
+        "wall": 2.2058195450008498,
+        "maxrss_kib": 370756,
+        "exit": 1
+      },
+      {
+        "cpu": 1.9632099999999997,
+        "wall": 1.9305975429997488,
+        "maxrss_kib": 370764,
+        "exit": 0
+      },
+      {
+        "cpu": 0.373959,
+        "wall": 0.3745348650008964,
+        "maxrss_kib": 49980,
+        "exit": 1
+      },
+      {
+        "cpu": 0.343184,
+        "wall": 0.3445495829982974,
+        "maxrss_kib": 50072,
+        "exit": 0
+      },
+      {
+        "cpu": 2.9683279999999996,
+        "wall": 2.9705505649981205,
+        "maxrss_kib": 370788,
+        "exit": 0
+      }
+    ],
+    "attempts_in_order": [
+      "input check stopped at overstrong appearance assumption",
+      "corrected independent panel check",
+      "Lab check stopped at mistaken one-book denominator assumption",
+      "Lab check against published multibook partition",
+      "final input check including raw-board uniqueness and signed half-line handling"
+    ],
+    "controlled_child_cpu": 7.8561879999999995,
+    "controlled_child_wall": 7.826052100997913,
+    "max_rss_kib": 370788,
+    "limitation": "Analysis, intake, source inspection, writing, publication, interpreter setup wrapper failure and coordination overhead are outside this child-meter subtotal. No scientific fits, probability forecasts, B weekly cycles, or C execution allowance consumed."
+  }
+}

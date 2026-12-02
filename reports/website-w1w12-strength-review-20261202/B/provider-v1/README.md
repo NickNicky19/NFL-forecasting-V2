@@ -44,6 +44,24 @@ The primary board is the retained pre-slate board at T−30, at most 24 hours ol
 
 B reproduced the saved-factor ablation and all published adjudicated paired intervals using 1,000 game-cluster draws, seed 20261201. Numerical, strict and ordinary-margin panels each used their own admissible comparisons. The intervals describe the observed cases. Historical quote and source-revision clocks, actual server persistence and bookmaker settlement remain unverified. Reopening an original point establishes its value, without regenerating the original peer-factor cohort. All weeks are development-exposed.
 
-**Full native ranked review remains open.** The Website execution receipt records no full native run. Its analysis branch at ee6f2f3d delivered no complete native ranked result. The Website owns the frozen native points, ordered per-arm lists and graded legs, with decision batches and predecessor commitments for any sequential claim. B can then verify each own Top 12, the ordered first-six Under prefix, statistical ticket outcome and supported continuity. The earlier single-board W12 proxy keeps its existing scope. Later-corrected history stays separate from as-of-qualified v3 and original issuance. Anytime TD bypasses this adjustment and exact chart PPR has no qualified comparison. All experimental strengths remain SHADOW.
+## Native Top 12, first six and sequential review
+
+**PASS for the delivered lists, statistical grades and supported sequential prefixes.** After the Website’s 18:08 UTC receipt, workflow 46937095569 produced artifact 15638770626. B independently reopened the 5,239,984-byte ZIP and verified its GitHub SHA-256, dfbb533920cf8c1974dae65b59f30a4da98ea95d93840a15194f0949b208729f. All five pre-grading file commitments matched. [Website workflow](https://github.com/NickNicky19/nicks-expert-nfl-picks/actions/runs/46937095569) · [B native machine review](NATIVE_LIST_REVIEW.json)
+
+B reproduced the ordered members, offer, side, point and unrounded ranking score of all 90 snapshot strength lists from full boards. B also checked 44 original board or typed-display lists against their retained originals. The 134 lists contain 1,596 graded leg views. All 45 frozen first-six Under prefixes matched in order and grade. Checks covered each candidate’s overlap and full-strength margin state on its own selected cases, all 86 grouped selection summaries, adverse weeks and unresolved outcomes. The machine review includes week-level counts and equal-week and leave-one-week-out sensitivities. These ranks use the full eligible board, including qualified fallback points.
+
+**W9–12, common pre-slate boards, original retained inputs, historical v2 model.** Each arm selected 48 Overs and 48 Unders. Each hit rate uses that arm’s own decided picks.
+
+| Strength | Top 12 Overs, W–L | Over unresolved / DNP | Top 12 Unders, W–L | Under unresolved | All-hit first-six weeks |
+|---|---:|---:|---:|---:|---:|
+| None | 27–20 (57.4%) | 0 / 1 | 31–14 (68.9%) | 3 | 1/4 |
+| Half | 23–20 (53.5%) | 4 / 1 | 34–11 (75.6%) | 3 | 1/4 |
+| Full | 24–18 (57.1%) | 5 / 1 | 36–9 (80.0%) | 3 | 1/4 |
+
+Across the seven original-input common boards, each strength had a first-six statistical hit in W12 only and at least one miss in each W6–11 prefix. The three W12 tickets share a week and overlapping picks. The later-corrected proxy supplied six common ranked weeks, W7–12. Its W6 board failed the full-board input check and produced no qualified list. The older W5 snapshot has a separate horizon.
+
+For sequential replay B checked the commit and ranking-pointer bindings, full input boards, ordering, candidate-specific occupied slots, clocks, predecessor lists, stops and grades. The trace comprises **44 consecutive updates within the reported prefixes**, 264 arm/side lists, 3,163 graded leg views and 314 carried started-game slot views. They span 14 updates in W8, nine in W9, eleven in W10, four in W11 and six in W12. W7 starts after games had begun. W9–12 each stop when a previously started player disappears from the next board. W8 covered its retained pointer changes. The trace cannot establish complete weekly serving or capture of unchanged-pointer refreshes.
+
+The corrected reconstruction used prior-game records from a December 1 feature vintage and the historical board roster as a proxy. Its results have no authenticated original-time v3 interpretation. The numerical provider review, full-board ranking review and incomplete sequential track remain separate. The study supplies statistical settlement only. All experimental strengths remain SHADOW.
 
 [Machine review and per-side results](REVIEW.json) · [Opened body hashes](OPENED_BODIES.json) · [B checker](../../../../tools/review_provider_strength_2026.py) · [Website result bodies](https://github.com/NickNicky19/nicks-expert-nfl-picks/tree/84e165b1ee2ccb422a53f3a0354c12850376ccaa/reports/matchup-strength-2026-w1-w12-v1/provider-check) · [Website execution receipt](https://github.com/NickNicky19/nicks-expert-nfl-picks/blob/ee6f2f3d8fcee3f50e5792b1eca13554daec9aec/reports/matchup-strength-2026-w1-w12-v1/EXECUTION_RECEIPT.json)

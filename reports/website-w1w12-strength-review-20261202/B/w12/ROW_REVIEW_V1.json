@@ -1,0 +1,6445 @@
+{
+  "id": "B-W12-DELIVERED-ROWS-INDEPENDENT-REVIEW-v1",
+  "UTC": "2026-12-02T17:29:43.975915+00:00",
+  "Website_revision": "6894e30222fd6523c31a4bcc726deadd91375fb3",
+  "scope": "B independently opened and calculated public delivered W12 rows; no forecast/model fit or target-source authentication. New W1-12 package remains missing.",
+  "weeks": [
+    12
+  ],
+  "counterfactual_origin": "2026-11-25T23:03:01Z",
+  "evidence_tier": "EXPOSED_DESCRIPTIVE_CONDITIONAL_COUNTERFACTUAL_PUBLISHED_BOARD_ROSTER_PROXY",
+  "disposition": "PASS_CHECKED_ARITHMETIC",
+  "scalar_checks": 42751,
+  "failures": [],
+  "arithmetic_rows": 5013,
+  "margin_thresholds_independently_supplied": true,
+  "arms": {
+    "0": {
+      "rows": 1671,
+      "unique_player_game_categories": 1671,
+      "games": 16,
+      "participation": {
+        "played": 1318,
+        "unresolved": 352,
+        "dnp": 1
+      },
+      "strict_states": {
+        "hit": 322,
+        "miss": 199,
+        "NO_REAL_OFFER": 1053,
+        "unresolved": 95,
+        "dnp": 1,
+        "abstain": 1
+      },
+      "base_sources": {
+        "literal_saved_provider_projection": 1378,
+        "corrected_history_average": 293
+      },
+      "categories": {
+        "pass_yd": {
+          "coverage": {
+            "eligible_forecasts": 51,
+            "available_forecasts": 51,
+            "decided_numerical": 29,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 28,
+            "internal_or_missing_offer": 23,
+            "strict_selected": 28,
+            "ordinary_margin_selected": 18,
+            "ordinary_margin_abstentions": 10
+          },
+          "numerical": {
+            "decided": 29,
+            "MAE": 48.37172413793104,
+            "MSE": 3902.141013793104,
+            "RMSE": 62.46711946130623,
+            "bias": 1.913793103448273
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 10,
+                "losses": 3,
+                "decided": 13,
+                "rate": 0.7692307692307693,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 10,
+                "losses": 4,
+                "decided": 14,
+                "rate": 0.7142857142857143,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 20,
+                "losses": 7,
+                "decided": 27,
+                "rate": 0.7407407407407407,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 7,
+                "losses": 1,
+                "decided": 8,
+                "rate": 0.875,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 2,
+                "decided": 10,
+                "rate": 0.8,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 15,
+                "losses": 3,
+                "decided": 18,
+                "rate": 0.8333333333333334,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_td": {
+          "coverage": {
+            "eligible_forecasts": 44,
+            "available_forecasts": 44,
+            "decided_numerical": 22,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 28,
+            "internal_or_missing_offer": 16,
+            "strict_selected": 28,
+            "ordinary_margin_selected": 23,
+            "ordinary_margin_abstentions": 5
+          },
+          "numerical": {
+            "decided": 22,
+            "MAE": 0.5127272727272727,
+            "MSE": 0.4936909090909091,
+            "RMSE": 0.7026314176656984,
+            "bias": 0.11090909090909092
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 4,
+                "losses": 4,
+                "decided": 8,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 11,
+                "losses": 2,
+                "decided": 13,
+                "rate": 0.8461538461538461,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 15,
+                "losses": 6,
+                "decided": 21,
+                "rate": 0.7142857142857143,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 3,
+                "losses": 3,
+                "decided": 6,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 10,
+                "losses": 2,
+                "decided": 12,
+                "rate": 0.8333333333333334,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 13,
+                "losses": 5,
+                "decided": 18,
+                "rate": 0.7222222222222222,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_cmp": {
+          "coverage": {
+            "eligible_forecasts": 51,
+            "available_forecasts": 51,
+            "decided_numerical": 29,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 27,
+            "internal_or_missing_offer": 24,
+            "strict_selected": 27,
+            "ordinary_margin_selected": 12,
+            "ordinary_margin_abstentions": 15
+          },
+          "numerical": {
+            "decided": 29,
+            "MAE": 4.991379310344827,
+            "MSE": 37.27232068965517,
+            "RMSE": 6.105106116166628,
+            "bias": 1.359655172413793
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 6,
+                "losses": 7,
+                "decided": 13,
+                "rate": 0.46153846153846156,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 5,
+                "decided": 13,
+                "rate": 0.6153846153846154,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 14,
+                "losses": 12,
+                "decided": 26,
+                "rate": 0.5384615384615384,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 3,
+                "losses": 3,
+                "decided": 6,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 5,
+                "losses": 1,
+                "decided": 6,
+                "rate": 0.8333333333333334,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 8,
+                "losses": 4,
+                "decided": 12,
+                "rate": 0.6666666666666666,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_att": {
+          "coverage": {
+            "eligible_forecasts": 52,
+            "available_forecasts": 52,
+            "decided_numerical": 30,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 27,
+            "internal_or_missing_offer": 25,
+            "strict_selected": 27,
+            "ordinary_margin_selected": 13,
+            "ordinary_margin_abstentions": 14
+          },
+          "numerical": {
+            "decided": 30,
+            "MAE": 7.296333333333333,
+            "MSE": 75.39429666666668,
+            "RMSE": 8.682988924711736,
+            "bias": 2.5970000000000004
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 5,
+                "losses": 7,
+                "decided": 12,
+                "rate": 0.4166666666666667,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 10,
+                "losses": 4,
+                "decided": 14,
+                "rate": 0.7142857142857143,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 15,
+                "losses": 11,
+                "decided": 26,
+                "rate": 0.5769230769230769,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 1,
+                "losses": 1,
+                "decided": 2,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 3,
+                "decided": 11,
+                "rate": 0.7272727272727273,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 9,
+                "losses": 4,
+                "decided": 13,
+                "rate": 0.6923076923076923,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_int": {
+          "coverage": {
+            "eligible_forecasts": 42,
+            "available_forecasts": 42,
+            "decided_numerical": 17,
+            "unknown_numerical_outcomes": 25,
+            "actual_offer_available": 18,
+            "internal_or_missing_offer": 24,
+            "strict_selected": 18,
+            "ordinary_margin_selected": 10,
+            "ordinary_margin_abstentions": 8
+          },
+          "numerical": {
+            "decided": 17,
+            "MAE": 0.8158823529411765,
+            "MSE": 1.0051823529411765,
+            "RMSE": 1.0025878280435967,
+            "bias": -0.8041176470588235
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 8,
+                "losses": 0,
+                "decided": 8,
+                "rate": 1.0,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 0,
+                "losses": 5,
+                "decided": 5,
+                "rate": 0.0,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 8,
+                "losses": 5,
+                "decided": 13,
+                "rate": 0.6153846153846154,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 6,
+                "losses": 0,
+                "decided": 6,
+                "rate": 1.0,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 0,
+                "losses": 1,
+                "decided": 1,
+                "rate": 0.0,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 6,
+                "losses": 1,
+                "decided": 7,
+                "rate": 0.8571428571428571,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rush_yd": {
+          "coverage": {
+            "eligible_forecasts": 179,
+            "available_forecasts": 179,
+            "decided_numerical": 97,
+            "unknown_numerical_outcomes": 82,
+            "actual_offer_available": 73,
+            "internal_or_missing_offer": 106,
+            "strict_selected": 73,
+            "ordinary_margin_selected": 47,
+            "ordinary_margin_abstentions": 26
+          },
+          "numerical": {
+            "decided": 97,
+            "MAE": 19.91443298969072,
+            "MSE": 960.3112288659794,
+            "RMSE": 30.988888796889434,
+            "bias": -4.25979381443299
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 31,
+                "losses": 23,
+                "decided": 54,
+                "rate": 0.5740740740740741,
+                "pushes": 0,
+                "unknown": 8,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 3,
+                "decided": 11,
+                "rate": 0.7272727272727273,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 39,
+                "losses": 26,
+                "decided": 65,
+                "rate": 0.6,
+                "pushes": 0,
+                "unknown": 8,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 19,
+                "losses": 19,
+                "decided": 38,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 4,
+                "losses": 0,
+                "decided": 4,
+                "rate": 1.0,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 23,
+                "losses": 19,
+                "decided": 42,
+                "rate": 0.5476190476190477,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rush_att": {
+          "coverage": {
+            "eligible_forecasts": 127,
+            "available_forecasts": 127,
+            "decided_numerical": 69,
+            "unknown_numerical_outcomes": 58,
+            "actual_offer_available": 39,
+            "internal_or_missing_offer": 88,
+            "strict_selected": 39,
+            "ordinary_margin_selected": 27,
+            "ordinary_margin_abstentions": 12
+          },
+          "numerical": {
+            "decided": 69,
+            "MAE": 3.6271014492753624,
+            "MSE": 23.909181159420292,
+            "RMSE": 4.889701540934814,
+            "bias": -0.912608695652174
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 11,
+                "losses": 13,
+                "decided": 24,
+                "rate": 0.4583333333333333,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 10,
+                "losses": 4,
+                "decided": 14,
+                "rate": 0.7142857142857143,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 21,
+                "losses": 17,
+                "decided": 38,
+                "rate": 0.5526315789473685,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 7,
+                "losses": 11,
+                "decided": 18,
+                "rate": 0.3888888888888889,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 2,
+                "decided": 9,
+                "rate": 0.7777777777777778,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 14,
+                "losses": 13,
+                "decided": 27,
+                "rate": 0.5185185185185185,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rec": {
+          "coverage": {
+            "eligible_forecasts": 443,
+            "available_forecasts": 443,
+            "decided_numerical": 208,
+            "unknown_numerical_outcomes": 235,
+            "actual_offer_available": 171,
+            "internal_or_missing_offer": 272,
+            "strict_selected": 170,
+            "strict_abstentions": 1,
+            "ordinary_margin_selected": 107,
+            "ordinary_margin_abstentions": 64
+          },
+          "numerical": {
+            "decided": 208,
+            "MAE": 1.3317788461538462,
+            "MSE": 3.04755625,
+            "RMSE": 1.7457251358676142,
+            "bias": -0.4229326923076923
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 45,
+                "losses": 27,
+                "decided": 72,
+                "rate": 0.625,
+                "pushes": 0,
+                "unknown": 18,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 44,
+                "losses": 23,
+                "decided": 67,
+                "rate": 0.6567164179104478,
+                "pushes": 0,
+                "unknown": 13,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 89,
+                "losses": 50,
+                "decided": 139,
+                "rate": 0.6402877697841727,
+                "pushes": 0,
+                "unknown": 31,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 29,
+                "losses": 14,
+                "decided": 43,
+                "rate": 0.6744186046511628,
+                "pushes": 0,
+                "unknown": 11,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 28,
+                "losses": 15,
+                "decided": 43,
+                "rate": 0.6511627906976745,
+                "pushes": 0,
+                "unknown": 10,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 57,
+                "losses": 29,
+                "decided": 86,
+                "rate": 0.6627906976744186,
+                "pushes": 0,
+                "unknown": 21,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rec_yd": {
+          "coverage": {
+            "eligible_forecasts": 443,
+            "available_forecasts": 443,
+            "decided_numerical": 206,
+            "unknown_numerical_outcomes": 237,
+            "actual_offer_available": 173,
+            "internal_or_missing_offer": 270,
+            "strict_selected": 173,
+            "ordinary_margin_selected": 109,
+            "ordinary_margin_abstentions": 64
+          },
+          "numerical": {
+            "decided": 206,
+            "MAE": 18.338106796116506,
+            "MSE": 692.4547131067961,
+            "RMSE": 26.31453425593537,
+            "bias": -6.149466019417476
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 64,
+                "losses": 40,
+                "decided": 104,
+                "rate": 0.6153846153846154,
+                "pushes": 0,
+                "unknown": 29,
+                "dnp": 1
+              },
+              "under": {
+                "wins": 20,
+                "losses": 15,
+                "decided": 35,
+                "rate": 0.5714285714285714,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 84,
+                "losses": 55,
+                "decided": 139,
+                "rate": 0.60431654676259,
+                "pushes": 0,
+                "unknown": 33,
+                "dnp": 1
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 46,
+                "losses": 29,
+                "decided": 75,
+                "rate": 0.6133333333333333,
+                "pushes": 0,
+                "unknown": 20,
+                "dnp": 1
+              },
+              "under": {
+                "wins": 8,
+                "losses": 5,
+                "decided": 13,
+                "rate": 0.6153846153846154,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 54,
+                "losses": 34,
+                "decided": 88,
+                "rate": 0.6136363636363636,
+                "pushes": 0,
+                "unknown": 20,
+                "dnp": 1
+              }
+            }
+          }
+        },
+        "rush_rec_yd": {
+          "coverage": {
+            "eligible_forecasts": 239,
+            "available_forecasts": 239,
+            "decided_numerical": 58,
+            "unknown_numerical_outcomes": 181,
+            "actual_offer_available": 34,
+            "internal_or_missing_offer": 205,
+            "strict_selected": 34,
+            "ordinary_margin_selected": 20,
+            "ordinary_margin_abstentions": 14
+          },
+          "numerical": {
+            "decided": 58,
+            "MAE": 29.995172413793103,
+            "MSE": 1909.9301758620688,
+            "RMSE": 43.702747921178464,
+            "bias": -16.04310344827586
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 10,
+                "losses": 4,
+                "decided": 14,
+                "rate": 0.7142857142857143,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 6,
+                "decided": 13,
+                "rate": 0.5384615384615384,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 17,
+                "losses": 10,
+                "decided": 27,
+                "rate": 0.6296296296296297,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 7,
+                "losses": 4,
+                "decided": 11,
+                "rate": 0.6363636363636364,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 2,
+                "losses": 3,
+                "decided": 5,
+                "rate": 0.4,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 9,
+                "losses": 7,
+                "decided": 16,
+                "rate": 0.5625,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              }
+            }
+          }
+        }
+      },
+      "strata": {
+        "model": {
+          "available": 1378,
+          "known": 759,
+          "unknown": 619,
+          "categories": {
+            "pass_yd": {
+              "available": 32,
+              "known": 29,
+              "numerical": {
+                "decided": 29,
+                "MAE": 48.37172413793104,
+                "MSE": 3902.141013793104,
+                "RMSE": 62.46711946130623,
+                "bias": 1.913793103448273
+              }
+            },
+            "pass_td": {
+              "available": 32,
+              "known": 22,
+              "numerical": {
+                "decided": 22,
+                "MAE": 0.5127272727272727,
+                "MSE": 0.4936909090909091,
+                "RMSE": 0.7026314176656984,
+                "bias": 0.11090909090909092
+              }
+            },
+            "pass_cmp": {
+              "available": 32,
+              "known": 29,
+              "numerical": {
+                "decided": 29,
+                "MAE": 4.991379310344827,
+                "MSE": 37.27232068965517,
+                "RMSE": 6.105106116166628,
+                "bias": 1.359655172413793
+              }
+            },
+            "pass_att": {
+              "available": 32,
+              "known": 29,
+              "numerical": {
+                "decided": 29,
+                "MAE": 7.191724137931034,
+                "MSE": 74.3144827586207,
+                "RMSE": 8.620584826948848,
+                "bias": 2.3303448275862073
+              }
+            },
+            "pass_int": {
+              "available": 32,
+              "known": 17,
+              "numerical": {
+                "decided": 17,
+                "MAE": 0.8158823529411765,
+                "MSE": 1.0051823529411765,
+                "RMSE": 1.0025878280435967,
+                "bias": -0.8041176470588235
+              }
+            },
+            "rush_yd": {
+              "available": 135,
+              "known": 93,
+              "numerical": {
+                "decided": 93,
+                "MAE": 20.15763440860215,
+                "MSE": 991.4781397849463,
+                "RMSE": 31.48774586700271,
+                "bias": -4.626236559139786
+              }
+            },
+            "rush_att": {
+              "available": 103,
+              "known": 68,
+              "numerical": {
+                "decided": 68,
+                "MAE": 3.616764705882353,
+                "MSE": 23.985067647058827,
+                "RMSE": 4.897455221547087,
+                "bias": -0.9897058823529412
+              }
+            },
+            "rec": {
+              "available": 383,
+              "known": 208,
+              "numerical": {
+                "decided": 208,
+                "MAE": 1.3317788461538462,
+                "MSE": 3.04755625,
+                "RMSE": 1.7457251358676142,
+                "bias": -0.4229326923076923
+              }
+            },
+            "rec_yd": {
+              "available": 383,
+              "known": 206,
+              "numerical": {
+                "decided": 206,
+                "MAE": 18.338106796116506,
+                "MSE": 692.4547131067961,
+                "RMSE": 26.31453425593537,
+                "bias": -6.149466019417476
+              }
+            },
+            "rush_rec_yd": {
+              "available": 214,
+              "known": 58,
+              "numerical": {
+                "decided": 58,
+                "MAE": 29.995172413793103,
+                "MSE": 1909.9301758620688,
+                "RMSE": 43.702747921178464,
+                "bias": -16.04310344827586
+              }
+            }
+          }
+        },
+        "average": {
+          "available": 293,
+          "known": 6,
+          "unknown": 287,
+          "categories": {
+            "pass_yd": {
+              "available": 19,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_td": {
+              "available": 12,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_cmp": {
+              "available": 19,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_att": {
+              "available": 20,
+              "known": 1,
+              "numerical": {
+                "decided": 1,
+                "MAE": 10.33,
+                "MSE": 106.7089,
+                "RMSE": 10.33,
+                "bias": 10.33
+              }
+            },
+            "pass_int": {
+              "available": 10,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rush_yd": {
+              "available": 44,
+              "known": 4,
+              "numerical": {
+                "decided": 4,
+                "MAE": 14.26,
+                "MSE": 235.68054999999998,
+                "RMSE": 15.35189076302981,
+                "bias": 4.26
+              }
+            },
+            "rush_att": {
+              "available": 24,
+              "known": 1,
+              "numerical": {
+                "decided": 1,
+                "MAE": 4.33,
+                "MSE": 18.7489,
+                "RMSE": 4.33,
+                "bias": 4.33
+              }
+            },
+            "rec": {
+              "available": 60,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rec_yd": {
+              "available": 60,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rush_rec_yd": {
+              "available": 25,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            }
+          }
+        }
+      },
+      "strict_rows_regraded": 618
+    },
+    "0.5": {
+      "rows": 1671,
+      "unique_player_game_categories": 1671,
+      "games": 16,
+      "participation": {
+        "played": 1318,
+        "unresolved": 352,
+        "dnp": 1
+      },
+      "strict_states": {
+        "miss": 205,
+        "hit": 314,
+        "NO_REAL_OFFER": 1053,
+        "unresolved": 95,
+        "dnp": 1,
+        "abstain": 3
+      },
+      "base_sources": {
+        "literal_saved_provider_projection": 1378,
+        "corrected_history_average": 293
+      },
+      "categories": {
+        "pass_yd": {
+          "coverage": {
+            "eligible_forecasts": 51,
+            "available_forecasts": 51,
+            "decided_numerical": 29,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 28,
+            "internal_or_missing_offer": 23,
+            "strict_selected": 28,
+            "ordinary_margin_selected": 22,
+            "ordinary_margin_abstentions": 6
+          },
+          "numerical": {
+            "decided": 29,
+            "MAE": 48.73586206896552,
+            "MSE": 3899.8798275862073,
+            "RMSE": 62.44901782723414,
+            "bias": 1.6634482758620663
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 9,
+                "losses": 3,
+                "decided": 12,
+                "rate": 0.75,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 10,
+                "losses": 5,
+                "decided": 15,
+                "rate": 0.6666666666666666,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 19,
+                "losses": 8,
+                "decided": 27,
+                "rate": 0.7037037037037037,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 8,
+                "losses": 1,
+                "decided": 9,
+                "rate": 0.8888888888888888,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 4,
+                "decided": 12,
+                "rate": 0.6666666666666666,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 16,
+                "losses": 5,
+                "decided": 21,
+                "rate": 0.7619047619047619,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_td": {
+          "coverage": {
+            "eligible_forecasts": 44,
+            "available_forecasts": 44,
+            "decided_numerical": 22,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 28,
+            "internal_or_missing_offer": 16,
+            "strict_selected": 28,
+            "ordinary_margin_selected": 25,
+            "ordinary_margin_abstentions": 3
+          },
+          "numerical": {
+            "decided": 22,
+            "MAE": 0.5036363636363637,
+            "MSE": 0.4886636363636364,
+            "RMSE": 0.699044802830002,
+            "bias": 0.10454545454545452
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 4,
+                "losses": 4,
+                "decided": 8,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 11,
+                "losses": 2,
+                "decided": 13,
+                "rate": 0.8461538461538461,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 15,
+                "losses": 6,
+                "decided": 21,
+                "rate": 0.7142857142857143,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 3,
+                "losses": 3,
+                "decided": 6,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 11,
+                "losses": 2,
+                "decided": 13,
+                "rate": 0.8461538461538461,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 14,
+                "losses": 5,
+                "decided": 19,
+                "rate": 0.7368421052631579,
+                "pushes": 0,
+                "unknown": 6,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_cmp": {
+          "coverage": {
+            "eligible_forecasts": 51,
+            "available_forecasts": 51,
+            "decided_numerical": 29,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 27,
+            "internal_or_missing_offer": 24,
+            "strict_selected": 27,
+            "ordinary_margin_selected": 17,
+            "ordinary_margin_abstentions": 10
+          },
+          "numerical": {
+            "decided": 29,
+            "MAE": 4.986896551724138,
+            "MSE": 36.82123448275862,
+            "RMSE": 6.068050303248863,
+            "bias": 1.3199999999999998
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 5,
+                "losses": 7,
+                "decided": 12,
+                "rate": 0.4166666666666667,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 6,
+                "decided": 14,
+                "rate": 0.5714285714285714,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 13,
+                "losses": 13,
+                "decided": 26,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 4,
+                "losses": 5,
+                "decided": 9,
+                "rate": 0.4444444444444444,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 1,
+                "decided": 8,
+                "rate": 0.875,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 11,
+                "losses": 6,
+                "decided": 17,
+                "rate": 0.6470588235294118,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_att": {
+          "coverage": {
+            "eligible_forecasts": 52,
+            "available_forecasts": 52,
+            "decided_numerical": 30,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 27,
+            "internal_or_missing_offer": 25,
+            "strict_selected": 26,
+            "strict_abstentions": 1,
+            "ordinary_margin_selected": 16,
+            "ordinary_margin_abstentions": 11
+          },
+          "numerical": {
+            "decided": 30,
+            "MAE": 7.217666666666666,
+            "MSE": 73.64988333333334,
+            "RMSE": 8.581951021378142,
+            "bias": 2.465
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 4,
+                "losses": 4,
+                "decided": 8,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 12,
+                "losses": 5,
+                "decided": 17,
+                "rate": 0.7058823529411765,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 16,
+                "losses": 9,
+                "decided": 25,
+                "rate": 0.64,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 2,
+                "losses": 1,
+                "decided": 3,
+                "rate": 0.6666666666666666,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 9,
+                "losses": 4,
+                "decided": 13,
+                "rate": 0.6923076923076923,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 11,
+                "losses": 5,
+                "decided": 16,
+                "rate": 0.6875,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_int": {
+          "coverage": {
+            "eligible_forecasts": 42,
+            "available_forecasts": 42,
+            "decided_numerical": 17,
+            "unknown_numerical_outcomes": 25,
+            "actual_offer_available": 18,
+            "internal_or_missing_offer": 24,
+            "strict_selected": 18,
+            "ordinary_margin_selected": 11,
+            "ordinary_margin_abstentions": 7
+          },
+          "numerical": {
+            "decided": 17,
+            "MAE": 0.8347058823529412,
+            "MSE": 1.0366411764705883,
+            "RMSE": 1.0181557722031478,
+            "bias": -0.8147058823529412
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 8,
+                "losses": 0,
+                "decided": 8,
+                "rate": 1.0,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 0,
+                "losses": 5,
+                "decided": 5,
+                "rate": 0.0,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 8,
+                "losses": 5,
+                "decided": 13,
+                "rate": 0.6153846153846154,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 6,
+                "losses": 0,
+                "decided": 6,
+                "rate": 1.0,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 0,
+                "losses": 2,
+                "decided": 2,
+                "rate": 0.0,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 6,
+                "losses": 2,
+                "decided": 8,
+                "rate": 0.75,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rush_yd": {
+          "coverage": {
+            "eligible_forecasts": 179,
+            "available_forecasts": 179,
+            "decided_numerical": 97,
+            "unknown_numerical_outcomes": 82,
+            "actual_offer_available": 73,
+            "internal_or_missing_offer": 106,
+            "strict_selected": 73,
+            "ordinary_margin_selected": 51,
+            "ordinary_margin_abstentions": 22
+          },
+          "numerical": {
+            "decided": 97,
+            "MAE": 20.538556701030927,
+            "MSE": 1018.8755443298969,
+            "RMSE": 31.919829954589307,
+            "bias": -4.534845360824742
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 26,
+                "losses": 25,
+                "decided": 51,
+                "rate": 0.5098039215686274,
+                "pushes": 0,
+                "unknown": 8,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 6,
+                "losses": 8,
+                "decided": 14,
+                "rate": 0.42857142857142855,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 32,
+                "losses": 33,
+                "decided": 65,
+                "rate": 0.49230769230769234,
+                "pushes": 0,
+                "unknown": 8,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 19,
+                "losses": 17,
+                "decided": 36,
+                "rate": 0.5277777777777778,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 6,
+                "losses": 2,
+                "decided": 8,
+                "rate": 0.75,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 25,
+                "losses": 19,
+                "decided": 44,
+                "rate": 0.5681818181818182,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rush_att": {
+          "coverage": {
+            "eligible_forecasts": 127,
+            "available_forecasts": 127,
+            "decided_numerical": 69,
+            "unknown_numerical_outcomes": 58,
+            "actual_offer_available": 39,
+            "internal_or_missing_offer": 88,
+            "strict_selected": 39,
+            "ordinary_margin_selected": 28,
+            "ordinary_margin_abstentions": 11
+          },
+          "numerical": {
+            "decided": 69,
+            "MAE": 3.707971014492754,
+            "MSE": 24.970801449275363,
+            "RMSE": 4.99707929187394,
+            "bias": -0.9424637681159421
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 11,
+                "losses": 13,
+                "decided": 24,
+                "rate": 0.4583333333333333,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 10,
+                "losses": 4,
+                "decided": 14,
+                "rate": 0.7142857142857143,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 21,
+                "losses": 17,
+                "decided": 38,
+                "rate": 0.5526315789473685,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 6,
+                "losses": 12,
+                "decided": 18,
+                "rate": 0.3333333333333333,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 3,
+                "decided": 10,
+                "rate": 0.7,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 13,
+                "losses": 15,
+                "decided": 28,
+                "rate": 0.4642857142857143,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rec": {
+          "coverage": {
+            "eligible_forecasts": 443,
+            "available_forecasts": 443,
+            "decided_numerical": 208,
+            "unknown_numerical_outcomes": 235,
+            "actual_offer_available": 171,
+            "internal_or_missing_offer": 272,
+            "strict_selected": 169,
+            "strict_abstentions": 2,
+            "ordinary_margin_selected": 110,
+            "ordinary_margin_abstentions": 61
+          },
+          "numerical": {
+            "decided": 208,
+            "MAE": 1.3327403846153847,
+            "MSE": 3.0289447115384616,
+            "RMSE": 1.7403863684649055,
+            "bias": -0.43591346153846156
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 45,
+                "losses": 26,
+                "decided": 71,
+                "rate": 0.6338028169014085,
+                "pushes": 0,
+                "unknown": 18,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 44,
+                "losses": 23,
+                "decided": 67,
+                "rate": 0.6567164179104478,
+                "pushes": 0,
+                "unknown": 13,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 89,
+                "losses": 49,
+                "decided": 138,
+                "rate": 0.644927536231884,
+                "pushes": 0,
+                "unknown": 31,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 27,
+                "losses": 13,
+                "decided": 40,
+                "rate": 0.675,
+                "pushes": 0,
+                "unknown": 13,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 35,
+                "losses": 16,
+                "decided": 51,
+                "rate": 0.6862745098039216,
+                "pushes": 0,
+                "unknown": 6,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 62,
+                "losses": 29,
+                "decided": 91,
+                "rate": 0.6813186813186813,
+                "pushes": 0,
+                "unknown": 19,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rec_yd": {
+          "coverage": {
+            "eligible_forecasts": 443,
+            "available_forecasts": 443,
+            "decided_numerical": 206,
+            "unknown_numerical_outcomes": 237,
+            "actual_offer_available": 173,
+            "internal_or_missing_offer": 270,
+            "strict_selected": 173,
+            "ordinary_margin_selected": 100,
+            "ordinary_margin_abstentions": 73
+          },
+          "numerical": {
+            "decided": 206,
+            "MAE": 18.565825242718446,
+            "MSE": 705.7249359223301,
+            "RMSE": 26.565483920349166,
+            "bias": -6.485339805825243
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 62,
+                "losses": 37,
+                "decided": 99,
+                "rate": 0.6262626262626263,
+                "pushes": 0,
+                "unknown": 30,
+                "dnp": 1
+              },
+              "under": {
+                "wins": 23,
+                "losses": 17,
+                "decided": 40,
+                "rate": 0.575,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 85,
+                "losses": 54,
+                "decided": 139,
+                "rate": 0.6115107913669064,
+                "pushes": 0,
+                "unknown": 33,
+                "dnp": 1
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 44,
+                "losses": 23,
+                "decided": 67,
+                "rate": 0.6567164179104478,
+                "pushes": 0,
+                "unknown": 20,
+                "dnp": 1
+              },
+              "under": {
+                "wins": 8,
+                "losses": 4,
+                "decided": 12,
+                "rate": 0.6666666666666666,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 52,
+                "losses": 27,
+                "decided": 79,
+                "rate": 0.6582278481012658,
+                "pushes": 0,
+                "unknown": 20,
+                "dnp": 1
+              }
+            }
+          }
+        },
+        "rush_rec_yd": {
+          "coverage": {
+            "eligible_forecasts": 239,
+            "available_forecasts": 239,
+            "decided_numerical": 58,
+            "unknown_numerical_outcomes": 181,
+            "actual_offer_available": 34,
+            "internal_or_missing_offer": 205,
+            "strict_selected": 34,
+            "ordinary_margin_selected": 22,
+            "ordinary_margin_abstentions": 12
+          },
+          "numerical": {
+            "decided": 58,
+            "MAE": 31.07862068965517,
+            "MSE": 2051.3795931034483,
+            "RMSE": 45.292158185534156,
+            "bias": -16.541379310344826
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 9,
+                "losses": 4,
+                "decided": 13,
+                "rate": 0.6923076923076923,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 7,
+                "decided": 14,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 16,
+                "losses": 11,
+                "decided": 27,
+                "rate": 0.5925925925925926,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 6,
+                "losses": 4,
+                "decided": 10,
+                "rate": 0.6,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 6,
+                "losses": 3,
+                "decided": 9,
+                "rate": 0.6666666666666666,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 12,
+                "losses": 7,
+                "decided": 19,
+                "rate": 0.631578947368421,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              }
+            }
+          }
+        }
+      },
+      "strata": {
+        "model": {
+          "available": 1378,
+          "known": 759,
+          "unknown": 619,
+          "categories": {
+            "pass_yd": {
+              "available": 32,
+              "known": 29,
+              "numerical": {
+                "decided": 29,
+                "MAE": 48.73586206896552,
+                "MSE": 3899.8798275862073,
+                "RMSE": 62.44901782723414,
+                "bias": 1.6634482758620663
+              }
+            },
+            "pass_td": {
+              "available": 32,
+              "known": 22,
+              "numerical": {
+                "decided": 22,
+                "MAE": 0.5036363636363637,
+                "MSE": 0.4886636363636364,
+                "RMSE": 0.699044802830002,
+                "bias": 0.10454545454545452
+              }
+            },
+            "pass_cmp": {
+              "available": 32,
+              "known": 29,
+              "numerical": {
+                "decided": 29,
+                "MAE": 4.986896551724138,
+                "MSE": 36.82123448275862,
+                "RMSE": 6.068050303248863,
+                "bias": 1.3199999999999998
+              }
+            },
+            "pass_att": {
+              "available": 32,
+              "known": 29,
+              "numerical": {
+                "decided": 29,
+                "MAE": 7.110344827586207,
+                "MSE": 72.50991724137931,
+                "RMSE": 8.515275523515331,
+                "bias": 2.1937931034482756
+              }
+            },
+            "pass_int": {
+              "available": 32,
+              "known": 17,
+              "numerical": {
+                "decided": 17,
+                "MAE": 0.8347058823529412,
+                "MSE": 1.0366411764705883,
+                "RMSE": 1.0181557722031478,
+                "bias": -0.8147058823529412
+              }
+            },
+            "rush_yd": {
+              "available": 135,
+              "known": 93,
+              "numerical": {
+                "decided": 93,
+                "MAE": 20.820645161290322,
+                "MSE": 1052.6690236559139,
+                "RMSE": 32.444861282734955,
+                "bias": -4.901075268817205
+              }
+            },
+            "rush_att": {
+              "available": 103,
+              "known": 68,
+              "numerical": {
+                "decided": 68,
+                "MAE": 3.704558823529412,
+                "MSE": 25.10973088235294,
+                "RMSE": 5.010961073721581,
+                "bias": -1.014264705882353
+              }
+            },
+            "rec": {
+              "available": 383,
+              "known": 208,
+              "numerical": {
+                "decided": 208,
+                "MAE": 1.3327403846153847,
+                "MSE": 3.0289447115384616,
+                "RMSE": 1.7403863684649055,
+                "bias": -0.43591346153846156
+              }
+            },
+            "rec_yd": {
+              "available": 383,
+              "known": 206,
+              "numerical": {
+                "decided": 206,
+                "MAE": 18.565825242718446,
+                "MSE": 705.7249359223301,
+                "RMSE": 26.565483920349166,
+                "bias": -6.485339805825243
+              }
+            },
+            "rush_rec_yd": {
+              "available": 214,
+              "known": 58,
+              "numerical": {
+                "decided": 58,
+                "MAE": 31.07862068965517,
+                "MSE": 2051.3795931034483,
+                "RMSE": 45.292158185534156,
+                "bias": -16.541379310344826
+              }
+            }
+          }
+        },
+        "average": {
+          "available": 293,
+          "known": 6,
+          "unknown": 287,
+          "categories": {
+            "pass_yd": {
+              "available": 19,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_td": {
+              "available": 12,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_cmp": {
+              "available": 19,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_att": {
+              "available": 20,
+              "known": 1,
+              "numerical": {
+                "decided": 1,
+                "MAE": 10.33,
+                "MSE": 106.7089,
+                "RMSE": 10.33,
+                "bias": 10.33
+              }
+            },
+            "pass_int": {
+              "available": 10,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rush_yd": {
+              "available": 44,
+              "known": 4,
+              "numerical": {
+                "decided": 4,
+                "MAE": 13.98,
+                "MSE": 233.17715,
+                "RMSE": 15.270139161120962,
+                "bias": 3.9800000000000004
+              }
+            },
+            "rush_att": {
+              "available": 24,
+              "known": 1,
+              "numerical": {
+                "decided": 1,
+                "MAE": 3.9399999999999995,
+                "MSE": 15.523599999999997,
+                "RMSE": 3.9399999999999995,
+                "bias": 3.9399999999999995
+              }
+            },
+            "rec": {
+              "available": 60,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rec_yd": {
+              "available": 60,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rush_rec_yd": {
+              "available": 25,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            }
+          }
+        }
+      },
+      "strict_rows_regraded": 618
+    },
+    "1": {
+      "rows": 1671,
+      "unique_player_game_categories": 1671,
+      "games": 16,
+      "participation": {
+        "played": 1318,
+        "unresolved": 352,
+        "dnp": 1
+      },
+      "strict_states": {
+        "miss": 215,
+        "hit": 305,
+        "NO_REAL_OFFER": 1053,
+        "unresolved": 95,
+        "abstain": 2,
+        "dnp": 1
+      },
+      "base_sources": {
+        "literal_saved_provider_projection": 1378,
+        "corrected_history_average": 293
+      },
+      "categories": {
+        "pass_yd": {
+          "coverage": {
+            "eligible_forecasts": 51,
+            "available_forecasts": 51,
+            "decided_numerical": 29,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 28,
+            "internal_or_missing_offer": 23,
+            "strict_selected": 28,
+            "ordinary_margin_selected": 23,
+            "ordinary_margin_abstentions": 5
+          },
+          "numerical": {
+            "decided": 29,
+            "MAE": 49.702413793103446,
+            "MSE": 3973.116306896552,
+            "RMSE": 63.03266063634433,
+            "bias": 1.4541379310344784
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 9,
+                "losses": 4,
+                "decided": 13,
+                "rate": 0.6923076923076923,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 9,
+                "losses": 5,
+                "decided": 14,
+                "rate": 0.6428571428571429,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 18,
+                "losses": 9,
+                "decided": 27,
+                "rate": 0.6666666666666666,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 8,
+                "losses": 2,
+                "decided": 10,
+                "rate": 0.8,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 5,
+                "decided": 12,
+                "rate": 0.5833333333333334,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 15,
+                "losses": 7,
+                "decided": 22,
+                "rate": 0.6818181818181818,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_td": {
+          "coverage": {
+            "eligible_forecasts": 44,
+            "available_forecasts": 44,
+            "decided_numerical": 22,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 28,
+            "internal_or_missing_offer": 16,
+            "strict_selected": 28,
+            "ordinary_margin_selected": 23,
+            "ordinary_margin_abstentions": 5
+          },
+          "numerical": {
+            "decided": 22,
+            "MAE": 0.5172727272727273,
+            "MSE": 0.4927909090909091,
+            "RMSE": 0.7019906759287541,
+            "bias": 0.09727272727272726
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 4,
+                "losses": 4,
+                "decided": 8,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 11,
+                "losses": 2,
+                "decided": 13,
+                "rate": 0.8461538461538461,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 15,
+                "losses": 6,
+                "decided": 21,
+                "rate": 0.7142857142857143,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 3,
+                "losses": 3,
+                "decided": 6,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 10,
+                "losses": 2,
+                "decided": 12,
+                "rate": 0.8333333333333334,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 13,
+                "losses": 5,
+                "decided": 18,
+                "rate": 0.7222222222222222,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_cmp": {
+          "coverage": {
+            "eligible_forecasts": 51,
+            "available_forecasts": 51,
+            "decided_numerical": 29,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 27,
+            "internal_or_missing_offer": 24,
+            "strict_selected": 27,
+            "ordinary_margin_selected": 21,
+            "ordinary_margin_abstentions": 6
+          },
+          "numerical": {
+            "decided": 29,
+            "MAE": 4.978620689655172,
+            "MSE": 36.999606896551725,
+            "RMSE": 6.082730217307992,
+            "bias": 1.28
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 5,
+                "losses": 7,
+                "decided": 12,
+                "rate": 0.4166666666666667,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 6,
+                "decided": 14,
+                "rate": 0.5714285714285714,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 13,
+                "losses": 13,
+                "decided": 26,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 3,
+                "losses": 7,
+                "decided": 10,
+                "rate": 0.3,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 3,
+                "decided": 11,
+                "rate": 0.7272727272727273,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 11,
+                "losses": 10,
+                "decided": 21,
+                "rate": 0.5238095238095238,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_att": {
+          "coverage": {
+            "eligible_forecasts": 52,
+            "available_forecasts": 52,
+            "decided_numerical": 30,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 27,
+            "internal_or_missing_offer": 25,
+            "strict_selected": 27,
+            "ordinary_margin_selected": 17,
+            "ordinary_margin_abstentions": 10
+          },
+          "numerical": {
+            "decided": 30,
+            "MAE": 7.163666666666666,
+            "MSE": 73.06360333333332,
+            "RMSE": 8.547725038472711,
+            "bias": 2.3356666666666666
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 4,
+                "losses": 3,
+                "decided": 7,
+                "rate": 0.5714285714285714,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 14,
+                "losses": 5,
+                "decided": 19,
+                "rate": 0.7368421052631579,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 18,
+                "losses": 8,
+                "decided": 26,
+                "rate": 0.6923076923076923,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 2,
+                "losses": 2,
+                "decided": 4,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 5,
+                "decided": 13,
+                "rate": 0.6153846153846154,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 10,
+                "losses": 7,
+                "decided": 17,
+                "rate": 0.5882352941176471,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_int": {
+          "coverage": {
+            "eligible_forecasts": 42,
+            "available_forecasts": 42,
+            "decided_numerical": 17,
+            "unknown_numerical_outcomes": 25,
+            "actual_offer_available": 18,
+            "internal_or_missing_offer": 24,
+            "strict_selected": 18,
+            "ordinary_margin_selected": 11,
+            "ordinary_margin_abstentions": 7
+          },
+          "numerical": {
+            "decided": 17,
+            "MAE": 0.8617647058823529,
+            "MSE": 1.0710176470588235,
+            "RMSE": 1.0348998246491414,
+            "bias": -0.8252941176470588
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 8,
+                "losses": 0,
+                "decided": 8,
+                "rate": 1.0,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 0,
+                "losses": 5,
+                "decided": 5,
+                "rate": 0.0,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 8,
+                "losses": 5,
+                "decided": 13,
+                "rate": 0.6153846153846154,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 5,
+                "losses": 0,
+                "decided": 5,
+                "rate": 1.0,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 0,
+                "losses": 3,
+                "decided": 3,
+                "rate": 0.0,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 5,
+                "losses": 3,
+                "decided": 8,
+                "rate": 0.625,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rush_yd": {
+          "coverage": {
+            "eligible_forecasts": 179,
+            "available_forecasts": 179,
+            "decided_numerical": 97,
+            "unknown_numerical_outcomes": 82,
+            "actual_offer_available": 73,
+            "internal_or_missing_offer": 106,
+            "strict_selected": 72,
+            "strict_abstentions": 1,
+            "ordinary_margin_selected": 54,
+            "ordinary_margin_abstentions": 19
+          },
+          "numerical": {
+            "decided": 97,
+            "MAE": 21.23979381443299,
+            "MSE": 1089.7294453608247,
+            "RMSE": 33.0110503522809,
+            "bias": -4.8070103092783505
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 24,
+                "losses": 24,
+                "decided": 48,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 8,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 9,
+                "decided": 16,
+                "rate": 0.4375,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 31,
+                "losses": 33,
+                "decided": 64,
+                "rate": 0.484375,
+                "pushes": 0,
+                "unknown": 8,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 19,
+                "losses": 17,
+                "decided": 36,
+                "rate": 0.5277777777777778,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 4,
+                "decided": 11,
+                "rate": 0.6363636363636364,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 26,
+                "losses": 21,
+                "decided": 47,
+                "rate": 0.5531914893617021,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rush_att": {
+          "coverage": {
+            "eligible_forecasts": 127,
+            "available_forecasts": 127,
+            "decided_numerical": 69,
+            "unknown_numerical_outcomes": 58,
+            "actual_offer_available": 39,
+            "internal_or_missing_offer": 88,
+            "strict_selected": 39,
+            "ordinary_margin_selected": 28,
+            "ordinary_margin_abstentions": 11
+          },
+          "numerical": {
+            "decided": 69,
+            "MAE": 3.7994202898550724,
+            "MSE": 26.446901449275362,
+            "RMSE": 5.142655097250384,
+            "bias": -0.9707246376811594
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 9,
+                "losses": 13,
+                "decided": 22,
+                "rate": 0.4090909090909091,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 10,
+                "losses": 6,
+                "decided": 16,
+                "rate": 0.625,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 19,
+                "losses": 19,
+                "decided": 38,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 6,
+                "losses": 11,
+                "decided": 17,
+                "rate": 0.35294117647058826,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 4,
+                "decided": 11,
+                "rate": 0.6363636363636364,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 13,
+                "losses": 15,
+                "decided": 28,
+                "rate": 0.4642857142857143,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rec": {
+          "coverage": {
+            "eligible_forecasts": 443,
+            "available_forecasts": 443,
+            "decided_numerical": 208,
+            "unknown_numerical_outcomes": 235,
+            "actual_offer_available": 171,
+            "internal_or_missing_offer": 272,
+            "strict_selected": 170,
+            "strict_abstentions": 1,
+            "ordinary_margin_selected": 105,
+            "ordinary_margin_abstentions": 66
+          },
+          "numerical": {
+            "decided": 208,
+            "MAE": 1.3439903846153847,
+            "MSE": 3.0448927884615387,
+            "RMSE": 1.7449621166264724,
+            "bias": -0.44908653846153845
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 37,
+                "losses": 25,
+                "decided": 62,
+                "rate": 0.5967741935483871,
+                "pushes": 0,
+                "unknown": 17,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 46,
+                "losses": 31,
+                "decided": 77,
+                "rate": 0.5974025974025974,
+                "pushes": 0,
+                "unknown": 14,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 83,
+                "losses": 56,
+                "decided": 139,
+                "rate": 0.5971223021582733,
+                "pushes": 0,
+                "unknown": 31,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 26,
+                "losses": 11,
+                "decided": 37,
+                "rate": 0.7027027027027027,
+                "pushes": 0,
+                "unknown": 13,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 35,
+                "losses": 16,
+                "decided": 51,
+                "rate": 0.6862745098039216,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 61,
+                "losses": 27,
+                "decided": 88,
+                "rate": 0.6931818181818182,
+                "pushes": 0,
+                "unknown": 17,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rec_yd": {
+          "coverage": {
+            "eligible_forecasts": 443,
+            "available_forecasts": 443,
+            "decided_numerical": 206,
+            "unknown_numerical_outcomes": 237,
+            "actual_offer_available": 173,
+            "internal_or_missing_offer": 270,
+            "strict_selected": 173,
+            "ordinary_margin_selected": 104,
+            "ordinary_margin_abstentions": 69
+          },
+          "numerical": {
+            "decided": 206,
+            "MAE": 18.905,
+            "MSE": 726.8490810679612,
+            "RMSE": 26.960138743485004,
+            "bias": -6.824223300970874
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 60,
+                "losses": 35,
+                "decided": 95,
+                "rate": 0.631578947368421,
+                "pushes": 0,
+                "unknown": 29,
+                "dnp": 1
+              },
+              "under": {
+                "wins": 25,
+                "losses": 19,
+                "decided": 44,
+                "rate": 0.5681818181818182,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 85,
+                "losses": 54,
+                "decided": 139,
+                "rate": 0.6115107913669064,
+                "pushes": 0,
+                "unknown": 33,
+                "dnp": 1
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 41,
+                "losses": 25,
+                "decided": 66,
+                "rate": 0.6212121212121212,
+                "pushes": 0,
+                "unknown": 19,
+                "dnp": 1
+              },
+              "under": {
+                "wins": 10,
+                "losses": 8,
+                "decided": 18,
+                "rate": 0.5555555555555556,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 51,
+                "losses": 33,
+                "decided": 84,
+                "rate": 0.6071428571428571,
+                "pushes": 0,
+                "unknown": 19,
+                "dnp": 1
+              }
+            }
+          }
+        },
+        "rush_rec_yd": {
+          "coverage": {
+            "eligible_forecasts": 239,
+            "available_forecasts": 239,
+            "decided_numerical": 58,
+            "unknown_numerical_outcomes": 181,
+            "actual_offer_available": 34,
+            "internal_or_missing_offer": 205,
+            "strict_selected": 34,
+            "ordinary_margin_selected": 24,
+            "ordinary_margin_abstentions": 10
+          },
+          "numerical": {
+            "decided": 58,
+            "MAE": 32.43689655172414,
+            "MSE": 2218.489968965517,
+            "RMSE": 47.10084891979673,
+            "bias": -17.055862068965517
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 8,
+                "losses": 4,
+                "decided": 12,
+                "rate": 0.6666666666666666,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 8,
+                "decided": 15,
+                "rate": 0.4666666666666667,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 15,
+                "losses": 12,
+                "decided": 27,
+                "rate": 0.5555555555555556,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 5,
+                "losses": 4,
+                "decided": 9,
+                "rate": 0.5555555555555556,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 6,
+                "losses": 6,
+                "decided": 12,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 11,
+                "losses": 10,
+                "decided": 21,
+                "rate": 0.5238095238095238,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              }
+            }
+          }
+        }
+      },
+      "strata": {
+        "model": {
+          "available": 1378,
+          "known": 759,
+          "unknown": 619,
+          "categories": {
+            "pass_yd": {
+              "available": 32,
+              "known": 29,
+              "numerical": {
+                "decided": 29,
+                "MAE": 49.702413793103446,
+                "MSE": 3973.116306896552,
+                "RMSE": 63.03266063634433,
+                "bias": 1.4541379310344784
+              }
+            },
+            "pass_td": {
+              "available": 32,
+              "known": 22,
+              "numerical": {
+                "decided": 22,
+                "MAE": 0.5172727272727273,
+                "MSE": 0.4927909090909091,
+                "RMSE": 0.7019906759287541,
+                "bias": 0.09727272727272726
+              }
+            },
+            "pass_cmp": {
+              "available": 32,
+              "known": 29,
+              "numerical": {
+                "decided": 29,
+                "MAE": 4.978620689655172,
+                "MSE": 36.999606896551725,
+                "RMSE": 6.082730217307992,
+                "bias": 1.28
+              }
+            },
+            "pass_att": {
+              "available": 32,
+              "known": 29,
+              "numerical": {
+                "decided": 29,
+                "MAE": 7.054482758620689,
+                "MSE": 71.90342068965516,
+                "RMSE": 8.479588474074385,
+                "bias": 2.0599999999999996
+              }
+            },
+            "pass_int": {
+              "available": 32,
+              "known": 17,
+              "numerical": {
+                "decided": 17,
+                "MAE": 0.8617647058823529,
+                "MSE": 1.0710176470588235,
+                "RMSE": 1.0348998246491414,
+                "bias": -0.8252941176470588
+              }
+            },
+            "rush_yd": {
+              "available": 135,
+              "known": 93,
+              "numerical": {
+                "decided": 93,
+                "MAE": 21.56451612903226,
+                "MSE": 1126.5944967741934,
+                "RMSE": 33.564780600715885,
+                "bias": -5.17247311827957
+              }
+            },
+            "rush_att": {
+              "available": 103,
+              "known": 68,
+              "numerical": {
+                "decided": 68,
+                "MAE": 3.803235294117647,
+                "MSE": 26.65153823529412,
+                "RMSE": 5.162512783063507,
+                "bias": -1.0370588235294118
+              }
+            },
+            "rec": {
+              "available": 383,
+              "known": 208,
+              "numerical": {
+                "decided": 208,
+                "MAE": 1.3439903846153847,
+                "MSE": 3.0448927884615387,
+                "RMSE": 1.7449621166264724,
+                "bias": -0.44908653846153845
+              }
+            },
+            "rec_yd": {
+              "available": 383,
+              "known": 206,
+              "numerical": {
+                "decided": 206,
+                "MAE": 18.905,
+                "MSE": 726.8490810679612,
+                "RMSE": 26.960138743485004,
+                "bias": -6.824223300970874
+              }
+            },
+            "rush_rec_yd": {
+              "available": 214,
+              "known": 58,
+              "numerical": {
+                "decided": 58,
+                "MAE": 32.43689655172414,
+                "MSE": 2218.489968965517,
+                "RMSE": 47.10084891979673,
+                "bias": -17.055862068965517
+              }
+            }
+          }
+        },
+        "average": {
+          "available": 293,
+          "known": 6,
+          "unknown": 287,
+          "categories": {
+            "pass_yd": {
+              "available": 19,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_td": {
+              "available": 12,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_cmp": {
+              "available": 19,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_att": {
+              "available": 20,
+              "known": 1,
+              "numerical": {
+                "decided": 1,
+                "MAE": 10.33,
+                "MSE": 106.7089,
+                "RMSE": 10.33,
+                "bias": 10.33
+              }
+            },
+            "pass_int": {
+              "available": 10,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rush_yd": {
+              "available": 44,
+              "known": 4,
+              "numerical": {
+                "decided": 4,
+                "MAE": 13.690000000000001,
+                "MSE": 232.61700000000002,
+                "RMSE": 15.25178678057099,
+                "bias": 3.6900000000000004
+              }
+            },
+            "rush_att": {
+              "available": 24,
+              "known": 1,
+              "numerical": {
+                "decided": 1,
+                "MAE": 3.539999999999999,
+                "MSE": 12.531599999999994,
+                "RMSE": 3.539999999999999,
+                "bias": 3.539999999999999
+              }
+            },
+            "rec": {
+              "available": 60,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rec_yd": {
+              "available": 60,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rush_rec_yd": {
+              "available": 25,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            }
+          }
+        }
+      },
+      "strict_rows_regraded": 618
+    },
+    "published_reference": {
+      "rows": 1671,
+      "unique_player_game_categories": 1671,
+      "games": 16,
+      "participation": {
+        "played": 1318,
+        "unresolved": 352,
+        "dnp": 1
+      },
+      "strict_states": {
+        "miss": 214,
+        "hit": 306,
+        "NO_REAL_OFFER": 1053,
+        "unresolved": 95,
+        "abstain": 2,
+        "dnp": 1
+      },
+      "base_sources": {
+        "None": 1671
+      },
+      "categories": {
+        "pass_yd": {
+          "coverage": {
+            "eligible_forecasts": 51,
+            "available_forecasts": 51,
+            "decided_numerical": 29,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 28,
+            "internal_or_missing_offer": 23,
+            "strict_selected": 28,
+            "ordinary_margin_selected": 23,
+            "ordinary_margin_abstentions": 5
+          },
+          "numerical": {
+            "decided": 29,
+            "MAE": 49.702413793103446,
+            "MSE": 3973.116306896552,
+            "RMSE": 63.03266063634433,
+            "bias": 1.4541379310344784
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 9,
+                "losses": 4,
+                "decided": 13,
+                "rate": 0.6923076923076923,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 9,
+                "losses": 5,
+                "decided": 14,
+                "rate": 0.6428571428571429,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 18,
+                "losses": 9,
+                "decided": 27,
+                "rate": 0.6666666666666666,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 8,
+                "losses": 2,
+                "decided": 10,
+                "rate": 0.8,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 5,
+                "decided": 12,
+                "rate": 0.5833333333333334,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 15,
+                "losses": 7,
+                "decided": 22,
+                "rate": 0.6818181818181818,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_td": {
+          "coverage": {
+            "eligible_forecasts": 44,
+            "available_forecasts": 44,
+            "decided_numerical": 22,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 28,
+            "internal_or_missing_offer": 16,
+            "strict_selected": 28,
+            "ordinary_margin_selected": 23,
+            "ordinary_margin_abstentions": 5
+          },
+          "numerical": {
+            "decided": 22,
+            "MAE": 0.5172727272727273,
+            "MSE": 0.4927909090909091,
+            "RMSE": 0.7019906759287541,
+            "bias": 0.09727272727272726
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 4,
+                "losses": 4,
+                "decided": 8,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 11,
+                "losses": 2,
+                "decided": 13,
+                "rate": 0.8461538461538461,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 15,
+                "losses": 6,
+                "decided": 21,
+                "rate": 0.7142857142857143,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 3,
+                "losses": 3,
+                "decided": 6,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 10,
+                "losses": 2,
+                "decided": 12,
+                "rate": 0.8333333333333334,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 13,
+                "losses": 5,
+                "decided": 18,
+                "rate": 0.7222222222222222,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_cmp": {
+          "coverage": {
+            "eligible_forecasts": 51,
+            "available_forecasts": 51,
+            "decided_numerical": 29,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 27,
+            "internal_or_missing_offer": 24,
+            "strict_selected": 27,
+            "ordinary_margin_selected": 21,
+            "ordinary_margin_abstentions": 6
+          },
+          "numerical": {
+            "decided": 29,
+            "MAE": 4.978620689655172,
+            "MSE": 36.999606896551725,
+            "RMSE": 6.082730217307992,
+            "bias": 1.28
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 5,
+                "losses": 7,
+                "decided": 12,
+                "rate": 0.4166666666666667,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 6,
+                "decided": 14,
+                "rate": 0.5714285714285714,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 13,
+                "losses": 13,
+                "decided": 26,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 3,
+                "losses": 7,
+                "decided": 10,
+                "rate": 0.3,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 3,
+                "decided": 11,
+                "rate": 0.7272727272727273,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 11,
+                "losses": 10,
+                "decided": 21,
+                "rate": 0.5238095238095238,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_att": {
+          "coverage": {
+            "eligible_forecasts": 52,
+            "available_forecasts": 52,
+            "decided_numerical": 30,
+            "unknown_numerical_outcomes": 22,
+            "actual_offer_available": 27,
+            "internal_or_missing_offer": 25,
+            "strict_selected": 27,
+            "ordinary_margin_selected": 17,
+            "ordinary_margin_abstentions": 10
+          },
+          "numerical": {
+            "decided": 30,
+            "MAE": 7.163666666666666,
+            "MSE": 73.06360333333332,
+            "RMSE": 8.547725038472711,
+            "bias": 2.3356666666666666
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 4,
+                "losses": 3,
+                "decided": 7,
+                "rate": 0.5714285714285714,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 14,
+                "losses": 5,
+                "decided": 19,
+                "rate": 0.7368421052631579,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 18,
+                "losses": 8,
+                "decided": 26,
+                "rate": 0.6923076923076923,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 2,
+                "losses": 2,
+                "decided": 4,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 5,
+                "decided": 13,
+                "rate": 0.6153846153846154,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 10,
+                "losses": 7,
+                "decided": 17,
+                "rate": 0.5882352941176471,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_int": {
+          "coverage": {
+            "eligible_forecasts": 42,
+            "available_forecasts": 42,
+            "decided_numerical": 17,
+            "unknown_numerical_outcomes": 25,
+            "actual_offer_available": 18,
+            "internal_or_missing_offer": 24,
+            "strict_selected": 18,
+            "ordinary_margin_selected": 11,
+            "ordinary_margin_abstentions": 7
+          },
+          "numerical": {
+            "decided": 17,
+            "MAE": 0.8376470588235294,
+            "MSE": 1.0666941176470588,
+            "RMSE": 1.0328088485518794,
+            "bias": -0.8117647058823529
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 9,
+                "losses": 0,
+                "decided": 9,
+                "rate": 1.0,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 0,
+                "losses": 4,
+                "decided": 4,
+                "rate": 0.0,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 9,
+                "losses": 4,
+                "decided": 13,
+                "rate": 0.6923076923076923,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 6,
+                "losses": 0,
+                "decided": 6,
+                "rate": 1.0,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 0,
+                "losses": 2,
+                "decided": 2,
+                "rate": 0.0,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 6,
+                "losses": 2,
+                "decided": 8,
+                "rate": 0.75,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rush_yd": {
+          "coverage": {
+            "eligible_forecasts": 179,
+            "available_forecasts": 179,
+            "decided_numerical": 97,
+            "unknown_numerical_outcomes": 82,
+            "actual_offer_available": 73,
+            "internal_or_missing_offer": 106,
+            "strict_selected": 72,
+            "strict_abstentions": 1,
+            "ordinary_margin_selected": 54,
+            "ordinary_margin_abstentions": 19
+          },
+          "numerical": {
+            "decided": 97,
+            "MAE": 21.23979381443299,
+            "MSE": 1089.7294453608247,
+            "RMSE": 33.0110503522809,
+            "bias": -4.8070103092783505
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 24,
+                "losses": 24,
+                "decided": 48,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 8,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 9,
+                "decided": 16,
+                "rate": 0.4375,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 31,
+                "losses": 33,
+                "decided": 64,
+                "rate": 0.484375,
+                "pushes": 0,
+                "unknown": 8,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 19,
+                "losses": 17,
+                "decided": 36,
+                "rate": 0.5277777777777778,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 4,
+                "decided": 11,
+                "rate": 0.6363636363636364,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 26,
+                "losses": 21,
+                "decided": 47,
+                "rate": 0.5531914893617021,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rush_att": {
+          "coverage": {
+            "eligible_forecasts": 127,
+            "available_forecasts": 127,
+            "decided_numerical": 69,
+            "unknown_numerical_outcomes": 58,
+            "actual_offer_available": 39,
+            "internal_or_missing_offer": 88,
+            "strict_selected": 39,
+            "ordinary_margin_selected": 28,
+            "ordinary_margin_abstentions": 11
+          },
+          "numerical": {
+            "decided": 69,
+            "MAE": 3.7994202898550724,
+            "MSE": 26.446901449275362,
+            "RMSE": 5.142655097250384,
+            "bias": -0.9707246376811594
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 9,
+                "losses": 13,
+                "decided": 22,
+                "rate": 0.4090909090909091,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 10,
+                "losses": 6,
+                "decided": 16,
+                "rate": 0.625,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 19,
+                "losses": 19,
+                "decided": 38,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 6,
+                "losses": 11,
+                "decided": 17,
+                "rate": 0.35294117647058826,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 4,
+                "decided": 11,
+                "rate": 0.6363636363636364,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 13,
+                "losses": 15,
+                "decided": 28,
+                "rate": 0.4642857142857143,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rec": {
+          "coverage": {
+            "eligible_forecasts": 443,
+            "available_forecasts": 443,
+            "decided_numerical": 208,
+            "unknown_numerical_outcomes": 235,
+            "actual_offer_available": 171,
+            "internal_or_missing_offer": 272,
+            "strict_selected": 170,
+            "strict_abstentions": 1,
+            "ordinary_margin_selected": 105,
+            "ordinary_margin_abstentions": 66
+          },
+          "numerical": {
+            "decided": 208,
+            "MAE": 1.3439903846153847,
+            "MSE": 3.0448927884615387,
+            "RMSE": 1.7449621166264724,
+            "bias": -0.44908653846153845
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 37,
+                "losses": 25,
+                "decided": 62,
+                "rate": 0.5967741935483871,
+                "pushes": 0,
+                "unknown": 17,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 46,
+                "losses": 31,
+                "decided": 77,
+                "rate": 0.5974025974025974,
+                "pushes": 0,
+                "unknown": 14,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 83,
+                "losses": 56,
+                "decided": 139,
+                "rate": 0.5971223021582733,
+                "pushes": 0,
+                "unknown": 31,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 26,
+                "losses": 11,
+                "decided": 37,
+                "rate": 0.7027027027027027,
+                "pushes": 0,
+                "unknown": 13,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 35,
+                "losses": 16,
+                "decided": 51,
+                "rate": 0.6862745098039216,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 61,
+                "losses": 27,
+                "decided": 88,
+                "rate": 0.6931818181818182,
+                "pushes": 0,
+                "unknown": 17,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rec_yd": {
+          "coverage": {
+            "eligible_forecasts": 443,
+            "available_forecasts": 443,
+            "decided_numerical": 206,
+            "unknown_numerical_outcomes": 237,
+            "actual_offer_available": 173,
+            "internal_or_missing_offer": 270,
+            "strict_selected": 173,
+            "ordinary_margin_selected": 104,
+            "ordinary_margin_abstentions": 69
+          },
+          "numerical": {
+            "decided": 206,
+            "MAE": 18.905,
+            "MSE": 726.8490810679612,
+            "RMSE": 26.960138743485004,
+            "bias": -6.824223300970874
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 60,
+                "losses": 35,
+                "decided": 95,
+                "rate": 0.631578947368421,
+                "pushes": 0,
+                "unknown": 29,
+                "dnp": 1
+              },
+              "under": {
+                "wins": 25,
+                "losses": 19,
+                "decided": 44,
+                "rate": 0.5681818181818182,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 85,
+                "losses": 54,
+                "decided": 139,
+                "rate": 0.6115107913669064,
+                "pushes": 0,
+                "unknown": 33,
+                "dnp": 1
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 41,
+                "losses": 25,
+                "decided": 66,
+                "rate": 0.6212121212121212,
+                "pushes": 0,
+                "unknown": 19,
+                "dnp": 1
+              },
+              "under": {
+                "wins": 10,
+                "losses": 8,
+                "decided": 18,
+                "rate": 0.5555555555555556,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 51,
+                "losses": 33,
+                "decided": 84,
+                "rate": 0.6071428571428571,
+                "pushes": 0,
+                "unknown": 19,
+                "dnp": 1
+              }
+            }
+          }
+        },
+        "rush_rec_yd": {
+          "coverage": {
+            "eligible_forecasts": 239,
+            "available_forecasts": 239,
+            "decided_numerical": 58,
+            "unknown_numerical_outcomes": 181,
+            "actual_offer_available": 34,
+            "internal_or_missing_offer": 205,
+            "strict_selected": 34,
+            "ordinary_margin_selected": 24,
+            "ordinary_margin_abstentions": 10
+          },
+          "numerical": {
+            "decided": 58,
+            "MAE": 32.43689655172414,
+            "MSE": 2218.489968965517,
+            "RMSE": 47.10084891979673,
+            "bias": -17.055862068965517
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 8,
+                "losses": 4,
+                "decided": 12,
+                "rate": 0.6666666666666666,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 8,
+                "decided": 15,
+                "rate": 0.4666666666666667,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 15,
+                "losses": 12,
+                "decided": 27,
+                "rate": 0.5555555555555556,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 5,
+                "losses": 4,
+                "decided": 9,
+                "rate": 0.5555555555555556,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 6,
+                "losses": 6,
+                "decided": 12,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 11,
+                "losses": 10,
+                "decided": 21,
+                "rate": 0.5238095238095238,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              }
+            }
+          }
+        }
+      },
+      "strata": {
+        "model": {
+          "available": 1378,
+          "known": 759,
+          "unknown": 619,
+          "categories": {
+            "pass_yd": {
+              "available": 32,
+              "known": 29,
+              "numerical": {
+                "decided": 29,
+                "MAE": 49.702413793103446,
+                "MSE": 3973.116306896552,
+                "RMSE": 63.03266063634433,
+                "bias": 1.4541379310344784
+              }
+            },
+            "pass_td": {
+              "available": 32,
+              "known": 22,
+              "numerical": {
+                "decided": 22,
+                "MAE": 0.5172727272727273,
+                "MSE": 0.4927909090909091,
+                "RMSE": 0.7019906759287541,
+                "bias": 0.09727272727272726
+              }
+            },
+            "pass_cmp": {
+              "available": 32,
+              "known": 29,
+              "numerical": {
+                "decided": 29,
+                "MAE": 4.978620689655172,
+                "MSE": 36.999606896551725,
+                "RMSE": 6.082730217307992,
+                "bias": 1.28
+              }
+            },
+            "pass_att": {
+              "available": 32,
+              "known": 29,
+              "numerical": {
+                "decided": 29,
+                "MAE": 7.054482758620689,
+                "MSE": 71.90342068965516,
+                "RMSE": 8.479588474074385,
+                "bias": 2.0599999999999996
+              }
+            },
+            "pass_int": {
+              "available": 32,
+              "known": 17,
+              "numerical": {
+                "decided": 17,
+                "MAE": 0.8376470588235294,
+                "MSE": 1.0666941176470588,
+                "RMSE": 1.0328088485518794,
+                "bias": -0.8117647058823529
+              }
+            },
+            "rush_yd": {
+              "available": 135,
+              "known": 93,
+              "numerical": {
+                "decided": 93,
+                "MAE": 21.56451612903226,
+                "MSE": 1126.5944967741934,
+                "RMSE": 33.564780600715885,
+                "bias": -5.17247311827957
+              }
+            },
+            "rush_att": {
+              "available": 103,
+              "known": 68,
+              "numerical": {
+                "decided": 68,
+                "MAE": 3.803235294117647,
+                "MSE": 26.65153823529412,
+                "RMSE": 5.162512783063507,
+                "bias": -1.0370588235294118
+              }
+            },
+            "rec": {
+              "available": 383,
+              "known": 208,
+              "numerical": {
+                "decided": 208,
+                "MAE": 1.3439903846153847,
+                "MSE": 3.0448927884615387,
+                "RMSE": 1.7449621166264724,
+                "bias": -0.44908653846153845
+              }
+            },
+            "rec_yd": {
+              "available": 383,
+              "known": 206,
+              "numerical": {
+                "decided": 206,
+                "MAE": 18.905,
+                "MSE": 726.8490810679612,
+                "RMSE": 26.960138743485004,
+                "bias": -6.824223300970874
+              }
+            },
+            "rush_rec_yd": {
+              "available": 214,
+              "known": 58,
+              "numerical": {
+                "decided": 58,
+                "MAE": 32.43689655172414,
+                "MSE": 2218.489968965517,
+                "RMSE": 47.10084891979673,
+                "bias": -17.055862068965517
+              }
+            }
+          }
+        },
+        "average": {
+          "available": 293,
+          "known": 6,
+          "unknown": 287,
+          "categories": {
+            "pass_yd": {
+              "available": 19,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_td": {
+              "available": 12,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_cmp": {
+              "available": 19,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_att": {
+              "available": 20,
+              "known": 1,
+              "numerical": {
+                "decided": 1,
+                "MAE": 10.33,
+                "MSE": 106.7089,
+                "RMSE": 10.33,
+                "bias": 10.33
+              }
+            },
+            "pass_int": {
+              "available": 10,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rush_yd": {
+              "available": 44,
+              "known": 4,
+              "numerical": {
+                "decided": 4,
+                "MAE": 13.690000000000001,
+                "MSE": 232.61700000000002,
+                "RMSE": 15.25178678057099,
+                "bias": 3.6900000000000004
+              }
+            },
+            "rush_att": {
+              "available": 24,
+              "known": 1,
+              "numerical": {
+                "decided": 1,
+                "MAE": 3.539999999999999,
+                "MSE": 12.531599999999994,
+                "RMSE": 3.539999999999999,
+                "bias": 3.539999999999999
+              }
+            },
+            "rec": {
+              "available": 60,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rec_yd": {
+              "available": 60,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rush_rec_yd": {
+              "available": 25,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            }
+          }
+        }
+      },
+      "strict_rows_regraded": 618
+    },
+    "raw_provider": {
+      "rows": 1378,
+      "unique_player_game_categories": 1378,
+      "games": 16,
+      "participation": {
+        "played": 1274,
+        "unresolved": 103,
+        "dnp": 1
+      },
+      "strict_states": {
+        "hit": 322,
+        "miss": 199,
+        "NO_REAL_OFFER": 760,
+        "unresolved": 95,
+        "dnp": 1,
+        "abstain": 1
+      },
+      "base_sources": {
+        "literal_saved_provider_projection": 1378
+      },
+      "categories": {
+        "pass_yd": {
+          "coverage": {
+            "eligible_forecasts": 51,
+            "available_forecasts": 32,
+            "decided_numerical": 29,
+            "unknown_numerical_outcomes": 3,
+            "actual_offer_available": 28,
+            "internal_or_missing_offer": 4,
+            "unavailable_forecasts": 19,
+            "strict_selected": 28,
+            "ordinary_margin_selected": 18,
+            "ordinary_margin_abstentions": 10
+          },
+          "numerical": {
+            "decided": 29,
+            "MAE": 48.37172413793104,
+            "MSE": 3902.141013793104,
+            "RMSE": 62.46711946130623,
+            "bias": 1.913793103448273
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 10,
+                "losses": 3,
+                "decided": 13,
+                "rate": 0.7692307692307693,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 10,
+                "losses": 4,
+                "decided": 14,
+                "rate": 0.7142857142857143,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 20,
+                "losses": 7,
+                "decided": 27,
+                "rate": 0.7407407407407407,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 7,
+                "losses": 1,
+                "decided": 8,
+                "rate": 0.875,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 2,
+                "decided": 10,
+                "rate": 0.8,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 15,
+                "losses": 3,
+                "decided": 18,
+                "rate": 0.8333333333333334,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_td": {
+          "coverage": {
+            "eligible_forecasts": 44,
+            "available_forecasts": 32,
+            "decided_numerical": 22,
+            "unknown_numerical_outcomes": 10,
+            "actual_offer_available": 28,
+            "internal_or_missing_offer": 4,
+            "unavailable_forecasts": 12,
+            "strict_selected": 28,
+            "ordinary_margin_selected": 23,
+            "ordinary_margin_abstentions": 5
+          },
+          "numerical": {
+            "decided": 22,
+            "MAE": 0.5127272727272727,
+            "MSE": 0.4936909090909091,
+            "RMSE": 0.7026314176656984,
+            "bias": 0.11090909090909092
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 4,
+                "losses": 4,
+                "decided": 8,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 11,
+                "losses": 2,
+                "decided": 13,
+                "rate": 0.8461538461538461,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 15,
+                "losses": 6,
+                "decided": 21,
+                "rate": 0.7142857142857143,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 3,
+                "losses": 3,
+                "decided": 6,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 10,
+                "losses": 2,
+                "decided": 12,
+                "rate": 0.8333333333333334,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 13,
+                "losses": 5,
+                "decided": 18,
+                "rate": 0.7222222222222222,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_cmp": {
+          "coverage": {
+            "eligible_forecasts": 51,
+            "available_forecasts": 32,
+            "decided_numerical": 29,
+            "unknown_numerical_outcomes": 3,
+            "actual_offer_available": 27,
+            "internal_or_missing_offer": 5,
+            "unavailable_forecasts": 19,
+            "strict_selected": 27,
+            "ordinary_margin_selected": 12,
+            "ordinary_margin_abstentions": 15
+          },
+          "numerical": {
+            "decided": 29,
+            "MAE": 4.991379310344827,
+            "MSE": 37.27232068965517,
+            "RMSE": 6.105106116166628,
+            "bias": 1.359655172413793
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 6,
+                "losses": 7,
+                "decided": 13,
+                "rate": 0.46153846153846156,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 5,
+                "decided": 13,
+                "rate": 0.6153846153846154,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 14,
+                "losses": 12,
+                "decided": 26,
+                "rate": 0.5384615384615384,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 3,
+                "losses": 3,
+                "decided": 6,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 5,
+                "losses": 1,
+                "decided": 6,
+                "rate": 0.8333333333333334,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 8,
+                "losses": 4,
+                "decided": 12,
+                "rate": 0.6666666666666666,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_att": {
+          "coverage": {
+            "eligible_forecasts": 52,
+            "available_forecasts": 32,
+            "decided_numerical": 29,
+            "unknown_numerical_outcomes": 3,
+            "actual_offer_available": 27,
+            "internal_or_missing_offer": 5,
+            "unavailable_forecasts": 20,
+            "strict_selected": 27,
+            "ordinary_margin_selected": 13,
+            "ordinary_margin_abstentions": 14
+          },
+          "numerical": {
+            "decided": 29,
+            "MAE": 7.191724137931034,
+            "MSE": 74.3144827586207,
+            "RMSE": 8.620584826948848,
+            "bias": 2.3303448275862073
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 5,
+                "losses": 7,
+                "decided": 12,
+                "rate": 0.4166666666666667,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 10,
+                "losses": 4,
+                "decided": 14,
+                "rate": 0.7142857142857143,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 15,
+                "losses": 11,
+                "decided": 26,
+                "rate": 0.5769230769230769,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 1,
+                "losses": 1,
+                "decided": 2,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 3,
+                "decided": 11,
+                "rate": 0.7272727272727273,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 9,
+                "losses": 4,
+                "decided": 13,
+                "rate": 0.6923076923076923,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "pass_int": {
+          "coverage": {
+            "eligible_forecasts": 42,
+            "available_forecasts": 32,
+            "decided_numerical": 17,
+            "unknown_numerical_outcomes": 15,
+            "actual_offer_available": 18,
+            "internal_or_missing_offer": 14,
+            "unavailable_forecasts": 10,
+            "strict_selected": 18,
+            "ordinary_margin_selected": 10,
+            "ordinary_margin_abstentions": 8
+          },
+          "numerical": {
+            "decided": 17,
+            "MAE": 0.8158823529411765,
+            "MSE": 1.0051823529411765,
+            "RMSE": 1.0025878280435967,
+            "bias": -0.8041176470588235
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 8,
+                "losses": 0,
+                "decided": 8,
+                "rate": 1.0,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 0,
+                "losses": 5,
+                "decided": 5,
+                "rate": 0.0,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 8,
+                "losses": 5,
+                "decided": 13,
+                "rate": 0.6153846153846154,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 6,
+                "losses": 0,
+                "decided": 6,
+                "rate": 1.0,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 0,
+                "losses": 1,
+                "decided": 1,
+                "rate": 0.0,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 6,
+                "losses": 1,
+                "decided": 7,
+                "rate": 0.8571428571428571,
+                "pushes": 0,
+                "unknown": 3,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rush_yd": {
+          "coverage": {
+            "eligible_forecasts": 179,
+            "available_forecasts": 135,
+            "decided_numerical": 93,
+            "unknown_numerical_outcomes": 42,
+            "actual_offer_available": 73,
+            "internal_or_missing_offer": 62,
+            "unavailable_forecasts": 44,
+            "strict_selected": 73,
+            "ordinary_margin_selected": 47,
+            "ordinary_margin_abstentions": 26
+          },
+          "numerical": {
+            "decided": 93,
+            "MAE": 20.15763440860215,
+            "MSE": 991.4781397849463,
+            "RMSE": 31.48774586700271,
+            "bias": -4.626236559139786
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 31,
+                "losses": 23,
+                "decided": 54,
+                "rate": 0.5740740740740741,
+                "pushes": 0,
+                "unknown": 8,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 8,
+                "losses": 3,
+                "decided": 11,
+                "rate": 0.7272727272727273,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 39,
+                "losses": 26,
+                "decided": 65,
+                "rate": 0.6,
+                "pushes": 0,
+                "unknown": 8,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 19,
+                "losses": 19,
+                "decided": 38,
+                "rate": 0.5,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 4,
+                "losses": 0,
+                "decided": 4,
+                "rate": 1.0,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 23,
+                "losses": 19,
+                "decided": 42,
+                "rate": 0.5476190476190477,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rush_att": {
+          "coverage": {
+            "eligible_forecasts": 127,
+            "available_forecasts": 103,
+            "decided_numerical": 68,
+            "unknown_numerical_outcomes": 35,
+            "actual_offer_available": 39,
+            "internal_or_missing_offer": 64,
+            "unavailable_forecasts": 24,
+            "strict_selected": 39,
+            "ordinary_margin_selected": 27,
+            "ordinary_margin_abstentions": 12
+          },
+          "numerical": {
+            "decided": 68,
+            "MAE": 3.616764705882353,
+            "MSE": 23.985067647058827,
+            "RMSE": 4.897455221547087,
+            "bias": -0.9897058823529412
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 11,
+                "losses": 13,
+                "decided": 24,
+                "rate": 0.4583333333333333,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 10,
+                "losses": 4,
+                "decided": 14,
+                "rate": 0.7142857142857143,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 21,
+                "losses": 17,
+                "decided": 38,
+                "rate": 0.5526315789473685,
+                "pushes": 0,
+                "unknown": 1,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 7,
+                "losses": 11,
+                "decided": 18,
+                "rate": 0.3888888888888889,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 2,
+                "decided": 9,
+                "rate": 0.7777777777777778,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 14,
+                "losses": 13,
+                "decided": 27,
+                "rate": 0.5185185185185185,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rec": {
+          "coverage": {
+            "eligible_forecasts": 443,
+            "available_forecasts": 383,
+            "decided_numerical": 208,
+            "unknown_numerical_outcomes": 175,
+            "actual_offer_available": 171,
+            "internal_or_missing_offer": 212,
+            "unavailable_forecasts": 60,
+            "strict_selected": 170,
+            "strict_abstentions": 1,
+            "ordinary_margin_selected": 107,
+            "ordinary_margin_abstentions": 64
+          },
+          "numerical": {
+            "decided": 208,
+            "MAE": 1.3317788461538462,
+            "MSE": 3.04755625,
+            "RMSE": 1.7457251358676142,
+            "bias": -0.4229326923076923
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 45,
+                "losses": 27,
+                "decided": 72,
+                "rate": 0.625,
+                "pushes": 0,
+                "unknown": 18,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 44,
+                "losses": 23,
+                "decided": 67,
+                "rate": 0.6567164179104478,
+                "pushes": 0,
+                "unknown": 13,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 89,
+                "losses": 50,
+                "decided": 139,
+                "rate": 0.6402877697841727,
+                "pushes": 0,
+                "unknown": 31,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 29,
+                "losses": 14,
+                "decided": 43,
+                "rate": 0.6744186046511628,
+                "pushes": 0,
+                "unknown": 11,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 28,
+                "losses": 15,
+                "decided": 43,
+                "rate": 0.6511627906976745,
+                "pushes": 0,
+                "unknown": 10,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 57,
+                "losses": 29,
+                "decided": 86,
+                "rate": 0.6627906976744186,
+                "pushes": 0,
+                "unknown": 21,
+                "dnp": 0
+              }
+            }
+          }
+        },
+        "rec_yd": {
+          "coverage": {
+            "eligible_forecasts": 443,
+            "available_forecasts": 383,
+            "decided_numerical": 206,
+            "unknown_numerical_outcomes": 177,
+            "actual_offer_available": 173,
+            "internal_or_missing_offer": 210,
+            "unavailable_forecasts": 60,
+            "strict_selected": 173,
+            "ordinary_margin_selected": 109,
+            "ordinary_margin_abstentions": 64
+          },
+          "numerical": {
+            "decided": 206,
+            "MAE": 18.338106796116506,
+            "MSE": 692.4547131067961,
+            "RMSE": 26.31453425593537,
+            "bias": -6.149466019417476
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 64,
+                "losses": 40,
+                "decided": 104,
+                "rate": 0.6153846153846154,
+                "pushes": 0,
+                "unknown": 29,
+                "dnp": 1
+              },
+              "under": {
+                "wins": 20,
+                "losses": 15,
+                "decided": 35,
+                "rate": 0.5714285714285714,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 84,
+                "losses": 55,
+                "decided": 139,
+                "rate": 0.60431654676259,
+                "pushes": 0,
+                "unknown": 33,
+                "dnp": 1
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 46,
+                "losses": 29,
+                "decided": 75,
+                "rate": 0.6133333333333333,
+                "pushes": 0,
+                "unknown": 20,
+                "dnp": 1
+              },
+              "under": {
+                "wins": 8,
+                "losses": 5,
+                "decided": 13,
+                "rate": 0.6153846153846154,
+                "pushes": 0,
+                "unknown": 0,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 54,
+                "losses": 34,
+                "decided": 88,
+                "rate": 0.6136363636363636,
+                "pushes": 0,
+                "unknown": 20,
+                "dnp": 1
+              }
+            }
+          }
+        },
+        "rush_rec_yd": {
+          "coverage": {
+            "eligible_forecasts": 239,
+            "available_forecasts": 214,
+            "decided_numerical": 58,
+            "unknown_numerical_outcomes": 156,
+            "actual_offer_available": 34,
+            "internal_or_missing_offer": 180,
+            "unavailable_forecasts": 25,
+            "strict_selected": 34,
+            "ordinary_margin_selected": 20,
+            "ordinary_margin_abstentions": 14
+          },
+          "numerical": {
+            "decided": 58,
+            "MAE": 29.995172413793103,
+            "MSE": 1909.9301758620688,
+            "RMSE": 43.702747921178464,
+            "bias": -16.04310344827586
+          },
+          "own_sides": {
+            "strict": {
+              "over": {
+                "wins": 10,
+                "losses": 4,
+                "decided": 14,
+                "rate": 0.7142857142857143,
+                "pushes": 0,
+                "unknown": 5,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 7,
+                "losses": 6,
+                "decided": 13,
+                "rate": 0.5384615384615384,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 17,
+                "losses": 10,
+                "decided": 27,
+                "rate": 0.6296296296296297,
+                "pushes": 0,
+                "unknown": 7,
+                "dnp": 0
+              }
+            },
+            "ordinary_margin": {
+              "over": {
+                "wins": 7,
+                "losses": 4,
+                "decided": 11,
+                "rate": 0.6363636363636364,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "under": {
+                "wins": 2,
+                "losses": 3,
+                "decided": 5,
+                "rate": 0.4,
+                "pushes": 0,
+                "unknown": 2,
+                "dnp": 0
+              },
+              "combined": {
+                "wins": 9,
+                "losses": 7,
+                "decided": 16,
+                "rate": 0.5625,
+                "pushes": 0,
+                "unknown": 4,
+                "dnp": 0
+              }
+            }
+          }
+        }
+      },
+      "strata": {
+        "model": {
+          "available": 1378,
+          "known": 759,
+          "unknown": 619,
+          "categories": {
+            "pass_yd": {
+              "available": 32,
+              "known": 29,
+              "numerical": {
+                "decided": 29,
+                "MAE": 48.37172413793104,
+                "MSE": 3902.141013793104,
+                "RMSE": 62.46711946130623,
+                "bias": 1.913793103448273
+              }
+            },
+            "pass_td": {
+              "available": 32,
+              "known": 22,
+              "numerical": {
+                "decided": 22,
+                "MAE": 0.5127272727272727,
+                "MSE": 0.4936909090909091,
+                "RMSE": 0.7026314176656984,
+                "bias": 0.11090909090909092
+              }
+            },
+            "pass_cmp": {
+              "available": 32,
+              "known": 29,
+              "numerical": {
+                "decided": 29,
+                "MAE": 4.991379310344827,
+                "MSE": 37.27232068965517,
+                "RMSE": 6.105106116166628,
+                "bias": 1.359655172413793
+              }
+            },
+            "pass_att": {
+              "available": 32,
+              "known": 29,
+              "numerical": {
+                "decided": 29,
+                "MAE": 7.191724137931034,
+                "MSE": 74.3144827586207,
+                "RMSE": 8.620584826948848,
+                "bias": 2.3303448275862073
+              }
+            },
+            "pass_int": {
+              "available": 32,
+              "known": 17,
+              "numerical": {
+                "decided": 17,
+                "MAE": 0.8158823529411765,
+                "MSE": 1.0051823529411765,
+                "RMSE": 1.0025878280435967,
+                "bias": -0.8041176470588235
+              }
+            },
+            "rush_yd": {
+              "available": 135,
+              "known": 93,
+              "numerical": {
+                "decided": 93,
+                "MAE": 20.15763440860215,
+                "MSE": 991.4781397849463,
+                "RMSE": 31.48774586700271,
+                "bias": -4.626236559139786
+              }
+            },
+            "rush_att": {
+              "available": 103,
+              "known": 68,
+              "numerical": {
+                "decided": 68,
+                "MAE": 3.616764705882353,
+                "MSE": 23.985067647058827,
+                "RMSE": 4.897455221547087,
+                "bias": -0.9897058823529412
+              }
+            },
+            "rec": {
+              "available": 383,
+              "known": 208,
+              "numerical": {
+                "decided": 208,
+                "MAE": 1.3317788461538462,
+                "MSE": 3.04755625,
+                "RMSE": 1.7457251358676142,
+                "bias": -0.4229326923076923
+              }
+            },
+            "rec_yd": {
+              "available": 383,
+              "known": 206,
+              "numerical": {
+                "decided": 206,
+                "MAE": 18.338106796116506,
+                "MSE": 692.4547131067961,
+                "RMSE": 26.31453425593537,
+                "bias": -6.149466019417476
+              }
+            },
+            "rush_rec_yd": {
+              "available": 214,
+              "known": 58,
+              "numerical": {
+                "decided": 58,
+                "MAE": 29.995172413793103,
+                "MSE": 1909.9301758620688,
+                "RMSE": 43.702747921178464,
+                "bias": -16.04310344827586
+              }
+            }
+          }
+        },
+        "average": {
+          "available": 0,
+          "known": 0,
+          "unknown": 0,
+          "categories": {
+            "pass_yd": {
+              "available": 0,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_td": {
+              "available": 0,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_cmp": {
+              "available": 0,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_att": {
+              "available": 0,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "pass_int": {
+              "available": 0,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rush_yd": {
+              "available": 0,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rush_att": {
+              "available": 0,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rec": {
+              "available": 0,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rec_yd": {
+              "available": 0,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            },
+            "rush_rec_yd": {
+              "available": 0,
+              "known": 0,
+              "numerical": {
+                "decided": 0,
+                "MAE": null,
+                "MSE": null,
+                "RMSE": null,
+                "bias": null
+              }
+            }
+          }
+        }
+      },
+      "strict_rows_regraded": 618
+    }
+  },
+  "paired": {
+    "0": {
+      "pass_yd": {
+        "MAE": {
+          "paired_cases": 29,
+          "games": 16,
+          "difference_candidate_minus_control": -1.330689655172409,
+          "lower": -5.344285714285711,
+          "upper": 3.42888888888889
+        },
+        "strict": {
+          "paired_decided": 27,
+          "games": 14,
+          "side_disagreements": 6,
+          "control_only_correct": 2,
+          "candidate_only_correct": 4,
+          "accuracy_difference_candidate_minus_control": 0.07407407407407407,
+          "lower": -0.08,
+          "upper": 0.25
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 28,
+          "control_hit": 18,
+          "control_miss": 9,
+          "control_unresolved": 1
+        },
+        "ordinary_margin": {
+          "paired_decided": 16,
+          "games": 12,
+          "side_disagreements": 1,
+          "control_only_correct": 0,
+          "candidate_only_correct": 1,
+          "accuracy_difference_candidate_minus_control": 0.0625,
+          "lower": 0,
+          "upper": 0.17647058823529413
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 18,
+          "control_hit": 12,
+          "control_abstain": 2,
+          "control_miss": 4
+        }
+      },
+      "pass_td": {
+        "MAE": {
+          "paired_cases": 22,
+          "games": 15,
+          "difference_candidate_minus_control": -0.00454545454545455,
+          "lower": -0.043043478260869565,
+          "upper": 0.04181818181818184
+        },
+        "strict": {
+          "paired_decided": 21,
+          "games": 14,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 28,
+          "control_unresolved": 7,
+          "control_miss": 6,
+          "control_hit": 15
+        },
+        "ordinary_margin": {
+          "paired_decided": 17,
+          "games": 12,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 23,
+          "control_miss": 5,
+          "control_hit": 12,
+          "control_unresolved": 4,
+          "control_abstain": 2
+        }
+      },
+      "pass_cmp": {
+        "MAE": {
+          "paired_cases": 29,
+          "games": 16,
+          "difference_candidate_minus_control": 0.012758620689655022,
+          "lower": -0.3453846153846163,
+          "upper": 0.37741935483870953
+        },
+        "strict": {
+          "paired_decided": 26,
+          "games": 14,
+          "side_disagreements": 3,
+          "control_only_correct": 1,
+          "candidate_only_correct": 2,
+          "accuracy_difference_candidate_minus_control": 0.038461538461538464,
+          "lower": -0.10714285714285714,
+          "upper": 0.17391304347826086
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 27,
+          "control_hit": 13,
+          "control_miss": 13,
+          "control_unresolved": 1
+        },
+        "ordinary_margin": {
+          "paired_decided": 10,
+          "games": 9,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 12,
+          "control_hit": 6,
+          "control_abstain": 2,
+          "control_miss": 4
+        }
+      },
+      "pass_att": {
+        "MAE": {
+          "paired_cases": 30,
+          "games": 16,
+          "difference_candidate_minus_control": 0.1326666666666674,
+          "lower": -0.38032258064516,
+          "upper": 0.6462500000000003
+        },
+        "strict": {
+          "paired_decided": 26,
+          "games": 14,
+          "side_disagreements": 5,
+          "control_only_correct": 4,
+          "candidate_only_correct": 1,
+          "accuracy_difference_candidate_minus_control": -0.11538461538461539,
+          "lower": -0.28,
+          "upper": 0.038461538461538464
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 27,
+          "control_hit": 18,
+          "control_miss": 8,
+          "control_unresolved": 1
+        },
+        "ordinary_margin": {
+          "paired_decided": 11,
+          "games": 9,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 13,
+          "control_hit": 7,
+          "control_miss": 4,
+          "control_abstain": 2
+        }
+      },
+      "pass_int": {
+        "MAE": {
+          "paired_cases": 17,
+          "games": 13,
+          "difference_candidate_minus_control": -0.04588235294117644,
+          "lower": -0.0717647058823529,
+          "upper": -0.01999999999999999
+        },
+        "strict": {
+          "paired_decided": 13,
+          "games": 10,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 18,
+          "control_hit": 8,
+          "control_miss": 5,
+          "control_unresolved": 5
+        },
+        "ordinary_margin": {
+          "paired_decided": 6,
+          "games": 5,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 10,
+          "control_hit": 5,
+          "control_miss": 1,
+          "control_unresolved": 2,
+          "control_abstain": 2
+        }
+      },
+      "rush_yd": {
+        "MAE": {
+          "paired_cases": 97,
+          "games": 16,
+          "difference_candidate_minus_control": -1.325360824742268,
+          "lower": -2.121770833333333,
+          "upper": -0.6336734693877552
+        },
+        "strict": {
+          "paired_decided": 64,
+          "games": 14,
+          "side_disagreements": 10,
+          "control_only_correct": 1,
+          "candidate_only_correct": 9,
+          "accuracy_difference_candidate_minus_control": 0.125,
+          "lower": 0.03125,
+          "upper": 0.22058823529411764
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 73,
+          "control_miss": 33,
+          "control_unresolved": 8,
+          "control_hit": 31,
+          "control_abstain": 1
+        },
+        "ordinary_margin": {
+          "paired_decided": 38,
+          "games": 14,
+          "side_disagreements": 1,
+          "control_only_correct": 1,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": -0.02631578947368421,
+          "lower": -0.08695652173913043,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 47,
+          "control_miss": 15,
+          "control_hit": 23,
+          "control_abstain": 5,
+          "control_unresolved": 4
+        }
+      },
+      "rush_att": {
+        "MAE": {
+          "paired_cases": 69,
+          "games": 16,
+          "difference_candidate_minus_control": -0.1723188405797101,
+          "lower": -0.29857142857142854,
+          "upper": -0.013970588235294028
+        },
+        "strict": {
+          "paired_decided": 38,
+          "games": 14,
+          "side_disagreements": 8,
+          "control_only_correct": 3,
+          "candidate_only_correct": 5,
+          "accuracy_difference_candidate_minus_control": 0.05263157894736842,
+          "lower": -0.07692307692307693,
+          "upper": 0.18181818181818182
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 39,
+          "control_miss": 19,
+          "control_hit": 19,
+          "control_unresolved": 1
+        },
+        "ordinary_margin": {
+          "paired_decided": 22,
+          "games": 11,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 27,
+          "control_miss": 11,
+          "control_hit": 11,
+          "control_abstain": 5
+        }
+      },
+      "rec": {
+        "MAE": {
+          "paired_cases": 208,
+          "games": 16,
+          "difference_candidate_minus_control": -0.012211538461538454,
+          "lower": -0.04631313131313132,
+          "upper": 0.022889908256880736
+        },
+        "strict": {
+          "paired_decided": 138,
+          "games": 14,
+          "side_disagreements": 19,
+          "control_only_correct": 7,
+          "candidate_only_correct": 12,
+          "accuracy_difference_candidate_minus_control": 0.036231884057971016,
+          "lower": -0.030303030303030304,
+          "upper": 0.08695652173913043
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 170,
+          "control_miss": 55,
+          "control_hit": 83,
+          "control_unresolved": 31,
+          "control_abstain": 1
+        },
+        "ordinary_margin": {
+          "paired_decided": 73,
+          "games": 14,
+          "side_disagreements": 1,
+          "control_only_correct": 1,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": -0.0136986301369863,
+          "lower": -0.05,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 107,
+          "control_hit": 50,
+          "control_abstain": 20,
+          "control_miss": 23,
+          "control_unresolved": 14
+        }
+      },
+      "rec_yd": {
+        "MAE": {
+          "paired_cases": 206,
+          "games": 16,
+          "difference_candidate_minus_control": -0.566893203883495,
+          "lower": -1.0830729166666662,
+          "upper": 0.04950738916256176
+        },
+        "strict": {
+          "paired_decided": 139,
+          "games": 14,
+          "side_disagreements": 17,
+          "control_only_correct": 9,
+          "candidate_only_correct": 8,
+          "accuracy_difference_candidate_minus_control": -0.007194244604316547,
+          "lower": -0.0625,
+          "upper": 0.047619047619047616
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 173,
+          "control_hit": 85,
+          "control_miss": 54,
+          "control_unresolved": 33,
+          "control_dnp": 1
+        },
+        "ordinary_margin": {
+          "paired_decided": 65,
+          "games": 14,
+          "side_disagreements": 1,
+          "control_only_correct": 1,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": -0.015384615384615385,
+          "lower": -0.05172413793103448,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 109,
+          "control_miss": 25,
+          "control_hit": 40,
+          "control_abstain": 27,
+          "control_unresolved": 16,
+          "control_dnp": 1
+        }
+      },
+      "rush_rec_yd": {
+        "MAE": {
+          "paired_cases": 58,
+          "games": 16,
+          "difference_candidate_minus_control": -2.441724137931034,
+          "lower": -4.014444444444443,
+          "upper": -0.8826415094339626
+        },
+        "strict": {
+          "paired_decided": 27,
+          "games": 10,
+          "side_disagreements": 4,
+          "control_only_correct": 1,
+          "candidate_only_correct": 3,
+          "accuracy_difference_candidate_minus_control": 0.07407407407407407,
+          "lower": 0,
+          "upper": 0.17391304347826086
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 34,
+          "control_hit": 15,
+          "control_miss": 12,
+          "control_unresolved": 7
+        },
+        "ordinary_margin": {
+          "paired_decided": 13,
+          "games": 8,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 20,
+          "control_hit": 6,
+          "control_miss": 7,
+          "control_unresolved": 2,
+          "control_abstain": 5
+        }
+      }
+    },
+    "0.5": {
+      "pass_yd": {
+        "MAE": {
+          "paired_cases": 29,
+          "games": 16,
+          "difference_candidate_minus_control": -0.9665517241379281,
+          "lower": -2.9977419354838695,
+          "upper": 1.4735714285714312
+        },
+        "strict": {
+          "paired_decided": 27,
+          "games": 14,
+          "side_disagreements": 1,
+          "control_only_correct": 0,
+          "candidate_only_correct": 1,
+          "accuracy_difference_candidate_minus_control": 0.037037037037037035,
+          "lower": 0,
+          "upper": 0.1111111111111111
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 28,
+          "control_hit": 18,
+          "control_miss": 9,
+          "control_unresolved": 1
+        },
+        "ordinary_margin": {
+          "paired_decided": 20,
+          "games": 13,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 22,
+          "control_hit": 15,
+          "control_abstain": 1,
+          "control_miss": 5,
+          "control_unresolved": 1
+        }
+      },
+      "pass_td": {
+        "MAE": {
+          "paired_cases": 22,
+          "games": 15,
+          "difference_candidate_minus_control": -0.013636363636363648,
+          "lower": -0.041199999999999966,
+          "upper": 0.01449999999999998
+        },
+        "strict": {
+          "paired_decided": 21,
+          "games": 14,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 28,
+          "control_unresolved": 7,
+          "control_miss": 6,
+          "control_hit": 15
+        },
+        "ordinary_margin": {
+          "paired_decided": 18,
+          "games": 12,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 25,
+          "control_unresolved": 5,
+          "control_miss": 5,
+          "control_hit": 13,
+          "control_abstain": 2
+        }
+      },
+      "pass_cmp": {
+        "MAE": {
+          "paired_cases": 29,
+          "games": 16,
+          "difference_candidate_minus_control": 0.008275862068965648,
+          "lower": -0.17103448275862096,
+          "upper": 0.19099999999999978
+        },
+        "strict": {
+          "paired_decided": 26,
+          "games": 14,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 27,
+          "control_hit": 13,
+          "control_miss": 13,
+          "control_unresolved": 1
+        },
+        "ordinary_margin": {
+          "paired_decided": 16,
+          "games": 12,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 17,
+          "control_hit": 10,
+          "control_abstain": 1,
+          "control_miss": 6
+        }
+      },
+      "pass_att": {
+        "MAE": {
+          "paired_cases": 30,
+          "games": 16,
+          "difference_candidate_minus_control": 0.054000000000000506,
+          "lower": -0.22379310344827483,
+          "upper": 0.3243333333333339
+        },
+        "strict": {
+          "paired_decided": 25,
+          "games": 14,
+          "side_disagreements": 1,
+          "control_only_correct": 1,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": -0.04,
+          "lower": -0.125,
+          "upper": 0
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 26,
+          "control_hit": 17,
+          "control_miss": 8,
+          "control_unresolved": 1
+        },
+        "ordinary_margin": {
+          "paired_decided": 14,
+          "games": 11,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 16,
+          "control_hit": 9,
+          "control_miss": 5,
+          "control_abstain": 2
+        }
+      },
+      "pass_int": {
+        "MAE": {
+          "paired_cases": 17,
+          "games": 13,
+          "difference_candidate_minus_control": -0.027058823529411743,
+          "lower": -0.0438095238095238,
+          "upper": -0.011111111111111108
+        },
+        "strict": {
+          "paired_decided": 13,
+          "games": 10,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 18,
+          "control_hit": 8,
+          "control_miss": 5,
+          "control_unresolved": 5
+        },
+        "ordinary_margin": {
+          "paired_decided": 7,
+          "games": 6,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 11,
+          "control_hit": 5,
+          "control_miss": 2,
+          "control_unresolved": 2,
+          "control_abstain": 2
+        }
+      },
+      "rush_yd": {
+        "MAE": {
+          "paired_cases": 97,
+          "games": 16,
+          "difference_candidate_minus_control": -0.7012371134020623,
+          "lower": -1.1140404040404044,
+          "upper": -0.3411340206185578
+        },
+        "strict": {
+          "paired_decided": 64,
+          "games": 14,
+          "side_disagreements": 3,
+          "control_only_correct": 1,
+          "candidate_only_correct": 2,
+          "accuracy_difference_candidate_minus_control": 0.015625,
+          "lower": -0.046153846153846156,
+          "upper": 0.09090909090909091
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 73,
+          "control_miss": 33,
+          "control_unresolved": 8,
+          "control_hit": 31,
+          "control_abstain": 1
+        },
+        "ordinary_margin": {
+          "paired_decided": 43,
+          "games": 14,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 51,
+          "control_miss": 18,
+          "control_unresolved": 6,
+          "control_hit": 25,
+          "control_abstain": 2
+        }
+      },
+      "rush_att": {
+        "MAE": {
+          "paired_cases": 69,
+          "games": 16,
+          "difference_candidate_minus_control": -0.09144927536231882,
+          "lower": -0.16132352941176492,
+          "upper": -0.008593749999999917
+        },
+        "strict": {
+          "paired_decided": 38,
+          "games": 14,
+          "side_disagreements": 4,
+          "control_only_correct": 1,
+          "candidate_only_correct": 3,
+          "accuracy_difference_candidate_minus_control": 0.05263157894736842,
+          "lower": 0,
+          "upper": 0.12195121951219512
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 39,
+          "control_miss": 19,
+          "control_hit": 19,
+          "control_unresolved": 1
+        },
+        "ordinary_margin": {
+          "paired_decided": 26,
+          "games": 13,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 28,
+          "control_miss": 14,
+          "control_hit": 12,
+          "control_abstain": 2
+        }
+      },
+      "rec": {
+        "MAE": {
+          "paired_cases": 208,
+          "games": 16,
+          "difference_candidate_minus_control": -0.01125000000000002,
+          "lower": -0.02783018867924529,
+          "upper": 0.005067264573991009
+        },
+        "strict": {
+          "paired_decided": 137,
+          "games": 14,
+          "side_disagreements": 8,
+          "control_only_correct": 1,
+          "candidate_only_correct": 7,
+          "accuracy_difference_candidate_minus_control": 0.043795620437956206,
+          "lower": 0.006944444444444444,
+          "upper": 0.08333333333333333
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 169,
+          "control_miss": 55,
+          "control_hit": 82,
+          "control_unresolved": 31,
+          "control_abstain": 1
+        },
+        "ordinary_margin": {
+          "paired_decided": 83,
+          "games": 14,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 110,
+          "control_hit": 57,
+          "control_abstain": 10,
+          "control_unresolved": 17,
+          "control_miss": 26
+        }
+      },
+      "rec_yd": {
+        "MAE": {
+          "paired_cases": 206,
+          "games": 16,
+          "difference_candidate_minus_control": -0.33917475728155355,
+          "lower": -0.5816499999999999,
+          "upper": -0.02302439024390243
+        },
+        "strict": {
+          "paired_decided": 139,
+          "games": 14,
+          "side_disagreements": 6,
+          "control_only_correct": 3,
+          "candidate_only_correct": 3,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": -0.021897810218978103,
+          "upper": 0.02158273381294964
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 173,
+          "control_hit": 85,
+          "control_miss": 54,
+          "control_unresolved": 33,
+          "control_dnp": 1
+        },
+        "ordinary_margin": {
+          "paired_decided": 71,
+          "games": 14,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 100,
+          "control_miss": 25,
+          "control_hit": 46,
+          "control_abstain": 10,
+          "control_unresolved": 18,
+          "control_dnp": 1
+        }
+      },
+      "rush_rec_yd": {
+        "MAE": {
+          "paired_cases": 58,
+          "games": 16,
+          "difference_candidate_minus_control": -1.3582758620689652,
+          "lower": -2.117666666666666,
+          "upper": -0.5933333333333333
+        },
+        "strict": {
+          "paired_decided": 27,
+          "games": 10,
+          "side_disagreements": 3,
+          "control_only_correct": 1,
+          "candidate_only_correct": 2,
+          "accuracy_difference_candidate_minus_control": 0.037037037037037035,
+          "lower": 0,
+          "upper": 0.13043478260869565
+        },
+        "strict_candidate_selected_control_states": {
+          "candidate_selected": 34,
+          "control_hit": 15,
+          "control_miss": 12,
+          "control_unresolved": 7
+        },
+        "ordinary_margin": {
+          "paired_decided": 18,
+          "games": 8,
+          "side_disagreements": 0,
+          "control_only_correct": 0,
+          "candidate_only_correct": 0,
+          "accuracy_difference_candidate_minus_control": 0,
+          "lower": 0,
+          "upper": 0
+        },
+        "ordinary_margin_candidate_selected_control_states": {
+          "candidate_selected": 22,
+          "control_hit": 11,
+          "control_miss": 7,
+          "control_unresolved": 2,
+          "control_abstain": 2
+        }
+      }
+    }
+  },
+  "policies": {
+    "0": {
+      "over": {
+        "selected": 12,
+        "wins": 9,
+        "losses": 2,
+        "decided": 11,
+        "rate": 0.8181818181818182,
+        "pushes": 0,
+        "unknown": 0,
+        "dnp": 1,
+        "control_states_on_candidate_list": {
+          "1_availability_True": 12,
+          "1_strict_over": 12,
+          "1_margin_over": 12,
+          "published_reference_availability_True": 12,
+          "published_reference_strict_over": 12,
+          "published_reference_margin_over": 12
+        }
+      },
+      "under": {
+        "selected": 12,
+        "wins": 11,
+        "losses": 1,
+        "decided": 12,
+        "rate": 0.9166666666666666,
+        "pushes": 0,
+        "unknown": 0,
+        "dnp": 0,
+        "control_states_on_candidate_list": {
+          "1_availability_True": 12,
+          "1_strict_under": 12,
+          "1_margin_under": 12,
+          "published_reference_availability_True": 12,
+          "published_reference_strict_under": 12,
+          "published_reference_margin_under": 12
+        }
+      },
+      "firstsix": {
+        "selected": 6,
+        "wins": 6,
+        "losses": 0,
+        "decided": 6,
+        "rate": 1.0,
+        "pushes": 0,
+        "unknown": 0,
+        "dnp": 0,
+        "ticket_status": "ALL_SIX_STATISTICAL_HITS",
+        "venue_verified": false
+      }
+    },
+    "0.5": {
+      "over": {
+        "selected": 12,
+        "wins": 6,
+        "losses": 5,
+        "decided": 11,
+        "rate": 0.5454545454545454,
+        "pushes": 0,
+        "unknown": 0,
+        "dnp": 1,
+        "control_states_on_candidate_list": {
+          "1_availability_True": 12,
+          "1_strict_over": 12,
+          "1_margin_over": 12,
+          "published_reference_availability_True": 12,
+          "published_reference_strict_over": 12,
+          "published_reference_margin_over": 12
+        }
+      },
+      "under": {
+        "selected": 12,
+        "wins": 12,
+        "losses": 0,
+        "decided": 12,
+        "rate": 1.0,
+        "pushes": 0,
+        "unknown": 0,
+        "dnp": 0,
+        "control_states_on_candidate_list": {
+          "1_availability_True": 12,
+          "1_strict_under": 12,
+          "1_margin_under": 12,
+          "published_reference_availability_True": 12,
+          "published_reference_strict_under": 12,
+          "published_reference_margin_under": 12
+        }
+      },
+      "firstsix": {
+        "selected": 6,
+        "wins": 6,
+        "losses": 0,
+        "decided": 6,
+        "rate": 1.0,
+        "pushes": 0,
+        "unknown": 0,
+        "dnp": 0,
+        "ticket_status": "ALL_SIX_STATISTICAL_HITS",
+        "venue_verified": false
+      }
+    },
+    "1": {
+      "over": {
+        "selected": 12,
+        "wins": 5,
+        "losses": 5,
+        "decided": 10,
+        "rate": 0.5,
+        "pushes": 0,
+        "unknown": 1,
+        "dnp": 1,
+        "control_states_on_candidate_list": {
+          "1_availability_True": 12,
+          "1_strict_over": 12,
+          "1_margin_over": 12,
+          "published_reference_availability_True": 12,
+          "published_reference_strict_over": 12,
+          "published_reference_margin_over": 12
+        }
+      },
+      "under": {
+        "selected": 12,
+        "wins": 11,
+        "losses": 0,
+        "decided": 11,
+        "rate": 1.0,
+        "pushes": 0,
+        "unknown": 1,
+        "dnp": 0,
+        "control_states_on_candidate_list": {
+          "1_availability_True": 12,
+          "1_strict_under": 12,
+          "1_margin_under": 12,
+          "published_reference_availability_True": 12,
+          "published_reference_strict_under": 12,
+          "published_reference_margin_under": 12
+        }
+      },
+      "firstsix": {
+        "selected": 6,
+        "wins": 6,
+        "losses": 0,
+        "decided": 6,
+        "rate": 1.0,
+        "pushes": 0,
+        "unknown": 0,
+        "dnp": 0,
+        "ticket_status": "ALL_SIX_STATISTICAL_HITS",
+        "venue_verified": false
+      }
+    },
+    "published_reference": {
+      "over": {
+        "selected": 12,
+        "wins": 5,
+        "losses": 5,
+        "decided": 10,
+        "rate": 0.5,
+        "pushes": 0,
+        "unknown": 1,
+        "dnp": 1,
+        "control_states_on_candidate_list": {
+          "1_availability_True": 12,
+          "1_strict_over": 12,
+          "1_margin_over": 12,
+          "published_reference_availability_True": 12,
+          "published_reference_strict_over": 12,
+          "published_reference_margin_over": 12
+        }
+      },
+      "under": {
+        "selected": 12,
+        "wins": 11,
+        "losses": 0,
+        "decided": 11,
+        "rate": 1.0,
+        "pushes": 0,
+        "unknown": 1,
+        "dnp": 0,
+        "control_states_on_candidate_list": {
+          "1_availability_True": 12,
+          "1_strict_under": 12,
+          "1_margin_under": 12,
+          "published_reference_availability_True": 12,
+          "published_reference_strict_under": 12,
+          "published_reference_margin_under": 12
+        }
+      },
+      "firstsix": {
+        "selected": 6,
+        "wins": 6,
+        "losses": 0,
+        "decided": 6,
+        "rate": 1.0,
+        "pushes": 0,
+        "unknown": 0,
+        "dnp": 0,
+        "ticket_status": "ALL_SIX_STATISTICAL_HITS",
+        "venue_verified": false
+      }
+    }
+  },
+  "selection_list_overlap": {
+    "0": {
+      "over": {
+        "common": 6,
+        "candidate_only": 6,
+        "control_only": 6,
+        "candidate_selected": 12,
+        "control_selected": 12
+      },
+      "under": {
+        "common": 7,
+        "candidate_only": 5,
+        "control_only": 5,
+        "candidate_selected": 12,
+        "control_selected": 12
+      }
+    },
+    "0.5": {
+      "over": {
+        "common": 10,
+        "candidate_only": 2,
+        "control_only": 2,
+        "candidate_selected": 12,
+        "control_selected": 12
+      },
+      "under": {
+        "common": 10,
+        "candidate_only": 2,
+        "control_only": 2,
+        "candidate_selected": 12,
+        "control_selected": 12
+      }
+    }
+  },
+  "identical_bet_repeated_occurrences_checked": 60,
+  "raw_provider": {
+    "rows": 1378,
+    "alpha0_exact_overlap": 1378
+  },
+  "limitations": [
+    "Only W12 numeric rows and single pre-slate policy lists delivered; no W1-11 replay or full-week sequential evidence.",
+    "Keys preserve game/player/category/line_from/line without arm or side. Season/week/origin global only; market/period/quote snapshot clocks not encoded in case records. This is a bounded diagnostic join, not fully authenticated offered-opportunity identity.",
+    "Rows accept supplied outcomes and participation; independent qualified outcome-source review belongs to root. Missing is never filled zero.",
+    "Own-list settlement/order agrees retained ranking, not independent fullboard selector replay; root has separate selector task.",
+    "1000-draw fixed-seed game-cluster intervals reproduced on observed cases; one week cannot reproduce week-level sensitivity or resolve nonrandom missingness.",
+    "Raw-provider full-system eligible cohort is1671 with293unavailable; delivered raw rows1378are the available subset, not the full eligible denominator.",
+    "No probability, calibration, fit reproduction, predictive-superiority or primary-release claim."
+  ],
+  "cost": {
+    "CPU_seconds": 2.389388508,
+    "wall_seconds": 2.3908027400000265,
+    "peak_RSS_bytes": 83189760,
+    "new_source_GETs": 0,
+    "new_fits": 0,
+    "new_forecasts": 0,
+    "scope": "This measured report worker only; earlier exploratory shell/preparation overhead not fully metered."
+  }
+}

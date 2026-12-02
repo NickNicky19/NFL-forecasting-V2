@@ -1,5 +1,9 @@
 # Independent review of NFL-PROBABILITY-FIRST-2026-V1
 
+**Completed historical result review.** B verified the published calibration, probabilities, grades, rankings and uncertainty at C closeout `ca000fdb`. Full-strength calibrated reception Brier was 0.259951 versus 0.268894 raw and 0.250000 for the constant control. The full probability Under list finished 30–17 with one unknown. The Website list finished 36–9 with three unknowns. [Result and dispositions](HISTORICAL_RESULT_REVIEW_V1.md) · [Result hashes and checks](HISTORICAL_RESULT_REVIEW_V1.json)
+
+## Earlier registration and readiness receipt
+
 **The reception Brier comparison has historical support. Its result is unmeasured.** B reopened the committed Website point and grade bodies and all seven source boards. All 70 category-week cells reconcile with C’s registration. Of 583 reception offers in W9–12, 582 have support for a residual estimate, 485 have a known played outcome, 97 have an unresolved statistic or appearance, and one is a statistical DNP. Before grading the ranked policies, C needs to bind which of its two probability outputs per strength enters the lists. The proposed C historical account remains unopened in the inspected handoff. All new products remain **SHADOW**. [C registration](https://github.com/NickNicky19/NFL-forecasting-NGS-C/blob/07afdb8db45b99516ad19744671663015822ae7b/reports/abc-championship/weekly-forecast-20261201/probability-first-v1/PROTOCOL.md) · [Exact bodies, roster, weekly counts and checks](REVIEW_V1.json)
 
 ## Independent panel and sample checks

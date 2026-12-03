@@ -1,0 +1,35 @@
+{
+  "id": "B-M3-SUCCESSOR-DELIVERED-OUTPUT-REVIEW-W13-W14-v1",
+  "line": "B-check-of-C-and-permitted-A",
+  "account": "B-PACKET-CHECK",
+  "owner": "B",
+  "basis": "User instructed B to complete and open this previously authorized successor on the registered per-cycle terms. B accepts and binds it here for the exact C M3 product in the two registered weekly cycles.",
+  "state": "OPEN_FOR_DELIVERED_OUTPUT_CHECK_ONLY",
+  "opened_UTC": "2026-12-03T02:14:22+00:00",
+  "product": "C-M3-v1.1::rec::M3-0::base::MEAN_POINT",
+  "origins": [
+    "2026-W13-THU-T30",
+    "2026-W14-THU-T30"
+  ],
+  "per_cycle": {
+    "CPU_s": 35,
+    "active_wall_s": 540,
+    "included_CPU_wall_reserve": [
+      10,
+      180
+    ],
+    "retained_MiB": 2,
+    "max_simultaneous_new_MiB": 16
+  },
+  "fit_cap_per_cycle": 0,
+  "operations": "Up to four delivered-M3 operations, one extra only for a separate discovery pointer/envelope, plus up to five previously permitted receipt reads for other owners and one B review publication. Existing restricted balances apply only if explicitly available to the same new cohort. Zero searches for a new owner or credentials.",
+  "predecessor_sha256": "2274dfcfb2aa260c0b402840d8df23f34ba65766ff076c6c85d01d74a8f79e11",
+  "prior_line_state": "APPLICABLE_NEW_CYCLE_ACCOUNT_NOT_ATTESTED",
+  "prior_line_state_superseded_only_for": "B review of this exact C successor",
+  "review": "On actual delivery reopen model/query/source bindings, original unrounded values, event/players, conditioning, attribution, issue/persistence clocks, expiry and fallback. Preserve missing rows. No fit reproduction or activation.",
+  "other_accounts": "No reopening of B weekly producer, no charge to C reviewing B, no historical v2 review, no DEN\u2013PIT borrowing.",
+  "delivered_M3_at_opening": null,
+  "review_result": "PENDING_ACTUAL_M3_PACKET",
+  "fit_attempts": 0,
+  "delivered_check_charges_at_opening": 0
+}

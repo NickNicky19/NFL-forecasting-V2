@@ -1,0 +1,187 @@
+{
+  "id": "B-W13-REC-YD-SOURCE-INTAKE-v1",
+  "as_of_UTC": "2026-12-03T00:38:17.074900+00:00",
+  "cycle": "2026-W13-THU-T30",
+  "owner": "B",
+  "account": "B-WEEKLY-TWO-CYCLE-UNCOVERED-SUBPACKAGE-v2",
+  "prior_readback_commit": "3dd6bf8faa9366161c8bc43004784f6665702697",
+  "role_review": "C independent output review and common grading",
+  "candidate": "B-SIM01-42da71d8bb5df4f101",
+  "recipe": "empirical-player-history-control-v1:known-target-time-v1",
+  "product": "LOWER_MEDIAN_POINT",
+  "history": "H-RECENT",
+  "roster_SHA256": "c25040f46575029ef5c516d66acc291dde180285f4cdddbc067e3402075503c5",
+  "source_family": "NFLVERSE_BASIC_WEEKLY_STATS_AND_GAMES",
+  "C_source": {
+    "commit": "53e001c7f74035be475b8b48e4dc5d5edc8047d0",
+    "source_publisher": "nflverse",
+    "recovery_holder": "C documented the original recovery. Confirmation of the W13 source custodian and private delivery remains open.",
+    "documents": {
+      "MANIFEST.json": "e4dfa0549cc906a751e15acc3eb62eeef9e07aaad6d2a920ebce12d315e32faf",
+      "ATTRIBUTION.md": "b30dbe63656ce022247fcbda6803d7642c553f7100106cf02d5ea1acdbdcbc9b",
+      "RECOVERY_MANIFEST.json": "9b3259ef1286b7015cac8368293f30549eba6d38db522988d4e8d959674f3971",
+      "PRODUCER_CHECKPOINT.json": "7930adc883ca650417ef22456badb1068a774746bb3aa22faf2892e4f09c6da7"
+    },
+    "November_28_asset": 805392941,
+    "full_source_SHA256_in_C_manifest": "2d8ab2d1a61e61a83a7870f93b151bfbaa4fc160e96d0f3d4177f1bc19d02515",
+    "publisher_revision_UTC": "2026-11-28T17:30:33Z",
+    "original_observation_date_UTC": "2026-11-28",
+    "exact_original_observation_UTC": null,
+    "publisher_license": "CC BY 4.0 per C retained attribution",
+    "public_projection": {
+      "file": "w10-ordinary-facts.csv.gz",
+      "fields": [
+        "player_id",
+        "position",
+        "season",
+        "week",
+        "season_type",
+        "game_id",
+        "team",
+        "opponent_team",
+        "attempts",
+        "carries",
+        "targets",
+        "receptions",
+        "sacks_suffered",
+        "passing_tds",
+        "rushing_tds",
+        "receiving_tds",
+        "passing_2pt_conversions",
+        "rushing_2pt_conversions",
+        "receiving_2pt_conversions",
+        "kickoff_returns",
+        "punt_returns",
+        "special_teams_tds",
+        "passing_interceptions",
+        "rushing_yards",
+        "passing_yards",
+        "receiving_yards",
+        "fumbles_lost_total",
+        "fumble_recovery_tds",
+        "completions"
+      ],
+      "rows": 982,
+      "bytes": 8526,
+      "sha256": "4398bb5b5270693e6dd57a6c7b2915fed32bb50b5a776d0de8c7c10efe40de66"
+    },
+    "reported_age_eligible_games": 166,
+    "B_reopened_full_2026_body": false,
+    "B_verified_current_player_game_count": null,
+    "B_verified_current_participation_count": null,
+    "actual_full_body_length": null,
+    "private_transfer_receipt": null,
+    "W13_feature_and_retention_handoff": "REQUESTED_DIRECT_REFERENCE_FROM_HOLDER",
+    "distinction": "Public snapshot is a W10 14-game projection with restricted recovery purpose and a narrower participation field set. Preserve the other 2026 source vintages for their original uses.",
+    "forecast_time_clock_policy": "Preserve the November 28 source observation at its evidenced precision. For this forward origin a genuine B body-receipt/reopen clock before cutoff can provide the conservative observation gate when compatible with the frozen contract. Never backdate this transfer or turn publisher revision time into B observation."
+  },
+  "prior_season": {
+    "season": 2025,
+    "stats_SHA256": "e5e0615b3d96a3eaebfaee91e55afb4a4e7fe0caf057454177bcd7d6ad4bcfc2",
+    "stats_bytes": 8656387,
+    "stats_first_observed_UTC": "2026-10-29T22:39:29.286419+00:00",
+    "schedule_SHA256": "6f707dcea8758bc6c0421559d23c07d4627f39658f93913908d5ddd1b27f6aae",
+    "known_scope": "Explicit signed yards in individually identified, role-compatible played stat rows. No inference about players absent from the table.",
+    "source_parser_SHA256": "17564b911a62950d5b0b4df009d37bfdd17072082bbbc57b7c8520872d031dc0",
+    "source_counts": {
+      "raw": 19422,
+      "outside_roles": 13167,
+      "played_yards_known": 5294,
+      "explicit_zero_with_play_evidence": 1525,
+      "participation_unknown": 79,
+      "outside_regular_season": 882,
+      "expected_games_by_age": 272,
+      "represented_games": 272,
+      "missing_games": 0
+    },
+    "private_stage_bytes": 2042473,
+    "private_stage_SHA256": "cba6d4f53e93b13dcacd94e3d1467cb3ef9b054d21036c20e13b0f8e9fd75970",
+    "locally_reopened_UTC": "2026-12-03T00:37:37.849898+00:00",
+    "current_parser_byte_parity": true
+  },
+  "current_query": {
+    "Website_owner_handoff": "https://github.com/NickNicky19/nicks-expert-nfl-picks/pull/1#issuecomment-7363389258",
+    "expected_case_freeze": null,
+    "cases": null,
+    "origin": "2026-W13-THU-T30",
+    "event": "401873096",
+    "game": "2026_13_KC_LA",
+    "prepare_UTC": "2026-12-04T00:15:00Z",
+    "cutoff_UTC": "2026-12-04T00:45:00Z",
+    "persist_by_UTC": "2026-12-04T01:00:00Z",
+    "kickoff_UTC": "2026-12-04T01:15:00Z",
+    "native_expiry": null,
+    "Wed_matched_category_rows": 30,
+    "query_rule": "Keep actual Thursday eligible role queries, explicit unresolved identities and independently qualified forecast-only coverage. Retain prior time, native expiry and evidence limitations."
+  },
+  "current_output": {
+    "state": "PREWINDOW_AWAITING_SOURCE_HANDOFF_AND_ACTUAL_QUERY",
+    "fit_attempts": 0,
+    "issued_forecasts": 0,
+    "known": null,
+    "selected": null,
+    "unknown_outcomes": null,
+    "server_proof": null,
+    "forecast_SHA256": null,
+    "independent_review": null,
+    "activation": "SHADOW"
+  },
+  "accounting": {
+    "previous_recorded_CPU_wall": [
+      0.843976,
+      11.408608
+    ],
+    "this_source_stage": {
+      "exit": 0,
+      "cpu": 0.7857379999999999,
+      "wall": 0.7445278520026477,
+      "peakRSS_bytes": 72187904
+    },
+    "current_code_private_byte_check": {
+      "as_of_UTC": "2026-12-03T00:37:37.849898+00:00",
+      "cpu": 0.702619194,
+      "wall": 0.7040407509994111,
+      "peakRSS_bytes": 72093696,
+      "code_SHA256": "17564b911a62950d5b0b4df009d37bfdd17072082bbbc57b7c8520872d031dc0",
+      "bytes": 2042473,
+      "verified_SHA256": "cba6d4f53e93b13dcacd94e3d1467cb3ef9b054d21036c20e13b0f8e9fd75970"
+    },
+    "last_recipient_lookup": {
+      "metadata_ops": 1,
+      "wall_seconds": 0.491,
+      "matching_transfer_returned": false
+    },
+    "W13_recorded_CPU_wall": [
+      2.332333,
+      13.348177
+    ],
+    "maximum_B_balance_before_other_charges": [
+      72.667667,
+      496.651823
+    ],
+    "B_included_completion_reserve": [
+      20,
+      120
+    ],
+    "C_account": [
+      15,
+      90
+    ],
+    "C_included_reserve": [
+      10,
+      60
+    ],
+    "C_unspent_on_B_delivery": true,
+    "remaining_B_metadata_reads": 0,
+    "remaining_B_body_ops_upper": 24,
+    "known_unique_input_and_previous_readback_bytes": 23477813,
+    "max_additional_input_before_additional_charges": 10076619,
+    "accounting_notes": "One additional cached prior-season source charged. Previously charged schedule and local private parity reopening are not new owner handoff deliveries. Remaining source, normalized controller input, direct query, evidence readbacks and completion must fit all caps. The first meter launcher was absent before the parser started. Setup, tests, host and public reporting overhead are only partially metered. No W14 or C balance transfer."
+  },
+  "handoff": "https://github.com/NickNicky19/NFL-forecasting-NGS-C/pull/65#issuecomment-7363223543",
+  "attended_return": {
+    "B": "One active existing-chat return 2026-12-03 18:15 America/Chicago, once for KC-LAR; actual start/attendance not yet observed.",
+    "Website": "Separate Website owner return at 18:15 confirmed in its published receipt. Website owns its serialized writer.",
+    "owner_return_is_forecast": false
+  }
+}

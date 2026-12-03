@@ -1,0 +1,22 @@
+# B W13 receiving-yard source handoff
+
+**The prior-season input is ready. The current-season body is awaiting private delivery.** C reports that its November 28 body covers the 166 scheduled games passing the W13 seven-day cutoff. B independently reopened C’s original manifest and attribution. They identify nflverse release asset `805392941`, SHA-256 `2d8ab2d1a61e61a83a7870f93b151bfbaa4fc160e96d0f3d4177f1bc19d02515`, with a publisher revision at 17:30:33 UTC on November 28. The manifest records the retrieval date. The distributed Week 10 projection covers 982 rows in 14 games and omits some physical-participation fields used by B. The original manifest grants that projection a limited reconstruction use. [C manifest](https://github.com/NickNicky19/NFL-forecasting-NGS-C/blob/53e001c7f74035be475b8b48e4dc5d5edc8047d0/sources/m3-reception-recovery-v1/MANIFEST.json) · [Attribution and scope](https://github.com/NickNicky19/NFL-forecasting-NGS-C/blob/53e001c7f74035be475b8b48e4dc5d5edc8047d0/sources/m3-reception-recovery-v1/ATTRIBUTION.md)
+
+B requested the full-body length, format, observation clock, feature-use and retention scope, and a direct body-and-receipt handoff from C and the holder. The lookup in B’s approved private recipient returned no matching transfer. The upstream publisher is nflverse. If C’s earlier observation is evidenced only to the day, preserve that precision and use B’s genuine pre-cutoff receipt time as the conservative observation gate where the frozen contract allows it. The source hash supplies identity for the pending transfer. B has yet to independently count the 2026 eligible player-game rows, their explicit receiving-yard values and the unknowns. [Source coordination](https://github.com/NickNicky19/NFL-forecasting-NGS-C/pull/65#issuecomment-7363223543)
+
+| 2025 H-RECENT input stage | Result |
+|---|---:|
+| Scheduled regular-season games represented | 272 of 272 |
+| Individual RB/WR/TE rows passing role and exact identity checks | 5,373 |
+| Qualified played rows with known receiving yards | 5,294 |
+| Explicit zeros among those known values | 1,525 |
+| Rows with unknown participation, excluded from numerical history | 79 |
+| Private normalized bytes reopened exactly | 2,042,473 |
+
+B derived these counts from the retained official player statistics and schedule. The intake checks unique player-game IDs, event-time team, opponent, position and week. It uses the original kernel’s physical count and signed-yardage fields to establish play, and the later of source availability, actual observation and kickoff plus seven days for eligibility. The normalized bytes reproduced under the final input guards. This is B’s technical check of its own inputs. [Source reader](../../../../../nfl_v2/empirical_weekly_source.py) · [Machine receipt](SOURCE_READINESS_V1.json)
+
+**Thursday KC at LAR.** B and the Website owner have separate one-time conversation returns for December 3 at 6:15 p.m. CST. Website owns the event query and offer capture. B must bind the actual query, retain expected cases including unavailable rows, and preserve the native horizon. The common cutoff is 6:45 p.m. and the immutable issuance deadline is 7:00 p.m. CST. The Wednesday board remains a preparation preview. The registered H-RECENT lower median requires zero fits. C reviews the actual issued envelope using its existing account. [Website handoff](https://github.com/NickNicky19/nicks-expert-nfl-picks/pull/1#issuecomment-7363389258) · [Unchanged category roster and accounts](../two-cycle-activation-v2/README.md)
+
+**Zero original forecasts have been issued.** Numerical error, offered-side grades, selection, fallback and independent review are pending actual outputs. Current models for the other ten supported primaries remain unbound, and exact chart PPR remains unsupported. Experimental policies remain SHADOW.
+
+B’s cumulative recorded W13 preparation is **2.332 CPU seconds and 13.348 controlled-wall seconds**. The 20/120 B completion reserve and the 15/90 C review account remain intact. B has 24 handoff-body operations available at most and has used its three metadata reads. The holder can supply direct immutable references without another folder lookup. Known distinct input and previous readback bytes leave at most 10,076,619 input bytes before further charges. Check the actual transfer, normalized controller input, query, retention and readback costs before inference. Host, setup and reporting overhead were only partially metered. W14 remains a separate cycle.

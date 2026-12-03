@@ -1,0 +1,1673 @@
+{
+  "version": "B_SESSION_B_LAB_RETROSPECTIVE_GRADE_WITNESS_V1",
+  "reviewed_utc": "2026-12-03T20:30:54.697664+00:00",
+  "reviewed_lab_head": "8b0589ee442bb1a5448af6788f2134fa4bc4b6a1",
+  "original_lab_reference": "0994032d88b28239fbb3a0685f994d7548a7e31d",
+  "published_repair_report_git_blob": "1b20f7aa1270b8670c9a855123e6002006a1453b",
+  "source_summary": {
+    "lab_revision": "8b0589ee442bb1a5448af6788f2134fa4bc4b6a1",
+    "result_sha256": "4a9ff48ad49321a835301cdddb429fd0768cfbea91c3ec2cf4e00e375fc5bcfb",
+    "coverage": {
+      "eligible": 8664,
+      "original": 4925,
+      "positive_offense": 6817,
+      "expanded": 7159,
+      "statistical_dnp": 20,
+      "unknown": 1485
+    },
+    "categories": {
+      "pass_att": {
+        "eligible": 201,
+        "original": 195,
+        "positive_offense": 195,
+        "expanded": 195,
+        "statistical_dnp": 1,
+        "unknown": 5,
+        "all_strengths": {
+          "none": {
+            "method": "none",
+            "aggregate_MAE": 6.853436,
+            "aggregate_RMSE": 8.782573,
+            "aggregate_bias": 0.488821,
+            "numeric_with_no_decided_direction": 0,
+            "dnp": 1,
+            "hit": 100,
+            "miss": 95,
+            "unresolved": 5
+          },
+          "half": {
+            "method": "half",
+            "aggregate_MAE": 6.798256,
+            "aggregate_RMSE": 8.800604,
+            "aggregate_bias": 0.386462,
+            "numeric_with_no_decided_direction": 1,
+            "dnp": 1,
+            "hit": 96,
+            "miss": 98,
+            "unresolved": 6
+          },
+          "full": {
+            "method": "full",
+            "aggregate_MAE": 6.801538,
+            "aggregate_RMSE": 8.93336,
+            "aggregate_bias": 0.283385,
+            "numeric_with_no_decided_direction": 1,
+            "dnp": 1,
+            "hit": 107,
+            "miss": 87,
+            "unresolved": 6
+          }
+        }
+      },
+      "pass_cmp": {
+        "eligible": 201,
+        "original": 193,
+        "positive_offense": 195,
+        "expanded": 195,
+        "statistical_dnp": 1,
+        "unknown": 5,
+        "all_strengths": {
+          "none": {
+            "method": "none",
+            "aggregate_MAE": 4.712564,
+            "aggregate_RMSE": 6.049188,
+            "aggregate_bias": 0.550308,
+            "numeric_with_no_decided_direction": 0,
+            "dnp": 1,
+            "hit": 99,
+            "miss": 96,
+            "unresolved": 5
+          },
+          "half": {
+            "method": "half",
+            "aggregate_MAE": 4.697333,
+            "aggregate_RMSE": 6.083942,
+            "aggregate_bias": 0.487077,
+            "numeric_with_no_decided_direction": 0,
+            "dnp": 1,
+            "hit": 97,
+            "miss": 98,
+            "unresolved": 5
+          },
+          "full": {
+            "method": "full",
+            "aggregate_MAE": 4.748462,
+            "aggregate_RMSE": 6.204629,
+            "aggregate_bias": 0.424051,
+            "numeric_with_no_decided_direction": 0,
+            "dnp": 1,
+            "hit": 97,
+            "miss": 98,
+            "unresolved": 5
+          }
+        }
+      },
+      "pass_int": {
+        "eligible": 201,
+        "original": 139,
+        "positive_offense": 195,
+        "expanded": 195,
+        "statistical_dnp": 1,
+        "unknown": 5,
+        "all_strengths": {
+          "none": {
+            "method": "none",
+            "aggregate_MAE": 0.681282,
+            "aggregate_RMSE": 0.862,
+            "aggregate_bias": -0.097692,
+            "numeric_with_no_decided_direction": 3,
+            "dnp": 1,
+            "hit": 106,
+            "miss": 86,
+            "unresolved": 8
+          },
+          "half": {
+            "method": "half",
+            "aggregate_MAE": 0.683692,
+            "aggregate_RMSE": 0.86447,
+            "aggregate_bias": -0.098974,
+            "numeric_with_no_decided_direction": 1,
+            "dnp": 1,
+            "hit": 110,
+            "miss": 84,
+            "unresolved": 6
+          },
+          "full": {
+            "method": "full",
+            "aggregate_MAE": 0.687385,
+            "aggregate_RMSE": 0.868698,
+            "aggregate_bias": -0.099487,
+            "numeric_with_no_decided_direction": 0,
+            "dnp": 1,
+            "hit": 113,
+            "miss": 82,
+            "unresolved": 5
+          }
+        }
+      },
+      "pass_td": {
+        "eligible": 201,
+        "original": 145,
+        "positive_offense": 195,
+        "expanded": 195,
+        "statistical_dnp": 1,
+        "unknown": 5,
+        "all_strengths": {
+          "none": {
+            "method": "none",
+            "aggregate_MAE": 0.91641,
+            "aggregate_RMSE": 1.140283,
+            "aggregate_bias": 0.013436,
+            "numeric_with_no_decided_direction": 0,
+            "dnp": 1,
+            "hit": 105,
+            "miss": 90,
+            "unresolved": 5
+          },
+          "half": {
+            "method": "half",
+            "aggregate_MAE": 0.931282,
+            "aggregate_RMSE": 1.162986,
+            "aggregate_bias": 0.016718,
+            "numeric_with_no_decided_direction": 1,
+            "dnp": 1,
+            "hit": 103,
+            "miss": 91,
+            "unresolved": 6
+          },
+          "full": {
+            "method": "full",
+            "aggregate_MAE": 0.954205,
+            "aggregate_RMSE": 1.193491,
+            "aggregate_bias": 0.019538,
+            "numeric_with_no_decided_direction": 5,
+            "dnp": 1,
+            "hit": 103,
+            "miss": 87,
+            "unresolved": 10
+          }
+        }
+      },
+      "pass_yd": {
+        "eligible": 201,
+        "original": 193,
+        "positive_offense": 195,
+        "expanded": 195,
+        "statistical_dnp": 1,
+        "unknown": 5,
+        "all_strengths": {
+          "none": {
+            "method": "none",
+            "aggregate_MAE": 56.338923,
+            "aggregate_RMSE": 72.392501,
+            "aggregate_bias": 1.908462,
+            "numeric_with_no_decided_direction": 0,
+            "dnp": 1,
+            "hit": 105,
+            "miss": 90,
+            "unresolved": 5
+          },
+          "half": {
+            "method": "half",
+            "aggregate_MAE": 57.960513,
+            "aggregate_RMSE": 74.101437,
+            "aggregate_bias": 1.602154,
+            "numeric_with_no_decided_direction": 0,
+            "dnp": 1,
+            "hit": 102,
+            "miss": 93,
+            "unresolved": 5
+          },
+          "full": {
+            "method": "full",
+            "aggregate_MAE": 60.330667,
+            "aggregate_RMSE": 76.646203,
+            "aggregate_bias": 1.329641,
+            "numeric_with_no_decided_direction": 0,
+            "dnp": 1,
+            "hit": 103,
+            "miss": 92,
+            "unresolved": 5
+          }
+        }
+      },
+      "rec": {
+        "eligible": 2350,
+        "original": 1339,
+        "positive_offense": 1762,
+        "expanded": 1848,
+        "statistical_dnp": 4,
+        "unknown": 498,
+        "all_strengths": {
+          "none": {
+            "method": "none",
+            "aggregate_MAE": 1.188214,
+            "aggregate_RMSE": 1.655709,
+            "aggregate_bias": -0.176331,
+            "numeric_with_no_decided_direction": 11,
+            "dnp": 4,
+            "hit": 1090,
+            "miss": 747,
+            "unresolved": 509
+          },
+          "half": {
+            "method": "half",
+            "aggregate_MAE": 1.194464,
+            "aggregate_RMSE": 1.658784,
+            "aggregate_bias": -0.182895,
+            "numeric_with_no_decided_direction": 19,
+            "dnp": 4,
+            "hit": 1071,
+            "miss": 758,
+            "unresolved": 517
+          },
+          "full": {
+            "method": "full",
+            "aggregate_MAE": 1.207251,
+            "aggregate_RMSE": 1.673092,
+            "aggregate_bias": -0.189448,
+            "numeric_with_no_decided_direction": 9,
+            "dnp": 4,
+            "hit": 1057,
+            "miss": 782,
+            "unresolved": 507
+          }
+        }
+      },
+      "rec_yd": {
+        "eligible": 2350,
+        "original": 1326,
+        "positive_offense": 1762,
+        "expanded": 1848,
+        "statistical_dnp": 4,
+        "unknown": 498,
+        "all_strengths": {
+          "none": {
+            "method": "none",
+            "aggregate_MAE": 15.876147,
+            "aggregate_RMSE": 23.774964,
+            "aggregate_bias": -1.83803,
+            "numeric_with_no_decided_direction": 6,
+            "dnp": 4,
+            "hit": 1016,
+            "miss": 826,
+            "unresolved": 504
+          },
+          "half": {
+            "method": "half",
+            "aggregate_MAE": 15.974156,
+            "aggregate_RMSE": 23.892911,
+            "aggregate_bias": -1.986255,
+            "numeric_with_no_decided_direction": 6,
+            "dnp": 4,
+            "hit": 1003,
+            "miss": 839,
+            "unresolved": 504
+          },
+          "full": {
+            "method": "full",
+            "aggregate_MAE": 16.135011,
+            "aggregate_RMSE": 24.154278,
+            "aggregate_bias": -2.13474,
+            "numeric_with_no_decided_direction": 7,
+            "dnp": 4,
+            "hit": 942,
+            "miss": 899,
+            "unresolved": 505
+          }
+        }
+      },
+      "rush_att": {
+        "eligible": 642,
+        "original": 430,
+        "positive_offense": 477,
+        "expanded": 524,
+        "statistical_dnp": 1,
+        "unknown": 117,
+        "all_strengths": {
+          "none": {
+            "method": "none",
+            "aggregate_MAE": 3.309027,
+            "aggregate_RMSE": 4.745414,
+            "aggregate_bias": -0.550439,
+            "numeric_with_no_decided_direction": 2,
+            "dnp": 1,
+            "hit": 306,
+            "miss": 216,
+            "unresolved": 119
+          },
+          "half": {
+            "method": "half",
+            "aggregate_MAE": 3.320019,
+            "aggregate_RMSE": 4.752186,
+            "aggregate_bias": -0.568645,
+            "numeric_with_no_decided_direction": 1,
+            "dnp": 1,
+            "hit": 295,
+            "miss": 228,
+            "unresolved": 118
+          },
+          "full": {
+            "method": "full",
+            "aggregate_MAE": 3.36437,
+            "aggregate_RMSE": 4.793679,
+            "aggregate_bias": -0.58708,
+            "numeric_with_no_decided_direction": 3,
+            "dnp": 1,
+            "hit": 284,
+            "miss": 237,
+            "unresolved": 120
+          }
+        }
+      },
+      "rush_rec_yd": {
+        "eligible": 1474,
+        "original": 371,
+        "positive_offense": 1169,
+        "expanded": 1245,
+        "statistical_dnp": 4,
+        "unknown": 225,
+        "all_strengths": {
+          "none": {
+            "method": "none",
+            "aggregate_MAE": 22.25102,
+            "aggregate_RMSE": 31.804242,
+            "aggregate_bias": -3.115422,
+            "numeric_with_no_decided_direction": 4,
+            "dnp": 4,
+            "hit": 644,
+            "miss": 597,
+            "unresolved": 229
+          },
+          "half": {
+            "method": "half",
+            "aggregate_MAE": 22.339574,
+            "aggregate_RMSE": 31.964597,
+            "aggregate_bias": -3.222434,
+            "numeric_with_no_decided_direction": 2,
+            "dnp": 4,
+            "hit": 645,
+            "miss": 598,
+            "unresolved": 227
+          },
+          "full": {
+            "method": "full",
+            "aggregate_MAE": 22.501992,
+            "aggregate_RMSE": 32.287558,
+            "aggregate_bias": -3.329237,
+            "numeric_with_no_decided_direction": 9,
+            "dnp": 4,
+            "hit": 580,
+            "miss": 656,
+            "unresolved": 234
+          }
+        }
+      },
+      "rush_yd": {
+        "eligible": 843,
+        "original": 594,
+        "positive_offense": 672,
+        "expanded": 719,
+        "statistical_dnp": 2,
+        "unknown": 122,
+        "all_strengths": {
+          "none": {
+            "method": "none",
+            "aggregate_MAE": 17.389597,
+            "aggregate_RMSE": 25.661228,
+            "aggregate_bias": -0.27096,
+            "numeric_with_no_decided_direction": 2,
+            "dnp": 2,
+            "hit": 375,
+            "miss": 342,
+            "unresolved": 124
+          },
+          "half": {
+            "method": "half",
+            "aggregate_MAE": 17.525967,
+            "aggregate_RMSE": 25.871716,
+            "aggregate_bias": -0.270083,
+            "numeric_with_no_decided_direction": 1,
+            "dnp": 2,
+            "hit": 371,
+            "miss": 347,
+            "unresolved": 123
+          },
+          "full": {
+            "method": "full",
+            "aggregate_MAE": 17.73338,
+            "aggregate_RMSE": 26.280422,
+            "aggregate_bias": -0.268762,
+            "numeric_with_no_decided_direction": 2,
+            "dnp": 2,
+            "hit": 354,
+            "miss": 363,
+            "unresolved": 124
+          }
+        }
+      }
+    },
+    "website_lists": {
+      "over 0": {
+        "orig": {
+          "hit": 27,
+          "miss": 20,
+          "dnp": 1
+        },
+        "later": {
+          "hit": 27,
+          "miss": 20,
+          "dnp": 1
+        },
+        "old_first": {},
+        "later_first": {}
+      },
+      "under 0": {
+        "orig": {
+          "hit": 31,
+          "miss": 14,
+          "unresolved": 3
+        },
+        "later": {
+          "hit": 33,
+          "miss": 14,
+          "dnp": 1
+        },
+        "old_first": {
+          "FAIL": 3,
+          "ALL_HIT": 1
+        },
+        "later_first": {
+          "FAIL": 3,
+          "ALL_HIT": 1
+        }
+      },
+      "over 0.5": {
+        "orig": {
+          "hit": 23,
+          "miss": 20,
+          "unresolved": 4,
+          "dnp": 1
+        },
+        "later": {
+          "dnp": 2,
+          "hit": 23,
+          "miss": 23
+        },
+        "old_first": {},
+        "later_first": {}
+      },
+      "under 0.5": {
+        "orig": {
+          "hit": 34,
+          "miss": 11,
+          "unresolved": 3
+        },
+        "later": {
+          "hit": 36,
+          "miss": 11,
+          "dnp": 1
+        },
+        "old_first": {
+          "FAIL": 3,
+          "ALL_HIT": 1
+        },
+        "later_first": {
+          "FAIL": 3,
+          "ALL_HIT": 1
+        }
+      },
+      "over 1": {
+        "orig": {
+          "hit": 24,
+          "miss": 18,
+          "unresolved": 5,
+          "dnp": 1
+        },
+        "later": {
+          "dnp": 3,
+          "hit": 24,
+          "miss": 21
+        },
+        "old_first": {},
+        "later_first": {}
+      },
+      "under 1": {
+        "orig": {
+          "hit": 36,
+          "miss": 9,
+          "unresolved": 3
+        },
+        "later": {
+          "hit": 37,
+          "miss": 9,
+          "dnp": 2
+        },
+        "old_first": {
+          "FAIL": 3,
+          "ALL_HIT": 1
+        },
+        "later_first": {
+          "FAIL": 3,
+          "ALL_HIT": 1
+        }
+      }
+    },
+    "workload_matched": [
+      {
+        "category": "passing_yards",
+        "position": "QB",
+        "method": "recent-three-v1",
+        "matched": 163,
+        "attempted": 192,
+        "games": 98,
+        "weeks": 7,
+        "known_labels": 184,
+        "candidate_mae": 64.2515337,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 53.1504294,
+        "delta_vs_best": 11.1011043,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 53.1504294,
+            "base_rmse": 66.5371401,
+            "base_bias": 0.7380368,
+            "paired_delta": 11.1011043
+          },
+          "saved-half-Classic": {
+            "base_mae": 54.8879755,
+            "base_rmse": 68.0883544,
+            "base_bias": 0.1053988,
+            "paired_delta": 9.3635583
+          },
+          "saved-full-Classic": {
+            "base_mae": 57.4019018,
+            "base_rmse": 70.6271375,
+            "base_bias": -0.4891411,
+            "paired_delta": 6.8496319
+          }
+        }
+      },
+      {
+        "category": "passing_yards",
+        "position": "QB",
+        "method": "player-mean-v1",
+        "matched": 163,
+        "attempted": 192,
+        "games": 98,
+        "weeks": 7,
+        "known_labels": 184,
+        "candidate_mae": 58.8235988,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 53.1504294,
+        "delta_vs_best": 5.6731694,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 53.1504294,
+            "base_rmse": 66.5371401,
+            "base_bias": 0.7380368,
+            "paired_delta": 5.6731694
+          },
+          "saved-half-Classic": {
+            "base_mae": 54.8879755,
+            "base_rmse": 68.0883544,
+            "base_bias": 0.1053988,
+            "paired_delta": 3.9356234
+          },
+          "saved-full-Classic": {
+            "base_mae": 57.4019018,
+            "base_rmse": 70.6271375,
+            "base_bias": -0.4891411,
+            "paired_delta": 1.421697
+          }
+        }
+      },
+      {
+        "category": "passing_yards",
+        "position": "QB",
+        "method": "volume-times-rate-v1",
+        "matched": 163,
+        "attempted": 192,
+        "games": 98,
+        "weeks": 7,
+        "known_labels": 184,
+        "candidate_mae": 63.6885766,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 53.1504294,
+        "delta_vs_best": 10.5381472,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 53.1504294,
+            "base_rmse": 66.5371401,
+            "base_bias": 0.7380368,
+            "paired_delta": 10.5381472
+          },
+          "saved-half-Classic": {
+            "base_mae": 54.8879755,
+            "base_rmse": 68.0883544,
+            "base_bias": 0.1053988,
+            "paired_delta": 8.8006011
+          },
+          "saved-full-Classic": {
+            "base_mae": 57.4019018,
+            "base_rmse": 70.6271375,
+            "base_bias": -0.4891411,
+            "paired_delta": 6.2866748
+          }
+        }
+      },
+      {
+        "category": "attempts",
+        "position": "QB",
+        "method": "recent-three-v1",
+        "matched": 166,
+        "attempted": 192,
+        "games": 98,
+        "weeks": 7,
+        "known_labels": 186,
+        "candidate_mae": 8.1064257,
+        "best_point_control": "saved-full-Classic",
+        "best_point_control_mae": 6.6353012,
+        "delta_vs_best": 1.4711245,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 6.7871084,
+            "base_rmse": 8.7447436,
+            "base_bias": 0.6084337,
+            "paired_delta": 1.3193173
+          },
+          "saved-half-Classic": {
+            "base_mae": 6.6775301,
+            "base_rmse": 8.7161283,
+            "base_bias": 0.4642771,
+            "paired_delta": 1.4288956
+          },
+          "saved-full-Classic": {
+            "base_mae": 6.6353012,
+            "base_rmse": 8.8009721,
+            "base_bias": 0.319759,
+            "paired_delta": 1.4711245
+          }
+        }
+      },
+      {
+        "category": "attempts",
+        "position": "QB",
+        "method": "player-mean-v1",
+        "matched": 166,
+        "attempted": 192,
+        "games": 98,
+        "weeks": 7,
+        "known_labels": 186,
+        "candidate_mae": 7.5673853,
+        "best_point_control": "saved-full-Classic",
+        "best_point_control_mae": 6.6353012,
+        "delta_vs_best": 0.9320841,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 6.7871084,
+            "base_rmse": 8.7447436,
+            "base_bias": 0.6084337,
+            "paired_delta": 0.7802769
+          },
+          "saved-half-Classic": {
+            "base_mae": 6.6775301,
+            "base_rmse": 8.7161283,
+            "base_bias": 0.4642771,
+            "paired_delta": 0.8898552
+          },
+          "saved-full-Classic": {
+            "base_mae": 6.6353012,
+            "base_rmse": 8.8009721,
+            "base_bias": 0.319759,
+            "paired_delta": 0.9320841
+          }
+        }
+      },
+      {
+        "category": "rushing_yards",
+        "position": "RB",
+        "method": "recent-three-v1",
+        "matched": 347,
+        "attempted": 556,
+        "games": 100,
+        "weeks": 7,
+        "known_labels": 395,
+        "candidate_mae": 25.3650336,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 24.0835735,
+        "delta_vs_best": 1.2814601,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 24.0835735,
+            "base_rmse": 32.9728067,
+            "base_bias": -3.1785591,
+            "paired_delta": 1.2814601
+          },
+          "saved-half-Classic": {
+            "base_mae": 24.2358501,
+            "base_rmse": 33.1951191,
+            "base_bias": -3.4076657,
+            "paired_delta": 1.1291835
+          },
+          "saved-full-Classic": {
+            "base_mae": 24.5214121,
+            "base_rmse": 33.6813421,
+            "base_bias": -3.635879,
+            "paired_delta": 0.8436215
+          }
+        }
+      },
+      {
+        "category": "rushing_yards",
+        "position": "RB",
+        "method": "player-mean-v1",
+        "matched": 347,
+        "attempted": 556,
+        "games": 100,
+        "weeks": 7,
+        "known_labels": 395,
+        "candidate_mae": 24.286589,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 24.0835735,
+        "delta_vs_best": 0.2030155,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 24.0835735,
+            "base_rmse": 32.9728067,
+            "base_bias": -3.1785591,
+            "paired_delta": 0.2030155
+          },
+          "saved-half-Classic": {
+            "base_mae": 24.2358501,
+            "base_rmse": 33.1951191,
+            "base_bias": -3.4076657,
+            "paired_delta": 0.0507389
+          },
+          "saved-full-Classic": {
+            "base_mae": 24.5214121,
+            "base_rmse": 33.6813421,
+            "base_bias": -3.635879,
+            "paired_delta": -0.2348231
+          }
+        }
+      },
+      {
+        "category": "rushing_yards",
+        "position": "RB",
+        "method": "volume-times-rate-v1",
+        "matched": 347,
+        "attempted": 556,
+        "games": 100,
+        "weeks": 7,
+        "known_labels": 395,
+        "candidate_mae": 24.5484948,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 24.0835735,
+        "delta_vs_best": 0.4649213,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 24.0835735,
+            "base_rmse": 32.9728067,
+            "base_bias": -3.1785591,
+            "paired_delta": 0.4649213
+          },
+          "saved-half-Classic": {
+            "base_mae": 24.2358501,
+            "base_rmse": 33.1951191,
+            "base_bias": -3.4076657,
+            "paired_delta": 0.3126447
+          },
+          "saved-full-Classic": {
+            "base_mae": 24.5214121,
+            "base_rmse": 33.6813421,
+            "base_bias": -3.635879,
+            "paired_delta": 0.0270827
+          }
+        }
+      },
+      {
+        "category": "carries",
+        "position": "RB",
+        "method": "recent-three-v1",
+        "matched": 352,
+        "attempted": 556,
+        "games": 100,
+        "weeks": 7,
+        "known_labels": 402,
+        "candidate_mae": 4.1922348,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 3.9535795,
+        "delta_vs_best": 0.2386553,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 3.9535795,
+            "base_rmse": 5.3111323,
+            "base_bias": -0.686875,
+            "paired_delta": 0.2386553
+          },
+          "saved-half-Classic": {
+            "base_mae": 3.9771591,
+            "base_rmse": 5.3303325,
+            "base_bias": -0.7132386,
+            "paired_delta": 0.2150758
+          },
+          "saved-full-Classic": {
+            "base_mae": 4.0462216,
+            "base_rmse": 5.3925091,
+            "base_bias": -0.739858,
+            "paired_delta": 0.1460133
+          }
+        }
+      },
+      {
+        "category": "carries",
+        "position": "RB",
+        "method": "player-mean-v1",
+        "matched": 352,
+        "attempted": 556,
+        "games": 100,
+        "weeks": 7,
+        "known_labels": 402,
+        "candidate_mae": 4.1309879,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 3.9535795,
+        "delta_vs_best": 0.1774084,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 3.9535795,
+            "base_rmse": 5.3111323,
+            "base_bias": -0.686875,
+            "paired_delta": 0.1774084
+          },
+          "saved-half-Classic": {
+            "base_mae": 3.9771591,
+            "base_rmse": 5.3303325,
+            "base_bias": -0.7132386,
+            "paired_delta": 0.1538289
+          },
+          "saved-full-Classic": {
+            "base_mae": 4.0462216,
+            "base_rmse": 5.3925091,
+            "base_bias": -0.739858,
+            "paired_delta": 0.0847664
+          }
+        }
+      },
+      {
+        "category": "receptions",
+        "position": "WR",
+        "method": "recent-three-v1",
+        "matched": 520,
+        "attempted": 896,
+        "games": 100,
+        "weeks": 7,
+        "known_labels": 605,
+        "candidate_mae": 1.6525641,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 1.4781923,
+        "delta_vs_best": 0.1743718,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 1.4781923,
+            "base_rmse": 1.9915742,
+            "base_bias": -0.512,
+            "paired_delta": 0.1743718
+          },
+          "saved-half-Classic": {
+            "base_mae": 1.4842115,
+            "base_rmse": 1.9896293,
+            "base_bias": -0.5347115,
+            "paired_delta": 0.1683526
+          },
+          "saved-full-Classic": {
+            "base_mae": 1.5023846,
+            "base_rmse": 2.0033791,
+            "base_bias": -0.5572308,
+            "paired_delta": 0.1501795
+          }
+        }
+      },
+      {
+        "category": "receptions",
+        "position": "WR",
+        "method": "player-mean-v1",
+        "matched": 520,
+        "attempted": 896,
+        "games": 100,
+        "weeks": 7,
+        "known_labels": 605,
+        "candidate_mae": 1.5281181,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 1.4781923,
+        "delta_vs_best": 0.0499258,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 1.4781923,
+            "base_rmse": 1.9915742,
+            "base_bias": -0.512,
+            "paired_delta": 0.0499258
+          },
+          "saved-half-Classic": {
+            "base_mae": 1.4842115,
+            "base_rmse": 1.9896293,
+            "base_bias": -0.5347115,
+            "paired_delta": 0.0439066
+          },
+          "saved-full-Classic": {
+            "base_mae": 1.5023846,
+            "base_rmse": 2.0033791,
+            "base_bias": -0.5572308,
+            "paired_delta": 0.0257335
+          }
+        }
+      },
+      {
+        "category": "receptions",
+        "position": "WR",
+        "method": "volume-times-rate-v1",
+        "matched": 520,
+        "attempted": 896,
+        "games": 100,
+        "weeks": 7,
+        "known_labels": 605,
+        "candidate_mae": 1.60221,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 1.4781923,
+        "delta_vs_best": 0.1240177,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 1.4781923,
+            "base_rmse": 1.9915742,
+            "base_bias": -0.512,
+            "paired_delta": 0.1240177
+          },
+          "saved-half-Classic": {
+            "base_mae": 1.4842115,
+            "base_rmse": 1.9896293,
+            "base_bias": -0.5347115,
+            "paired_delta": 0.1179985
+          },
+          "saved-full-Classic": {
+            "base_mae": 1.5023846,
+            "base_rmse": 2.0033791,
+            "base_bias": -0.5572308,
+            "paired_delta": 0.0998254
+          }
+        }
+      },
+      {
+        "category": "receiving_yards",
+        "position": "WR",
+        "method": "recent-three-v1",
+        "matched": 517,
+        "attempted": 896,
+        "games": 100,
+        "weeks": 7,
+        "known_labels": 602,
+        "candidate_mae": 27.4597034,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 24.6504836,
+        "delta_vs_best": 2.8092198,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 24.6504836,
+            "base_rmse": 32.832024,
+            "base_bias": -4.6140039,
+            "paired_delta": 2.8092199
+          },
+          "saved-half-Classic": {
+            "base_mae": 24.7402321,
+            "base_rmse": 32.9793525,
+            "base_bias": -5.0531141,
+            "paired_delta": 2.7194713
+          },
+          "saved-full-Classic": {
+            "base_mae": 24.9005996,
+            "base_rmse": 33.3521354,
+            "base_bias": -5.4942553,
+            "paired_delta": 2.5591038
+          }
+        }
+      },
+      {
+        "category": "receiving_yards",
+        "position": "WR",
+        "method": "player-mean-v1",
+        "matched": 517,
+        "attempted": 896,
+        "games": 100,
+        "weeks": 7,
+        "known_labels": 602,
+        "candidate_mae": 25.915874,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 24.6504836,
+        "delta_vs_best": 1.2653904,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 24.6504836,
+            "base_rmse": 32.832024,
+            "base_bias": -4.6140039,
+            "paired_delta": 1.2653904
+          },
+          "saved-half-Classic": {
+            "base_mae": 24.7402321,
+            "base_rmse": 32.9793525,
+            "base_bias": -5.0531141,
+            "paired_delta": 1.1756419
+          },
+          "saved-full-Classic": {
+            "base_mae": 24.9005996,
+            "base_rmse": 33.3521354,
+            "base_bias": -5.4942553,
+            "paired_delta": 1.0152744
+          }
+        }
+      },
+      {
+        "category": "receiving_yards",
+        "position": "WR",
+        "method": "volume-times-rate-v1",
+        "matched": 517,
+        "attempted": 896,
+        "games": 100,
+        "weeks": 7,
+        "known_labels": 602,
+        "candidate_mae": 26.7299056,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 24.6504836,
+        "delta_vs_best": 2.079422,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 24.6504836,
+            "base_rmse": 32.832024,
+            "base_bias": -4.6140039,
+            "paired_delta": 2.079422
+          },
+          "saved-half-Classic": {
+            "base_mae": 24.7402321,
+            "base_rmse": 32.9793525,
+            "base_bias": -5.0531141,
+            "paired_delta": 1.9896735
+          },
+          "saved-full-Classic": {
+            "base_mae": 24.9005996,
+            "base_rmse": 33.3521354,
+            "base_bias": -5.4942553,
+            "paired_delta": 1.829306
+          }
+        }
+      },
+      {
+        "category": "receptions",
+        "position": "TE",
+        "method": "recent-three-v1",
+        "matched": 311,
+        "attempted": 550,
+        "games": 99,
+        "weeks": 7,
+        "known_labels": 349,
+        "candidate_mae": 1.5391211,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 1.4192283,
+        "delta_vs_best": 0.1198928,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 1.4192283,
+            "base_rmse": 1.7917257,
+            "base_bias": -0.1065595,
+            "paired_delta": 0.1198928
+          },
+          "saved-half-Classic": {
+            "base_mae": 1.4307717,
+            "base_rmse": 1.7973649,
+            "base_bias": -0.1200965,
+            "paired_delta": 0.1083494
+          },
+          "saved-full-Classic": {
+            "base_mae": 1.4526367,
+            "base_rmse": 1.819488,
+            "base_bias": -0.1336656,
+            "paired_delta": 0.0864845
+          }
+        }
+      },
+      {
+        "category": "receptions",
+        "position": "TE",
+        "method": "player-mean-v1",
+        "matched": 311,
+        "attempted": 550,
+        "games": 99,
+        "weeks": 7,
+        "known_labels": 349,
+        "candidate_mae": 1.4251567,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 1.4192283,
+        "delta_vs_best": 0.0059284,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 1.4192283,
+            "base_rmse": 1.7917257,
+            "base_bias": -0.1065595,
+            "paired_delta": 0.0059284
+          },
+          "saved-half-Classic": {
+            "base_mae": 1.4307717,
+            "base_rmse": 1.7973649,
+            "base_bias": -0.1200965,
+            "paired_delta": -0.005615
+          },
+          "saved-full-Classic": {
+            "base_mae": 1.4526367,
+            "base_rmse": 1.819488,
+            "base_bias": -0.1336656,
+            "paired_delta": -0.0274799
+          }
+        }
+      },
+      {
+        "category": "receptions",
+        "position": "TE",
+        "method": "volume-times-rate-v1",
+        "matched": 311,
+        "attempted": 550,
+        "games": 99,
+        "weeks": 7,
+        "known_labels": 349,
+        "candidate_mae": 1.4931736,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 1.4192283,
+        "delta_vs_best": 0.0739453,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 1.4192283,
+            "base_rmse": 1.7917257,
+            "base_bias": -0.1065595,
+            "paired_delta": 0.0739453
+          },
+          "saved-half-Classic": {
+            "base_mae": 1.4307717,
+            "base_rmse": 1.7973649,
+            "base_bias": -0.1200965,
+            "paired_delta": 0.0624019
+          },
+          "saved-full-Classic": {
+            "base_mae": 1.4526367,
+            "base_rmse": 1.819488,
+            "base_bias": -0.1336656,
+            "paired_delta": 0.0405369
+          }
+        }
+      },
+      {
+        "category": "receiving_yards",
+        "position": "TE",
+        "method": "recent-three-v1",
+        "matched": 309,
+        "attempted": 550,
+        "games": 99,
+        "weeks": 7,
+        "known_labels": 348,
+        "candidate_mae": 20.0539374,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 17.3048544,
+        "delta_vs_best": 2.749083,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 17.3048544,
+            "base_rmse": 22.9732429,
+            "base_bias": -1.6239482,
+            "paired_delta": 2.7490831
+          },
+          "saved-half-Classic": {
+            "base_mae": 17.3522654,
+            "base_rmse": 22.948299,
+            "base_bias": -1.9314887,
+            "paired_delta": 2.7016721
+          },
+          "saved-full-Classic": {
+            "base_mae": 17.5858252,
+            "base_rmse": 23.1234476,
+            "base_bias": -2.2371521,
+            "paired_delta": 2.4681122
+          }
+        }
+      },
+      {
+        "category": "receiving_yards",
+        "position": "TE",
+        "method": "player-mean-v1",
+        "matched": 309,
+        "attempted": 550,
+        "games": 99,
+        "weeks": 7,
+        "known_labels": 348,
+        "candidate_mae": 18.1460658,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 17.3048544,
+        "delta_vs_best": 0.8412114,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 17.3048544,
+            "base_rmse": 22.9732429,
+            "base_bias": -1.6239482,
+            "paired_delta": 0.8412115
+          },
+          "saved-half-Classic": {
+            "base_mae": 17.3522654,
+            "base_rmse": 22.948299,
+            "base_bias": -1.9314887,
+            "paired_delta": 0.7938005
+          },
+          "saved-full-Classic": {
+            "base_mae": 17.5858252,
+            "base_rmse": 23.1234476,
+            "base_bias": -2.2371521,
+            "paired_delta": 0.5602406
+          }
+        }
+      },
+      {
+        "category": "receiving_yards",
+        "position": "TE",
+        "method": "volume-times-rate-v1",
+        "matched": 309,
+        "attempted": 550,
+        "games": 99,
+        "weeks": 7,
+        "known_labels": 348,
+        "candidate_mae": 18.6556104,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 17.3048544,
+        "delta_vs_best": 1.350756,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 17.3048544,
+            "base_rmse": 22.9732429,
+            "base_bias": -1.6239482,
+            "paired_delta": 1.350756
+          },
+          "saved-half-Classic": {
+            "base_mae": 17.3522654,
+            "base_rmse": 22.948299,
+            "base_bias": -1.9314887,
+            "paired_delta": 1.303345
+          },
+          "saved-full-Classic": {
+            "base_mae": 17.5858252,
+            "base_rmse": 23.1234476,
+            "base_bias": -2.2371521,
+            "paired_delta": 1.0697852
+          }
+        }
+      },
+      {
+        "category": "receptions",
+        "position": "TE",
+        "method": "snap-times-usage-v1",
+        "matched": 316,
+        "attempted": 658,
+        "games": 99,
+        "weeks": 7,
+        "known_labels": 366,
+        "candidate_mae": 1.4498763,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 1.4058861,
+        "delta_vs_best": 0.0439902,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 1.4058861,
+            "base_rmse": 1.7798245,
+            "base_bias": -0.1105696,
+            "paired_delta": 0.0439902
+          },
+          "saved-half-Classic": {
+            "base_mae": 1.4175,
+            "base_rmse": 1.7853703,
+            "base_bias": -0.1232595,
+            "paired_delta": 0.0323763
+          },
+          "saved-full-Classic": {
+            "base_mae": 1.4393354,
+            "base_rmse": 1.8073082,
+            "base_bias": -0.135981,
+            "paired_delta": 0.0105408
+          }
+        }
+      },
+      {
+        "category": "receptions",
+        "position": "WR",
+        "method": "snap-times-usage-v1",
+        "matched": 522,
+        "attempted": 956,
+        "games": 100,
+        "weeks": 7,
+        "known_labels": 619,
+        "candidate_mae": 1.5535009,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 1.4804789,
+        "delta_vs_best": 0.073022,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 1.4804789,
+            "base_rmse": 1.9923436,
+            "base_bias": -0.521092,
+            "paired_delta": 0.073022
+          },
+          "saved-half-Classic": {
+            "base_mae": 1.4860345,
+            "base_rmse": 1.9901833,
+            "base_bias": -0.5440038,
+            "paired_delta": 0.0674665
+          },
+          "saved-full-Classic": {
+            "base_mae": 1.5036973,
+            "base_rmse": 2.0036209,
+            "base_bias": -0.5667241,
+            "paired_delta": 0.0498036
+          }
+        }
+      },
+      {
+        "category": "carries",
+        "position": "RB",
+        "method": "snap-times-usage-v1",
+        "matched": 352,
+        "attempted": 578,
+        "games": 100,
+        "weeks": 7,
+        "known_labels": 402,
+        "candidate_mae": 4.1885582,
+        "best_point_control": "provider-unchanged-v1",
+        "best_point_control_mae": 3.9458523,
+        "delta_vs_best": 0.2427059,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 3.9458523,
+            "base_rmse": 5.3089051,
+            "base_bias": -0.7238636,
+            "paired_delta": 0.2427059
+          },
+          "saved-half-Classic": {
+            "base_mae": 3.9698011,
+            "base_rmse": 5.3281249,
+            "base_bias": -0.7496875,
+            "paired_delta": 0.218757
+          },
+          "saved-full-Classic": {
+            "base_mae": 4.0391761,
+            "base_rmse": 5.3901875,
+            "base_bias": -0.775767,
+            "paired_delta": 0.149382
+          }
+        }
+      },
+      {
+        "category": "attempts",
+        "position": "QB",
+        "method": "snap-times-usage-v1",
+        "matched": 162,
+        "attempted": 192,
+        "games": 96,
+        "weeks": 7,
+        "known_labels": 182,
+        "candidate_mae": 7.7801053,
+        "best_point_control": "saved-full-Classic",
+        "best_point_control_mae": 6.6469753,
+        "delta_vs_best": 1.13313,
+        "all_three": {
+          "provider-unchanged-v1": {
+            "base_mae": 6.7878395,
+            "base_rmse": 8.7615068,
+            "base_bias": 0.6168519,
+            "paired_delta": 0.9922658
+          },
+          "saved-half-Classic": {
+            "base_mae": 6.682963,
+            "base_rmse": 8.7384785,
+            "base_bias": 0.4811111,
+            "paired_delta": 1.0971423
+          },
+          "saved-full-Classic": {
+            "base_mae": 6.6469753,
+            "base_rmse": 8.8270439,
+            "base_bias": 0.3448765,
+            "paired_delta": 1.13313
+          }
+        }
+      }
+    ]
+  },
+  "tests": {
+    "pinned_public_files": [
+      {
+        "path": "docs/registrations/role-peer-control-v1.json",
+        "bytes": 2193,
+        "sha256": "4ef47841d0546989180c466d7b01abbe6a348dea9ccefd0e771cab05cf2f9116"
+      },
+      {
+        "path": "docs/registrations/tactical-matchups-v1.json",
+        "bytes": 5959,
+        "sha256": "157191d0471a207888459236da56a26cab4e18dcc56fd89af11318fc0bd18843"
+      },
+      {
+        "path": "docs/registrations/tactical-saved-law-v1.json",
+        "bytes": 2654,
+        "sha256": "688b940e3e04dfa57a287168980b04a092f3450365c710a745a9d364a4c93a72"
+      },
+      {
+        "path": "lab/outcome_repairs.py",
+        "bytes": 15649,
+        "sha256": "36c6637a4369c2e7db72448e07e7128b13391fd043372209ceea92cb03c1d2fb"
+      },
+      {
+        "path": "lab/outcome_repairs_checks.py",
+        "bytes": 8785,
+        "sha256": "15fa41a46b6017012910b4aacddb4986e0b2bf61625818c1c621de8a62d70023"
+      },
+      {
+        "path": "lab/outcome_repairs_impact.py",
+        "bytes": 18312,
+        "sha256": "2e837981b139d1003d225dec5ee1d46e2c3c5a664883fff00e6e2a31b503f279"
+      },
+      {
+        "path": "lab/outcome_repairs_inputs.py",
+        "bytes": 8903,
+        "sha256": "ffb30d7a8ba61a920803ceaddbb214701e7835c9ca36a48568d3256623455db8"
+      },
+      {
+        "path": "lab/outcome_repairs_store.py",
+        "bytes": 6233,
+        "sha256": "8534f46884e71a694b9e5c57741bca1bdfdb818ac9209d37a48f5dcdb83106e6"
+      },
+      {
+        "path": "registry/repair-inputs.json",
+        "bytes": 13836,
+        "sha256": "0d9ede905c4e705fb8fc42d540b0650d6932a3b3a5b6a60a8cb81f3c6893fa59"
+      },
+      {
+        "path": "registry/repair-study-v1.json",
+        "bytes": 2700,
+        "sha256": "dd5c184e7206823d5cd9df9a4e16afbcd67deeac2edf2aa42ef43cea29019e44"
+      },
+      {
+        "path": "registry/repair-ticket-inputs.json",
+        "bytes": 3605,
+        "sha256": "7b41bd71630fc9fb6d4f4613281e40474ddb9a866aeac5c31e5b74854e82d402"
+      },
+      {
+        "path": "reports/complete-audit-20261203/NFL_LAB_REQUIREMENT_MATRIX.json",
+        "bytes": 118673,
+        "sha256": "5cf7df19dd1d635b1219f5b0619f97b484d3d15e8a248921f7a790d9838217e8"
+      },
+      {
+        "path": "reports/forensics/point-grades-git-only/README.md",
+        "bytes": 421,
+        "sha256": "bcea4b017d72647cfa72d61d8115cc4579e719bc10fc70ca057f176be904b717"
+      },
+      {
+        "path": "reports/h1-coverage-readback.json",
+        "bytes": 7823,
+        "sha256": "c9d83a77e8ea72994a6db3162ee39a91ccdb1bc44644a8202b1da972420052b2"
+      },
+      {
+        "path": "reports/outcome-repairs-receipt.json",
+        "bytes": 2790,
+        "sha256": "a12aae6f7380461770a7581c319ae6fb7d40452e63c4c7a776a7cb902442e58a"
+      },
+      {
+        "path": "reports/outcome-repairs.json",
+        "bytes": 115165,
+        "sha256": "4a9ff48ad49321a835301cdddb429fd0768cfbea91c3ec2cf4e00e375fc5bcfb"
+      },
+      {
+        "path": "reports/outcome-repairs.md",
+        "bytes": 11064,
+        "sha256": "f02aba0b3e10a826bbe1f37bef82e076df000a470d24210aacf6b170d1c1bd0b"
+      },
+      {
+        "path": "reports/reviewed-deliveries-35.md",
+        "bytes": 8447,
+        "sha256": "ac51f98c7bc88c86c1695dc9e218d97fb2b2df019c6df1a591eacb17c6161d29"
+      },
+      {
+        "path": "reports/workload-snap-study-v1.json",
+        "bytes": 41572,
+        "sha256": "ef0a7202ea370f522051bf0072b384f63881309e48ba22bd1ccf5396c9daf57c"
+      },
+      {
+        "path": "reports/workload-study-v1.json",
+        "bytes": 4460,
+        "sha256": "3398cfed40cb57f9da3b6ad2523426455958384a2212b4c7f253e4b6038bfbb0"
+      },
+      {
+        "path": "reports/workload-study.md",
+        "bytes": 12993,
+        "sha256": "4b236140de19a870a59a054772f0e160f5a7e9db69420f2a41a293f94823b531"
+      },
+      {
+        "path": "site/data/workload_audit/workload_provider_comparison/2026-10.json",
+        "bytes": 32387,
+        "sha256": "3e4a02059e3b3aa018a1cdfb48ecbb547c556aeb71e9c2e5552069703ac1d6fa"
+      },
+      {
+        "path": "site/data/workload_audit/workload_provider_comparison/2026-11.json",
+        "bytes": 32291,
+        "sha256": "65e0cc11bcd7fe5b332114c17b7addc3d8176583827eab09f69e4d86fa6ef9de"
+      },
+      {
+        "path": "site/data/workload_audit/workload_provider_comparison/2026-12.json",
+        "bytes": 32394,
+        "sha256": "cff775cc16eaead520284409fedaa8b994f5f8e6d43e34a1f1bc636f386d406b"
+      },
+      {
+        "path": "site/data/workload_audit/workload_provider_comparison/2026-6.json",
+        "bytes": 32361,
+        "sha256": "8cb18c792213e69461d77d46025995b6ebfe7b0911a0d1bf267a48d70c40944a"
+      },
+      {
+        "path": "site/data/workload_audit/workload_provider_comparison/2026-7.json",
+        "bytes": 32234,
+        "sha256": "2bbf83d2b238b0eba69eac21293e171502d970ea740d0cb983da8425fc1cb0c4"
+      },
+      {
+        "path": "site/data/workload_audit/workload_provider_comparison/2026-8.json",
+        "bytes": 32305,
+        "sha256": "591f0536fba86436864bd2c3af76d3f10f7cd19fc071790b911970b989a57114"
+      },
+      {
+        "path": "site/data/workload_audit/workload_provider_comparison/2026-9.json",
+        "bytes": 32392,
+        "sha256": "c8705c5d6471fdb3a411e079a9803f77fc957d76d4748a592884c9b25c7d86d9"
+      },
+      {
+        "path": "site/data/workload_audit/workload_provider_comparison/2026-all.json",
+        "bytes": 35083,
+        "sha256": "9fa9c8cf4d343ff8e828153e931582938c891c216b8bd14d3bc34f9cddbc31ce"
+      },
+      {
+        "path": "site/data/workload_audit/workload_snap_provider/2026-10.json",
+        "bytes": 5670,
+        "sha256": "47a76f36fb5522a9f75da9d87ea4904863416cc053658e7f2f95b263c03d11f3"
+      },
+      {
+        "path": "site/data/workload_audit/workload_snap_provider/2026-11.json",
+        "bytes": 5703,
+        "sha256": "5c3e04a1e9caa0e694c4188f76eeb87f70b97bcd2a1ac136921648779bbd8ad9"
+      },
+      {
+        "path": "site/data/workload_audit/workload_snap_provider/2026-12.json",
+        "bytes": 5682,
+        "sha256": "5bccf9fee89124c647d57a2bdb5d7142f79f78c87754bf8e5ac983b8a98b2227"
+      },
+      {
+        "path": "site/data/workload_audit/workload_snap_provider/2026-6.json",
+        "bytes": 5705,
+        "sha256": "142594b5ddc24306919fbbde0ca977ff4f593f6b3543a146a9449729c33c7fc8"
+      },
+      {
+        "path": "site/data/workload_audit/workload_snap_provider/2026-7.json",
+        "bytes": 5679,
+        "sha256": "077779748b769f5b5bbefd4a466d6f7010a849bc39bd11fdecea02327eefb857"
+      },
+      {
+        "path": "site/data/workload_audit/workload_snap_provider/2026-8.json",
+        "bytes": 5696,
+        "sha256": "ee7db14fe6342b4e80ad8e92234a32daa75e172469e65b03b1b706195523e589"
+      },
+      {
+        "path": "site/data/workload_audit/workload_snap_provider/2026-9.json",
+        "bytes": 5695,
+        "sha256": "d95184c4ad522f896bb776eb2cc1f46dc33577c160ce795669030773d081c64b"
+      },
+      {
+        "path": "site/data/workload_audit/workload_snap_provider/2026-all.json",
+        "bytes": 5810,
+        "sha256": "5f8bff3fa79e00002c0085a048a738352c2599914611ae6124b08d6ee4b09d0e"
+      }
+    ],
+    "opened_numerical_controls": 30,
+    "frozen_website_lists_checked_from_published_weekly_tallies": 24,
+    "weekly_workload_contrasts_reconciled": 78,
+    "weekly_workload_input_comparison_rows": 546,
+    "matched_groups": 26,
+    "groups_with_lower_MAE_than_best_same_case_provider": 0,
+    "checked_fields": "Seven weekly counts, weighted MAE, signed bias, paired MAE. Three controls per matched role/category/model. Reported game intervals were not regenerated from private Lab rows."
+  },
+  "grade_witness": {
+    "period": "Four named games in 2026 W9,10,12, later final evidence; selection of games was driven by the prior nonappearance investigation. Frozen C H1 offers, statistical scores only.",
+    "literal_offers": 177,
+    "known_original": 146,
+    "numeric_witnesses": 153,
+    "verified_new_numeric": 7,
+    "verified_new_by_category": {
+      "pass_int": 1,
+      "pass_td": 2,
+      "rec": 2,
+      "rec_yd": 2
+    },
+    "all_new_numeric_values": 0,
+    "statistical_DNP_views": 14,
+    "documented_DNP_player_games": 4,
+    "unresolved": 10,
+    "no_literal_field_or_incomplete_compound": 8,
+    "missing_exact_snap": 2,
+    "numeric_conflicts": 0,
+    "new_numeric_event_role_snap_matches": 7,
+    "numeric_nonoffense_only_independently_graded": 0,
+    "evidence": "Four reopened final ESPN player boxes and four official team statements, later revisions, eight source digests differ from the Lab locks. Exact pinned snap body (316,233 bytes) and B stable historical identity bridge. Checked final status, event and teams, unique player IDs, named numeric fields, snap counts, positive/contradictory participation, exact signed components and cutoff separation. Additional input cap and weekly-source permissions independent.",
+    "immutable_snap_sha256": "0430d1ab75ff536bb6b793a4ef932a2dcd5eaf16f02f6ff0aa88718724410b57",
+    "private_full_lab_overlay": "NOT_INDEPENDENTLY_REOPENED",
+    "exact_asset_requests": "Snap body verified. Exact Lab 2026 season-roster, individual-play RDS and weekly-stat asset IDs returned HTTP 404. B used explicit separate later evidence for the smaller statistical witness."
+  },
+  "scope_notes": [
+    "The four-game matched positive offense/DNP witness cannot establish the Lab\u2019s full row membership or authenticate original forecast-time inputs. Source-owner-private row joins remain with Lab and C.",
+    "A statistical side can be undecided on a known value. Fixed point summary labels 28/32/36 known numerical cases as unresolved side results at no/half/full strength. Maintain separate known outcome, abstention, statistical DNP and venue settlement.",
+    "Corrected labels and changed training histories are distinct experiments. Keep all C original forecaster, calibration, ranking, pre-decision and original grade commitments.",
+    "B checked W13 preparation and peer historical results in distinct accounts. Zero new fits, activation or observed W13 accuracy in this review."
+  ],
+  "C_coordination": "https://github.com/NickNicky19/NFL-forecasting-NGS-C/pull/65#issuecomment-7390984818",
+  "disposition": "SHADOW"
+}

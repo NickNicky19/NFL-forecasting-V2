@@ -1,0 +1,257 @@
+{
+  "id": "B-WEEKLY-READINESS-AND-HISTORY-APPLICABILITY-v1",
+  "UTC": "2026-12-01T19:01:50.990270+00:00",
+  "states_by_category": [
+    {
+      "category": "pass_yd",
+      "primary_nominee": "B-SIM-pass_yd-D2_LEAF",
+      "product": "MEAN_POINT",
+      "state": "BLOCKED_CURRENT_SOURCE_QUERY_COMMON_DEADLINE_MODEL_AND_EXECUTION_ACCOUNT_BINDING",
+      "W12_original": "NOT_LOCATED_IN_LISTED_SOURCES_NO_ACCURACY_CLAIM"
+    },
+    {
+      "category": "pass_td",
+      "primary_nominee": "B-SIM-pass_td-D2_LEAF",
+      "product": "LOWER_MEDIAN_POINT",
+      "state": "BLOCKED_CURRENT_SOURCE_QUERY_COMMON_DEADLINE_MODEL_AND_EXECUTION_ACCOUNT_BINDING",
+      "W12_original": "NOT_LOCATED_IN_LISTED_SOURCES_NO_ACCURACY_CLAIM"
+    },
+    {
+      "category": "pass_att",
+      "primary_nominee": "B-SIM-pass_att-C02_LEAF",
+      "product": "LOWER_MEDIAN_POINT",
+      "state": "BLOCKED_CURRENT_SOURCE_QUERY_COMMON_DEADLINE_MODEL_AND_EXECUTION_ACCOUNT_BINDING",
+      "W12_original": "NOT_LOCATED_IN_LISTED_SOURCES_NO_ACCURACY_CLAIM"
+    },
+    {
+      "category": "pass_int",
+      "primary_nominee": "B-SIM-pass_int-C02_LEAF",
+      "product": "LOWER_MEDIAN_POINT",
+      "state": "BLOCKED_CURRENT_SOURCE_QUERY_COMMON_DEADLINE_MODEL_AND_EXECUTION_ACCOUNT_BINDING",
+      "W12_original": "NOT_LOCATED_IN_LISTED_SOURCES_NO_ACCURACY_CLAIM"
+    },
+    {
+      "category": "pass_cmp",
+      "primary_nominee": "B-SIM-pass_cmp-R3_FTN_LEAF",
+      "product": "COUNT_LAW",
+      "state": "BLOCKED_CURRENT_SOURCE_QUERY_COMMON_DEADLINE_MODEL_AND_EXECUTION_ACCOUNT_BINDING",
+      "W12_original": "NOT_LOCATED_IN_LISTED_SOURCES_NO_ACCURACY_CLAIM"
+    },
+    {
+      "category": "rush_yd",
+      "primary_nominee": "B-SIM01-9e315e876799c2e77d",
+      "product": "ABSOLUTE_LOSS_POINT",
+      "state": "BLOCKED_CURRENT_SOURCE_QUERY_COMMON_DEADLINE_MODEL_AND_EXECUTION_ACCOUNT_BINDING",
+      "W12_original": "NOT_LOCATED_IN_LISTED_SOURCES_NO_ACCURACY_CLAIM"
+    },
+    {
+      "category": "rush_att",
+      "primary_nominee": "B-SIM01-6bac0483d2935fa2c3",
+      "product": "LOWER_MEDIAN_POINT",
+      "state": "BLOCKED_CURRENT_SOURCE_QUERY_COMMON_DEADLINE_MODEL_AND_EXECUTION_ACCOUNT_BINDING",
+      "W12_original": "NOT_LOCATED_IN_LISTED_SOURCES_NO_ACCURACY_CLAIM"
+    },
+    {
+      "category": "rec",
+      "primary_nominee": "B-SIM01-2d9fb1d864929a32c4",
+      "product": "MEAN_POINT",
+      "state": "BLOCKED_CURRENT_SOURCE_QUERY_COMMON_DEADLINE_MODEL_AND_EXECUTION_ACCOUNT_BINDING",
+      "W12_original": "NOT_LOCATED_IN_LISTED_SOURCES_NO_ACCURACY_CLAIM"
+    },
+    {
+      "category": "rec_yd",
+      "primary_nominee": "B-SIM01-42da71d8bb5df4f101",
+      "product": "LOWER_MEDIAN_POINT",
+      "state": "BLOCKED_CURRENT_SOURCE_QUERY_COMMON_DEADLINE_MODEL_AND_EXECUTION_ACCOUNT_BINDING",
+      "W12_original": "NOT_LOCATED_IN_LISTED_SOURCES_NO_ACCURACY_CLAIM"
+    },
+    {
+      "category": "rush_rec_yd",
+      "primary_nominee": "B-SIM01-2e4ee2f3e48fa5acd5",
+      "product": "LOWER_MEDIAN_POINT",
+      "state": "BLOCKED_CURRENT_SOURCE_QUERY_COMMON_DEADLINE_MODEL_AND_EXECUTION_ACCOUNT_BINDING",
+      "W12_original": "NOT_LOCATED_IN_LISTED_SOURCES_NO_ACCURACY_CLAIM"
+    },
+    {
+      "category": "anytime_td",
+      "primary_nominee": "B-SIM01-7c0f4afad04b58e53f",
+      "product": "EVENT_PROBABILITY",
+      "state": "BLOCKED_CURRENT_SOURCE_QUERY_COMMON_DEADLINE_MODEL_AND_EXECUTION_ACCOUNT_BINDING",
+      "W12_original": "NOT_LOCATED_IN_LISTED_SOURCES_NO_ACCURACY_CLAIM"
+    },
+    {
+      "category": "nick-chart-ppr-v1",
+      "primary_nominee": "B-SIM01-b0c10fe4c98abf87b3",
+      "product": "LOWER_MEDIAN_POINT",
+      "state": "BLOCKED_EXACT_CHART_PRIMITIVE_COMPLETENESS_AND_CURRENT_SOURCE",
+      "W12_original": "NOT_LOCATED_IN_LISTED_SOURCES_NO_ACCURACY_CLAIM"
+    }
+  ],
+  "own_history": {
+    "technical_disposition": "NO_SAME_DEFECT_ESTABLISHED_IN_INSPECTED_B_PATH;PARTIAL_CODE_AND_ONE_ACTUAL_SOURCE_AUDIT",
+    "code": [
+      {
+        "path": "nfl_v2/empirical_benchmark.py",
+        "lines": "numeric/target_value/Series: None and explicit0 distinct; positive ANY_TD component sufficient; no requires both complete zeros"
+      },
+      {
+        "path": "nfl_v2/hgb_control.py",
+        "lines": "FeatureHistory lines72-99: unknown slots retained, None excluded from finite means, 0 retained; load_source166+: event team/position/identity checks, positive physical proof, no absent-to-zero"
+      },
+      {
+        "path": "nfl_v2/qualified_defense_wave.py",
+        "lines": "uses qualified event rows and same history; not a current-roster peer-loop diagnosis for all possible ancestors"
+      }
+    ],
+    "actual_source_presence": {
+      "id": "B-OWN-RETAINED-QB-SOURCE-PRESENCE-AUDIT-v1",
+      "source_logical_name": "stats_player_week_2026.csv",
+      "source_SHA256": "bbb261be576e15e62c3cdfa57ea7d606e12993233ee53a1f9d464b733e379d45",
+      "source_bytes": 3781814,
+      "season": 2026,
+      "source_weeks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "counts": {
+        "QB_stat_rows": 279,
+        "positive_attempt_participation_rows": 270,
+        "INT_explicit_zero": 138,
+        "INT_positive": 132,
+        "distinct_QB_player_games": 279,
+        "duplicate_QB_player_game_rows": 0
+      },
+      "scope": "Read-only source-presence and positive-attempt participation audit of one retained B weekly-v2 source body, not an exhaustive model-family/history audit or authentic historical publication certification.",
+      "source_availability": "Current-vintage source; old declared kickoff+7-day rule is an assumption, not proof of actual row publication. No new history admission.",
+      "CPU_seconds": 0.225338745,
+      "no_native_bytes_changed": true,
+      "new_fits": 0,
+      "new_forecasts": 0,
+      "identity_scope": "Exact retained game_id/player_id tuple census only; authoritative identities/season game mapping remain original loader and source-contract scope."
+    },
+    "limitations": [
+      "One source and named code paths only; not all 15683 historical configurations.",
+      "No original publication-clock authentication from current CSV or seven-day assumption.",
+      "No repaired Website rows merged into B historical features/training. A changed contract requires successor and compatible training/inference/refit authority.",
+      "Observed stat-row and positive-physical participation support is partial population, not complete league roster or full participation census."
+    ]
+  },
+  "authority": {
+    "recurring_objective": "User Revision3 authorizes recurring objective and preparation; concrete current execution/source/retention/common contract remains to bind.",
+    "existing_workflow": "research-checks.yml only checks push/PR; no weekly production scheduler/dispatch was created or enabled.",
+    "closed_accounts": "DEN-PIT25CPU540wall4ops not spent or transferred; old one-use HGB/FTN/M3 budgets are evidence only.",
+    "inference_artifacts": "Historical typed prediction/model references retained; no current-origin model body/query packet/policy-compatible reuse proved.",
+    "private_retention": "Original protocol states durable private V2 store unbound; local filesystem alone is not approved durable restoration.",
+    "independent_review": "B self-check is not independent. C/Website must name other reviewer/account."
+  },
+  "runtime_evidence": [
+    {
+      "source": "reports/continuation-20261030c/strict-hgb-future-v1/RUN_RECEIPT.json",
+      "fits": 21,
+      "views": 3193,
+      "CPU": 4.037578713,
+      "wall": 3.2598501430002216,
+      "RSS": 182538240,
+      "private_bytes": 1648832,
+      "limit": "W8-only fixed query/source adapter cannot be relabeled a current runner"
+    },
+    {
+      "source": "reports/information-first-20261112-01/B/current-conditional-shadow-v1/CAPTURE_RECEIPT_V1.json",
+      "fits": 2,
+      "conditional_forecasts": 8,
+      "CPU": 2.158755671,
+      "wall": 1.9627020260013524,
+      "RSS": 295575552,
+      "limit": "Late W10 one-use conditional forecast-only; not W12 or current."
+    }
+  ],
+  "W12_inventory": {
+    "status": "NO_ORIGINAL_2026_W12_B_PACKET_LOCATED_WITHIN_LISTED_RETAINED_SOURCES",
+    "examined": [
+      "Existing B export/current delivery/over-review and frozen roster pointers at ac4d and local6662909",
+      "B original future-capture protocols/receipts for W8 and W10",
+      "Filename evidence in reports and approved research-evidence roots; older2022-2025W12 explicitly excluded",
+      "DEN-PIT B/C no-packet terminal accepted; no reconstructed missing B forecast"
+    ],
+    "original_2026_W12_forecasts": null,
+    "original_2026_W12_offered_picks": null,
+    "accuracy": null,
+    "unknown": "Unlocated/private/external original evidence remains a completeness gap. No later lines or refits fabricated."
+  },
+  "deadline": {
+    "next_concrete_deadline": "NOT_PINNED_BY_C_WEBSITE_YET",
+    "minimum_action": "C pins actual common cutoff/issuance deadline and expected eligible source/query set before first cycle; native horizons kept separately.",
+    "no_invented_datetime": true
+  },
+  "adapter": {
+    "path": "nfl_v2/weekly_producer.py",
+    "SHA256": "d1ee2c640be070a048bc2ee7b638bbaa2258c127d1b2035e329ab190454bf88a",
+    "functions": [
+      "prepare immutable expected-case freeze before deadline",
+      "assemble exact existing typed values with actual reopened model/query/source/code bodies",
+      "preserve missing/failed/stale/late/expired/native/prior/fallback per expected case",
+      "offer-bound only with qualified original cutoff; otherwise forecast-only",
+      "write exclusive/fsync/reopen; server-proof and C admission pending"
+    ],
+    "limitation": "Runnable export/intake adapter, not a newly completed generic inference engine. Existing per-family runners require actual source/model and current-origin binding. No fitted artifact loaded, current prediction generated or scheduler enabled.",
+    "limits": "32MiB per JSON/model/source body and64artifact operations are hard safety ceilings, not additional read/source authority. Actual cycle account may be narrower.",
+    "narrow_review_repairs": [
+      "Inference target/outcome/workload fields rejected; kickoff identity fixed before copying values",
+      "Exact roster conditioning/native horizon checked; actual reopened C/Website common-origin admission body required for common candidate",
+      "Frozen offer contract and actual reopened admitted body must agree on case/game/player/category/book/period/line/sides/version and clock; invalid/missing sides or nonfinite line rejected; no Anytime-TD Under",
+      "Arbitrary law dictionary/unrelated body cannot qualify: typed PASS law receipt binds law/model/query/case/category/product and validator checks/code",
+      "Unregistered fallback remains explicitly shadow; account/reviewer declarations are not execution authority"
+    ],
+    "law_validator_readiness": "No trusted current-law validator receipt/code is bound in this prep. COUNT_LAW packets remain UNQUALIFIED_LAW unless the actual admitted validator code hash joins the frozen roster; any artifact is insufficient."
+  },
+  "verification": {
+    "synthetic_tests": 16,
+    "synthetic_tests_elapsed": 2.4,
+    "tests": "tests/test_weekly_producer.py",
+    "NFL_evidence": "One retained source-presence audit only; software tests add no NFL sample.",
+    "new_fits": 0,
+    "new_forecasts": 0,
+    "own_packet": "NO_PACKET",
+    "charges": "Selected synthetic test elapsed9.343 seconds across5runs plus .225339 CPU for original one-source audit; source identity census and reporting/preparation overhead not fully metered. No scientific fit/current forecast or closed-task balance charged.",
+    "synthetic_tests_runs": [
+      {
+        "tests": 8,
+        "elapsed_seconds": 1.588
+      },
+      {
+        "tests": 8,
+        "elapsed_seconds": 1.358,
+        "reason": "After rejecting unsupported chart and preserving HGB L1 type as absolute-loss point"
+      },
+      {
+        "tests": 9,
+        "reason": "Reject selected sides without qualified offers and cap actual body loading; no NFL evidence"
+      },
+      {
+        "tests": 15,
+        "elapsed_seconds": 2.4,
+        "reason": "Parent independent software review: outcome/kickoff/conditioning/offer/native-horizon/law/fallback regressions; no NFL inference or grading"
+      },
+      {
+        "tests": 15,
+        "elapsed_seconds": 1.877,
+        "reason": "Final whitelist: validator code hash must be trusted by frozen roster, not merely any artifact"
+      },
+      {
+        "tests": 16,
+        "CPU_seconds": 2.369971542,
+        "elapsed_seconds": 1.4592537869993976,
+        "reason": "Required actual producer expiry preserved rather than defaulted to kickoff; independent final code check"
+      }
+    ],
+    "selected_test_elapsed_total": 10.802253786999398,
+    "new_NFL_evidence_from_tests": 0
+  }
+}

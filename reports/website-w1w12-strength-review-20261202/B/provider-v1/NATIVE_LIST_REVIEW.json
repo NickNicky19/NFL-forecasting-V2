@@ -1,0 +1,7017 @@
+{
+  "artifact_SHA256": "dfbb533920cf8c1974dae65b59f30a4da98ea95d93840a15194f0949b208729f",
+  "run": 46937095569,
+  "artifact": 15638770626,
+  "member_hashes": {
+    "REPORT.md": "ed6cb8a7919529e0730074c238dfb4dfa96144152e968e176e7f2b2d8db909cc",
+    "boards.json": "a1234644954e9f788ab5487d71480e9057ff27f75772dfe8220bd1e9c8c69d9b",
+    "cost.json": "a1354ac7fa61eaba85f0ff3f4aa7b56f169a4113a1bf05ae9432b38f29d47d0c",
+    "anytime.json.gz": "66b47b48ba6b144aa5052c4cff5b2c07c477921a0d8201424b7a502110b3c509",
+    "coverage.json": "9423ab2daf8734188282e8af9919ef9c3c366a941a227d53189c71c54c843f87",
+    "forecast-freeze.json": "ea8e0f396c132bf00648a8692af673f6f1b1216c5f80fe7215a61859afb20947",
+    "events.json.gz": "4fc377b68eabe40be60db67da6f36c228ed85c5022800aec7fd6d05fa05200e6",
+    "graded-cases.json.gz": "74bc2c517e4d6e78ebe658bd1d19e35d981a1c701aafa8e692edc8bdf5ab48fb",
+    "graded-lists.json.gz": "c5e097554d6944eb780adb980ac2e076abe7929c14dda88736c1f58663ee4500",
+    "lists.json.gz": "f87cce2b6ffcffcd71d154b96b3627686673912820e58ddfb1a8ec59e168bac8",
+    "metrics.json.gz": "81091f573f3efe7913edd398851c8e138faaca1381b32711b1368a5049165559",
+    "points.json.gz": "47310cd5db75a14eabb473567078863bdeef141e149c84c8be83fce77c615bbd",
+    "selection-summary.json": "2ce7c309560ab849e8496e48ee244c69197da3f471c11b584b570009fa1eb3b6",
+    "sequential-freeze.json.gz": "73f76f65e1947f68d17ae7f3e9c2355af54b8ee7def138538c6a880fb903eb0a",
+    "sequential-grades.json.gz": "5fa5e86bab7274d6ffe1d0072c95e14beb3da4d3623374748ada5a7294619686"
+  },
+  "freeze_bindings": {
+    "boards.json": "a1234644954e9f788ab5487d71480e9057ff27f75772dfe8220bd1e9c8c69d9b",
+    "events.json.gz": "4fc377b68eabe40be60db67da6f36c228ed85c5022800aec7fd6d05fa05200e6",
+    "lists.json.gz": "f87cce2b6ffcffcd71d154b96b3627686673912820e58ddfb1a8ec59e168bac8",
+    "points.json.gz": "47310cd5db75a14eabb473567078863bdeef141e149c84c8be83fce77c615bbd",
+    "sequential-freeze.json.gz": "73f76f65e1947f68d17ae7f3e9c2355af54b8ee7def138538c6a880fb903eb0a"
+  },
+  "totals": {
+    "stored_lists": 134,
+    "snapshot_leg_views": 1596,
+    "first_six_lists": 45
+  },
+  "snapshots": [
+    {
+      "week": 4,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 7,
+      "record": {
+        "hit": 4,
+        "miss": 3
+      },
+      "control_margin": {
+        "over/hit": 4,
+        "over/miss": 3
+      },
+      "order_sha256": "44400e1b77e30917e0ad90ae4080ceb0698db859978dc26b9e5112095d8c6c8f",
+      "category_counts": {
+        "rec_yd": 2,
+        "pass_td": 1,
+        "rec": 2,
+        "pass_int": 1,
+        "pass_att": 1
+      }
+    },
+    {
+      "week": 4,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 5,
+      "record": {
+        "miss": 3,
+        "hit": 2
+      },
+      "control_margin": {
+        "under/miss": 3,
+        "under/hit": 2
+      },
+      "order_sha256": "00fd3665ada5db3300934a0eed916ef1878e0162aea17a58d67612637163032d",
+      "category_counts": {
+        "rush_att": 1,
+        "rush_rec_yd": 1,
+        "rec": 2,
+        "rec_yd": 1
+      }
+    },
+    {
+      "week": 5,
+      "lane": "OLDER_PRE_SLATE",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 9,
+        "miss": 3
+      },
+      "control_margin": {
+        "over/hit": 9,
+        "over/miss": 3
+      },
+      "order_sha256": "9647039f4058e1abefbd0628771652446587f6a7b684b94c310450d8985eaa0c",
+      "category_counts": {
+        "rush_yd": 1,
+        "rec_yd": 6,
+        "pass_int": 2,
+        "rush_rec_yd": 1,
+        "pass_yd": 1,
+        "pass_att": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 5,
+      "lane": "OLDER_PRE_SLATE",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 7,
+        "hit": 4,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/miss": 7,
+        "under/hit": 4,
+        "under/unresolved": 1
+      },
+      "order_sha256": "69ffb5d48cbf2c51ea0436a7e24de759639a7bee0489936e2e11e93fb4e50493",
+      "category_counts": {
+        "rush_yd": 2,
+        "rec": 3,
+        "pass_yd": 3,
+        "rec_yd": 2,
+        "pass_td": 1,
+        "pass_att": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 5,
+      "lane": "OLDER_PRE_SLATE",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "over/hit": 6,
+        "over/miss": 2,
+        "abstain/abstain": 3,
+        "under/hit": 1
+      },
+      "order_sha256": "37d10d4213577a35ed8db5c0600f569f5ab7f62004ac3570f47e5c30cd32254d",
+      "category_counts": {
+        "rush_rec_yd": 1,
+        "rec_yd": 8,
+        "pass_int": 2,
+        "rush_yd": 1
+      },
+      "overlap": {
+        "shared": 7,
+        "candidate_only": 5,
+        "control_only": 5
+      }
+    },
+    {
+      "week": 5,
+      "lane": "OLDER_PRE_SLATE",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 8,
+        "hit": 3,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/miss": 7,
+        "under/hit": 3,
+        "under/unresolved": 1,
+        "abstain/abstain": 1
+      },
+      "order_sha256": "19df428c11ab7252e0362a23db5d94e33edf07df2e518331ffdc35d20142e73b",
+      "category_counts": {
+        "rush_yd": 3,
+        "pass_att": 1,
+        "rec": 3,
+        "pass_td": 3,
+        "pass_yd": 2
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "miss",
+        "hit",
+        "miss",
+        "miss",
+        "unresolved",
+        "miss"
+      ],
+      "overlap": {
+        "shared": 7,
+        "candidate_only": 5,
+        "control_only": 5
+      }
+    },
+    {
+      "week": 5,
+      "lane": "OLDER_PRE_SLATE",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "over/hit": 8,
+        "over/miss": 4
+      },
+      "order_sha256": "d1be70a75af5260653fafc96062b4911384437823b5369340ae8a90a41e82237",
+      "category_counts": {
+        "rush_yd": 1,
+        "rec_yd": 5,
+        "pass_int": 2,
+        "rush_rec_yd": 1,
+        "pass_td": 2,
+        "pass_yd": 1
+      },
+      "overlap": {
+        "shared": 9,
+        "candidate_only": 3,
+        "control_only": 3
+      }
+    },
+    {
+      "week": 5,
+      "lane": "OLDER_PRE_SLATE",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 6,
+        "hit": 5,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/miss": 6,
+        "under/hit": 5,
+        "under/unresolved": 1
+      },
+      "order_sha256": "26661befc2a9e0c450c2b24fb0256103891d421a70a99342369489bd8b752757",
+      "category_counts": {
+        "rush_yd": 3,
+        "rec": 3,
+        "pass_yd": 3,
+        "pass_att": 1,
+        "pass_td": 2
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "miss",
+        "hit",
+        "miss",
+        "miss",
+        "miss",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 9,
+        "candidate_only": 3,
+        "control_only": 3
+      }
+    },
+    {
+      "week": 5,
+      "lane": "OLDER_PRE_SLATE",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 9,
+        "miss": 3
+      },
+      "control_margin": {
+        "over/hit": 9,
+        "over/miss": 3
+      },
+      "order_sha256": "3c176b3fc4c29b07dbb643ce8583c9af8035fbcfb1bd2e2c34e461f747bcd5b1",
+      "category_counts": {
+        "rush_yd": 1,
+        "rec_yd": 6,
+        "pass_int": 2,
+        "rush_rec_yd": 1,
+        "pass_yd": 1,
+        "pass_att": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 5,
+      "lane": "OLDER_PRE_SLATE",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 7,
+        "hit": 4,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/miss": 7,
+        "under/hit": 4,
+        "under/unresolved": 1
+      },
+      "order_sha256": "fa319054cb1e9a242e3b0d20fd3e2b8979853b83078a8c780a95c951d33c9045",
+      "category_counts": {
+        "rush_yd": 2,
+        "rec": 3,
+        "pass_yd": 3,
+        "rec_yd": 2,
+        "pass_td": 1,
+        "pass_att": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "miss",
+        "hit",
+        "miss",
+        "hit",
+        "miss",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 5,
+      "lane": "OLDER_PRE_SLATE",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "over/hit": 7,
+        "over/miss": 3,
+        "under/hit": 1,
+        "abstain/abstain": 1
+      },
+      "order_sha256": "37d10d4213577a35ed8db5c0600f569f5ab7f62004ac3570f47e5c30cd32254d",
+      "category_counts": {
+        "rush_rec_yd": 1,
+        "rec_yd": 8,
+        "pass_int": 2,
+        "rush_yd": 1
+      },
+      "overlap": {
+        "shared": 6,
+        "candidate_only": 6,
+        "control_only": 6
+      }
+    },
+    {
+      "week": 5,
+      "lane": "OLDER_PRE_SLATE",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 8,
+        "hit": 3,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/miss": 7,
+        "under/hit": 3,
+        "under/unresolved": 1,
+        "abstain/abstain": 1
+      },
+      "order_sha256": "19df428c11ab7252e0362a23db5d94e33edf07df2e518331ffdc35d20142e73b",
+      "category_counts": {
+        "rush_yd": 3,
+        "pass_att": 1,
+        "rec": 3,
+        "pass_td": 3,
+        "pass_yd": 2
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "miss",
+        "hit",
+        "miss",
+        "miss",
+        "unresolved",
+        "miss"
+      ],
+      "overlap": {
+        "shared": 8,
+        "candidate_only": 4,
+        "control_only": 4
+      }
+    },
+    {
+      "week": 5,
+      "lane": "OLDER_PRE_SLATE",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0.5",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "over/hit": 8,
+        "over/miss": 4
+      },
+      "order_sha256": "a4d1b00cefcbadb482d83185a2d2d32546886fe9fb956542d3901f4fa023478f",
+      "category_counts": {
+        "rush_yd": 1,
+        "rec_yd": 6,
+        "pass_int": 2,
+        "rush_rec_yd": 1,
+        "pass_td": 2
+      },
+      "overlap": {
+        "shared": 9,
+        "candidate_only": 3,
+        "control_only": 3
+      }
+    },
+    {
+      "week": 5,
+      "lane": "OLDER_PRE_SLATE",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0.5",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 6,
+        "hit": 5,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/miss": 6,
+        "under/hit": 5,
+        "under/unresolved": 1
+      },
+      "order_sha256": "7ad3452b82801f7822a1e56d3ada9beb5defd2591ebd1b866d5ee99ff8cf6367",
+      "category_counts": {
+        "rush_yd": 3,
+        "rec": 4,
+        "pass_yd": 2,
+        "pass_att": 1,
+        "pass_td": 2
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "miss",
+        "hit",
+        "miss",
+        "miss",
+        "miss",
+        "miss"
+      ],
+      "overlap": {
+        "shared": 10,
+        "candidate_only": 2,
+        "control_only": 2
+      }
+    },
+    {
+      "week": 5,
+      "lane": "OLDER_PRE_SLATE",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "1",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 7,
+        "miss": 5
+      },
+      "control_margin": {
+        "over/hit": 7,
+        "over/miss": 5
+      },
+      "order_sha256": "d9eba1f77319c33abc1bca13966dfe439edb179d1f90fa1199fe47858113bddd",
+      "category_counts": {
+        "rush_yd": 1,
+        "rec_yd": 6,
+        "pass_int": 1,
+        "rush_rec_yd": 1,
+        "pass_yd": 1,
+        "pass_att": 1,
+        "pass_td": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 5,
+      "lane": "OLDER_PRE_SLATE",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "1",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 7,
+        "hit": 4,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/miss": 7,
+        "under/hit": 4,
+        "under/unresolved": 1
+      },
+      "order_sha256": "ef297fb28cd7022d7c682c97e93c7e0f195c3b362bf749015644f23aee11dee5",
+      "category_counts": {
+        "rush_yd": 3,
+        "rec": 3,
+        "pass_yd": 2,
+        "rec_yd": 1,
+        "pass_att": 1,
+        "pass_td": 1,
+        "rush_rec_yd": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "miss",
+        "hit",
+        "miss",
+        "hit",
+        "miss",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 5,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "over/hit": 8,
+        "over/miss": 4
+      },
+      "order_sha256": "cea42e31b3bb2eb74bf4883b82d753fbe906a9d68d28f52b50aee27d81711896",
+      "category_counts": {
+        "rush_rec_yd": 1,
+        "rush_yd": 3,
+        "pass_yd": 1,
+        "rec_yd": 5,
+        "pass_int": 2
+      }
+    },
+    {
+      "week": 5,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 6,
+        "hit": 6
+      },
+      "control_margin": {
+        "under/miss": 6,
+        "under/hit": 6
+      },
+      "order_sha256": "5521f57423a4791fe51dcf7016b55b59c02eac8ca9f7266b8485a2496a742ecb",
+      "category_counts": {
+        "pass_att": 3,
+        "rush_yd": 1,
+        "pass_yd": 3,
+        "rec": 2,
+        "rec_yd": 3
+      }
+    },
+    {
+      "week": 6,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 7,
+        "unresolved": 1,
+        "hit": 4
+      },
+      "control_margin": {
+        "over/miss": 7,
+        "over/unresolved": 1,
+        "over/hit": 4
+      },
+      "order_sha256": "ccf4b279c8a8ddb67b2b3de7dfa601515297ce84e4c099ce6e7f2b7e2f8d1a44",
+      "category_counts": {
+        "rush_yd": 2,
+        "rec_yd": 4,
+        "pass_yd": 2,
+        "pass_td": 2,
+        "rush_rec_yd": 1,
+        "pass_int": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 6,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "under/hit": 8,
+        "under/miss": 4
+      },
+      "order_sha256": "d034a39b24e79b4c9fa6a06cbf3cef695583fbbd774bd316a7ed1ddf4117aa5b",
+      "category_counts": {
+        "pass_yd": 2,
+        "rush_rec_yd": 2,
+        "pass_att": 2,
+        "rush_yd": 2,
+        "pass_cmp": 1,
+        "rec": 1,
+        "rec_yd": 2
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 6,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 6,
+        "hit": 4,
+        "unresolved": 2
+      },
+      "control_margin": {
+        "over/miss": 6,
+        "over/hit": 4,
+        "over/unresolved": 2
+      },
+      "order_sha256": "928791b9736aec3bbecb7d7b467c36582b859f19fd580dcc9d21b1cb3fa061f0",
+      "category_counts": {
+        "rush_yd": 2,
+        "rec_yd": 6,
+        "rush_rec_yd": 1,
+        "rush_att": 1,
+        "pass_int": 1,
+        "pass_td": 1
+      },
+      "overlap": {
+        "shared": 8,
+        "candidate_only": 4,
+        "control_only": 4
+      }
+    },
+    {
+      "week": 6,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 4,
+        "hit": 8
+      },
+      "control_margin": {
+        "under/miss": 4,
+        "under/hit": 8
+      },
+      "order_sha256": "f2a09a8d769739dd456af7a22e4d5a8ec93f12a5a95f9f9729ac8f7f56823089",
+      "category_counts": {
+        "pass_att": 3,
+        "pass_yd": 3,
+        "rush_yd": 2,
+        "rush_rec_yd": 1,
+        "rush_att": 1,
+        "pass_cmp": 1,
+        "rec_yd": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "miss",
+        "hit",
+        "miss",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 8,
+        "candidate_only": 4,
+        "control_only": 4
+      }
+    },
+    {
+      "week": 6,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 6,
+        "unresolved": 1,
+        "hit": 5
+      },
+      "control_margin": {
+        "over/miss": 6,
+        "over/unresolved": 1,
+        "over/hit": 5
+      },
+      "order_sha256": "c1a8345b1aad858879db9db68c8b1f4c49729a6076bab55e288537aa5803fca7",
+      "category_counts": {
+        "rush_yd": 2,
+        "rec_yd": 5,
+        "rush_rec_yd": 1,
+        "pass_td": 2,
+        "pass_yd": 2
+      },
+      "overlap": {
+        "shared": 11,
+        "candidate_only": 1,
+        "control_only": 1
+      }
+    },
+    {
+      "week": 6,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 7,
+        "miss": 5
+      },
+      "control_margin": {
+        "under/hit": 7,
+        "under/miss": 5
+      },
+      "order_sha256": "519eba9c562b105e84fcde3de34d5c1cc98f21ce68c1e82adfe705d2ef132700",
+      "category_counts": {
+        "pass_yd": 2,
+        "pass_att": 2,
+        "rush_rec_yd": 2,
+        "rush_yd": 2,
+        "pass_cmp": 1,
+        "rec_yd": 1,
+        "rec": 2
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "miss",
+        "hit",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 10,
+        "candidate_only": 2,
+        "control_only": 2
+      }
+    },
+    {
+      "week": 6,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 7,
+        "unresolved": 1,
+        "hit": 4
+      },
+      "control_margin": {
+        "over/miss": 7,
+        "over/unresolved": 1,
+        "over/hit": 4
+      },
+      "order_sha256": "4cdb3a5792776caf779186bbe7770acf83effb71497c8b0656705e02bbb60eaf",
+      "category_counts": {
+        "rush_yd": 2,
+        "rec_yd": 4,
+        "pass_yd": 2,
+        "pass_td": 2,
+        "rush_rec_yd": 1,
+        "pass_int": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 6,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "under/hit": 8,
+        "under/miss": 4
+      },
+      "order_sha256": "2dae4be5ac2e60b42d2b00c82c709771a7618ac51403ccd619f1983a03c7c16f",
+      "category_counts": {
+        "pass_yd": 2,
+        "rush_rec_yd": 2,
+        "pass_att": 2,
+        "rush_yd": 2,
+        "pass_cmp": 1,
+        "rec": 1,
+        "rec_yd": 2
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "hit",
+        "miss",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 6,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 6,
+        "unresolved": 1,
+        "hit": 5
+      },
+      "control_margin": {
+        "over/miss": 6,
+        "over/unresolved": 1,
+        "over/hit": 5
+      },
+      "order_sha256": "67528d8f5ddead40f0fec4668fd80529315d4748ce32fb2fb2c3979a377276e9",
+      "category_counts": {
+        "rush_yd": 1,
+        "rec_yd": 5,
+        "pass_yd": 2,
+        "pass_td": 1,
+        "rec": 1,
+        "pass_int": 1,
+        "rush_rec_yd": 1
+      }
+    },
+    {
+      "week": 6,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 6,
+        "miss": 6
+      },
+      "control_margin": {
+        "under/hit": 6,
+        "under/miss": 6
+      },
+      "order_sha256": "2d7b84b42ebdec31e8d7e279c4cfa634a0f55b1de696f737978a6c4bf0bad20d",
+      "category_counts": {
+        "pass_yd": 3,
+        "rush_yd": 1,
+        "rec_yd": 2,
+        "rec": 2,
+        "rush_rec_yd": 1,
+        "pass_att": 2,
+        "pass_cmp": 1
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 5,
+        "hit": 7
+      },
+      "control_margin": {
+        "over/miss": 5,
+        "over/hit": 7
+      },
+      "order_sha256": "984a7b6de5a30d23247bcc2fae88e37a966ab5b73256be88ba4039c000a48563",
+      "category_counts": {
+        "rec_yd": 3,
+        "rush_yd": 5,
+        "pass_att": 2,
+        "pass_td": 2
+      },
+      "overlap": {
+        "shared": 11,
+        "candidate_only": 1,
+        "control_only": 1
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 6,
+        "miss": 5,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 6,
+        "under/miss": 5,
+        "under/unresolved": 1
+      },
+      "order_sha256": "dbac1586b13288c084da62b2c40505151258cb7d8432b48ed1ae9304133dd210",
+      "category_counts": {
+        "pass_att": 2,
+        "pass_yd": 2,
+        "rush_yd": 2,
+        "rec": 2,
+        "pass_td": 1,
+        "rush_rec_yd": 2,
+        "rec_yd": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 10,
+        "miss": 2
+      },
+      "control_margin": {
+        "over/hit": 9,
+        "abstain/abstain": 1,
+        "over/miss": 2
+      },
+      "order_sha256": "ee0d29c5f58beb53de1f5af65421937d4ad6a9811a66a9352abea55ef653a523",
+      "category_counts": {
+        "rush_yd": 4,
+        "rec_yd": 5,
+        "pass_int": 2,
+        "pass_yd": 1
+      },
+      "overlap": {
+        "shared": 4,
+        "candidate_only": 8,
+        "control_only": 8
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 3,
+        "unresolved": 1,
+        "hit": 8
+      },
+      "control_margin": {
+        "under/miss": 3,
+        "under/unresolved": 1,
+        "under/hit": 8
+      },
+      "order_sha256": "364c71968a6616cf1de1d5233bca82a4e520fa84004a963f65c710f5bda9c0eb",
+      "category_counts": {
+        "pass_yd": 2,
+        "rec": 3,
+        "rush_yd": 1,
+        "rush_rec_yd": 1,
+        "pass_td": 2,
+        "rec_yd": 1,
+        "pass_att": 1,
+        "pass_cmp": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "miss",
+        "unresolved",
+        "hit",
+        "hit",
+        "miss",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 6,
+        "candidate_only": 6,
+        "control_only": 6
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 9,
+        "miss": 3
+      },
+      "control_margin": {
+        "over/hit": 9,
+        "over/miss": 3
+      },
+      "order_sha256": "5dddf986b502f7a5f9db1749d4ed9f17ad56d9b885a773e10d2e2c9c76b6534a",
+      "category_counts": {
+        "rush_yd": 5,
+        "rec_yd": 4,
+        "pass_int": 1,
+        "pass_att": 1,
+        "pass_td": 1
+      },
+      "overlap": {
+        "shared": 10,
+        "candidate_only": 2,
+        "control_only": 2
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 6,
+        "miss": 5,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 6,
+        "under/miss": 5,
+        "under/unresolved": 1
+      },
+      "order_sha256": "e8a3111f3d8ab9a434452d851abd892c4c22f7b607fab14ca7bafa5783240620",
+      "category_counts": {
+        "pass_att": 3,
+        "pass_yd": 1,
+        "rec": 2,
+        "rush_yd": 1,
+        "rush_rec_yd": 2,
+        "pass_td": 1,
+        "rush_att": 1,
+        "rec_yd": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "miss",
+        "unresolved",
+        "hit",
+        "hit",
+        "miss"
+      ],
+      "overlap": {
+        "shared": 8,
+        "candidate_only": 4,
+        "control_only": 4
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 4,
+        "hit": 8
+      },
+      "control_margin": {
+        "over/miss": 4,
+        "over/hit": 8
+      },
+      "order_sha256": "f123d9bed154b147a90a29b91e2e6f4715da444156fcba71a7812eef547ecee6",
+      "category_counts": {
+        "rec_yd": 2,
+        "rush_yd": 5,
+        "pass_att": 2,
+        "pass_td": 2,
+        "pass_int": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 6,
+        "miss": 5,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 6,
+        "under/miss": 5,
+        "under/unresolved": 1
+      },
+      "order_sha256": "63cea72cba1fbfdb28b54b7b69bbe2b2207d7697691f5de4c8c851e6852ae38f",
+      "category_counts": {
+        "pass_att": 2,
+        "pass_yd": 2,
+        "rush_yd": 2,
+        "rec": 2,
+        "pass_td": 1,
+        "rec_yd": 1,
+        "rush_rec_yd": 2
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "miss",
+        "miss",
+        "miss",
+        "unresolved",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 10,
+        "miss": 2
+      },
+      "control_margin": {
+        "over/hit": 9,
+        "under/miss": 1,
+        "over/miss": 2
+      },
+      "order_sha256": "ee0d29c5f58beb53de1f5af65421937d4ad6a9811a66a9352abea55ef653a523",
+      "category_counts": {
+        "rush_yd": 4,
+        "rec_yd": 5,
+        "pass_int": 2,
+        "pass_yd": 1
+      },
+      "overlap": {
+        "shared": 4,
+        "candidate_only": 8,
+        "control_only": 8
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 3,
+        "unresolved": 1,
+        "hit": 8
+      },
+      "control_margin": {
+        "under/miss": 3,
+        "under/unresolved": 1,
+        "under/hit": 8
+      },
+      "order_sha256": "364c71968a6616cf1de1d5233bca82a4e520fa84004a963f65c710f5bda9c0eb",
+      "category_counts": {
+        "pass_yd": 2,
+        "rec": 3,
+        "rush_yd": 1,
+        "rush_rec_yd": 1,
+        "pass_td": 2,
+        "rec_yd": 1,
+        "pass_att": 1,
+        "pass_cmp": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "miss",
+        "unresolved",
+        "hit",
+        "hit",
+        "miss",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 7,
+        "candidate_only": 5,
+        "control_only": 5
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0.5",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "over/hit": 8,
+        "over/miss": 4
+      },
+      "order_sha256": "ed01340d3229dca8632a93b33c57beed866b135b0c8a03ea1be25dca6ac94b1b",
+      "category_counts": {
+        "rush_yd": 5,
+        "rec_yd": 4,
+        "pass_att": 1,
+        "pass_int": 1,
+        "pass_td": 1
+      },
+      "overlap": {
+        "shared": 9,
+        "candidate_only": 3,
+        "control_only": 3
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0.5",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 7,
+        "miss": 4,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 7,
+        "under/miss": 4,
+        "under/unresolved": 1
+      },
+      "order_sha256": "ee97f0dc53afc97bfa3e1972b9e920c50414ce77e43d0ff13fa37919ea6dff85",
+      "category_counts": {
+        "pass_att": 3,
+        "pass_yd": 2,
+        "rec": 2,
+        "rush_yd": 2,
+        "pass_td": 1,
+        "rec_yd": 1,
+        "rush_att": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "miss",
+        "unresolved",
+        "hit",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 9,
+        "candidate_only": 3,
+        "control_only": 3
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "1",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "over/hit": 8,
+        "over/miss": 4
+      },
+      "order_sha256": "2c61e5ce2701da272319c09334940d09abf431e66ef9cf4fecf3dad6c2be77ce",
+      "category_counts": {
+        "rush_yd": 5,
+        "rec_yd": 4,
+        "pass_att": 1,
+        "pass_td": 2
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "1",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 6,
+        "miss": 5,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 6,
+        "under/miss": 5,
+        "under/unresolved": 1
+      },
+      "order_sha256": "eba01d455ce9fa007047f2d655aafc1a191a700ed2fb03af01a80f5083b7043f",
+      "category_counts": {
+        "pass_att": 2,
+        "pass_yd": 2,
+        "rec": 2,
+        "rush_yd": 2,
+        "rec_yd": 2,
+        "pass_td": 1,
+        "rush_rec_yd": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "miss",
+        "miss",
+        "unresolved",
+        "miss",
+        "miss"
+      ],
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 6,
+        "hit": 6
+      },
+      "control_margin": {
+        "over/miss": 6,
+        "over/hit": 6
+      },
+      "order_sha256": "bc61fb104a7c4502d040e90a05c74a2f20e7860ee9215c45253dd8cce7c838d6",
+      "category_counts": {
+        "rush_yd": 6,
+        "rec_yd": 3,
+        "pass_att": 1,
+        "pass_td": 2
+      }
+    },
+    {
+      "week": 7,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "under/hit": 8,
+        "under/miss": 4
+      },
+      "order_sha256": "252eb2dea104156d595f899eb0052e0b506a369c6ebb273658841fce55985982",
+      "category_counts": {
+        "pass_att": 4,
+        "pass_yd": 2,
+        "rush_rec_yd": 2,
+        "rec": 2,
+        "rush_yd": 2
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 7,
+        "hit": 4,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/miss": 7,
+        "over/hit": 4,
+        "over/unresolved": 1
+      },
+      "order_sha256": "2e3d6e549f692492478d7e2ce802fd02ae8b333471f8b57bf0ec39f701c9f307",
+      "category_counts": {
+        "rush_yd": 2,
+        "rec": 2,
+        "pass_td": 1,
+        "pass_att": 1,
+        "pass_cmp": 1,
+        "pass_yd": 2,
+        "rec_yd": 3
+      },
+      "overlap": {
+        "shared": 11,
+        "candidate_only": 1,
+        "control_only": 1
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 6,
+        "hit": 6
+      },
+      "control_margin": {
+        "under/miss": 6,
+        "under/hit": 6
+      },
+      "order_sha256": "f22576ffe4b9d4ce095a7afbff51a72cf1f6fffc2f21dc0bcf36eab6f5ba205d",
+      "category_counts": {
+        "pass_yd": 2,
+        "pass_cmp": 1,
+        "pass_att": 4,
+        "rec": 1,
+        "rush_yd": 2,
+        "pass_td": 1,
+        "rush_att": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_TYPED_DISPLAY",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "unresolved": 1,
+        "miss": 6
+      },
+      "control_margin": {
+        "over/hit": 3,
+        "under/miss": 1,
+        "over/unresolved": 1,
+        "over/miss": 3,
+        "under/hit": 2,
+        "abstain/abstain": 2
+      },
+      "order_sha256": "c1cd2b60618a3093d54566ddfe02245c8926fbc9307bbe5c9fec383f7e47787b",
+      "category_counts": {
+        "rec": 2,
+        "pass_int": 1,
+        "rush_yd": 3,
+        "pass_td": 3,
+        "pass_att": 1,
+        "pass_yd": 1,
+        "pass_cmp": 1
+      },
+      "overlap": {
+        "shared": 0,
+        "candidate_only": 12,
+        "control_only": 12
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_TYPED_DISPLAY",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 6,
+        "miss": 5,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/miss": 3,
+        "over/hit": 3,
+        "abstain/abstain": 2,
+        "under/unresolved": 1,
+        "under/miss": 2,
+        "under/hit": 1
+      },
+      "order_sha256": "955a68514d0b7f54c4d056d7d49833971ca29251d9f5d5ceaf62c490e6dda626",
+      "category_counts": {
+        "pass_att": 2,
+        "rec_yd": 5,
+        "rush_yd": 3,
+        "rush_rec_yd": 1,
+        "rec": 1
+      },
+      "overlap": {
+        "shared": 2,
+        "candidate_only": 10,
+        "control_only": 10
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 5,
+        "hit": 4,
+        "unresolved": 3
+      },
+      "control_margin": {
+        "over/miss": 4,
+        "over/hit": 4,
+        "over/unresolved": 3,
+        "abstain/abstain": 1
+      },
+      "order_sha256": "10e32c14520016b87756d9c504b05d555eb2d97e1ebeb4bbbdd9272e73af99cd",
+      "category_counts": {
+        "rec_yd": 8,
+        "rush_yd": 2,
+        "pass_int": 1,
+        "pass_td": 1
+      },
+      "overlap": {
+        "shared": 4,
+        "candidate_only": 8,
+        "control_only": 8
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 8,
+        "hit": 3,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/miss": 8,
+        "under/hit": 3,
+        "under/unresolved": 1
+      },
+      "order_sha256": "2bb728b3eea8258043bf8a1b9ca4a2a05f89cda92c3bbcd22ad1db4f7463e02d",
+      "category_counts": {
+        "pass_att": 3,
+        "rush_rec_yd": 2,
+        "pass_td": 3,
+        "rec": 1,
+        "pass_yd": 2,
+        "rush_att": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "miss",
+        "hit",
+        "miss",
+        "miss",
+        "hit",
+        "unresolved"
+      ],
+      "overlap": {
+        "shared": 5,
+        "candidate_only": 7,
+        "control_only": 7
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 6,
+        "hit": 4,
+        "unresolved": 2
+      },
+      "control_margin": {
+        "over/miss": 6,
+        "over/hit": 4,
+        "over/unresolved": 2
+      },
+      "order_sha256": "73d9c5b4ffcf3fe757eef1c6dc01e3477a0510dc0b7a52ae303e8e6509477afa",
+      "category_counts": {
+        "rush_yd": 2,
+        "rec_yd": 6,
+        "rec": 2,
+        "pass_att": 1,
+        "pass_yd": 1
+      },
+      "overlap": {
+        "shared": 9,
+        "candidate_only": 3,
+        "control_only": 3
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 7,
+        "hit": 5
+      },
+      "control_margin": {
+        "under/miss": 7,
+        "under/hit": 5
+      },
+      "order_sha256": "20a430f52a707ee462afd4d6fad7681a0011f50c95c075eb26fdd3146579c8f3",
+      "category_counts": {
+        "pass_att": 4,
+        "pass_yd": 1,
+        "rush_rec_yd": 2,
+        "rec": 1,
+        "rush_yd": 1,
+        "rush_att": 1,
+        "pass_td": 2
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "miss",
+        "hit",
+        "miss",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 8,
+        "candidate_only": 4,
+        "control_only": 4
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 7,
+        "hit": 5
+      },
+      "control_margin": {
+        "over/miss": 7,
+        "over/hit": 5
+      },
+      "order_sha256": "b51d6248735f73dec9f19a717f31468cfa20561d8ca9478ac9120fb3ebb8d23b",
+      "category_counts": {
+        "rush_yd": 2,
+        "rec": 2,
+        "pass_att": 1,
+        "pass_cmp": 1,
+        "pass_yd": 2,
+        "rec_yd": 3,
+        "pass_int": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 6,
+        "hit": 6
+      },
+      "control_margin": {
+        "under/miss": 6,
+        "under/hit": 6
+      },
+      "order_sha256": "c20580b94bd5d97bda644163b9c7f3d64a36d3513ba044af7afd5a127e29a147",
+      "category_counts": {
+        "pass_yd": 2,
+        "pass_cmp": 1,
+        "pass_att": 4,
+        "rec": 1,
+        "rush_yd": 2,
+        "pass_td": 1,
+        "rush_att": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "miss",
+        "hit",
+        "hit",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 5,
+        "hit": 4,
+        "unresolved": 3
+      },
+      "control_margin": {
+        "over/miss": 4,
+        "over/hit": 4,
+        "over/unresolved": 3,
+        "abstain/abstain": 1
+      },
+      "order_sha256": "10e32c14520016b87756d9c504b05d555eb2d97e1ebeb4bbbdd9272e73af99cd",
+      "category_counts": {
+        "rec_yd": 8,
+        "rush_yd": 2,
+        "pass_int": 1,
+        "pass_td": 1
+      },
+      "overlap": {
+        "shared": 4,
+        "candidate_only": 8,
+        "control_only": 8
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 8,
+        "hit": 3,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/miss": 8,
+        "under/hit": 3,
+        "under/unresolved": 1
+      },
+      "order_sha256": "2bb728b3eea8258043bf8a1b9ca4a2a05f89cda92c3bbcd22ad1db4f7463e02d",
+      "category_counts": {
+        "pass_att": 3,
+        "rush_rec_yd": 2,
+        "pass_td": 3,
+        "rec": 1,
+        "pass_yd": 2,
+        "rush_att": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "miss",
+        "hit",
+        "miss",
+        "miss",
+        "hit",
+        "unresolved"
+      ],
+      "overlap": {
+        "shared": 7,
+        "candidate_only": 5,
+        "control_only": 5
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0.5",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 6,
+        "hit": 4,
+        "unresolved": 2
+      },
+      "control_margin": {
+        "over/miss": 6,
+        "over/hit": 4,
+        "over/unresolved": 2
+      },
+      "order_sha256": "2be8814400cb0caed71cc8276fb0ac37ba7612adeb2f71a8d1e4ab11b0262ced",
+      "category_counts": {
+        "rush_yd": 2,
+        "rec_yd": 8,
+        "rec": 2
+      },
+      "overlap": {
+        "shared": 8,
+        "candidate_only": 4,
+        "control_only": 4
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0.5",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "miss": 7
+      },
+      "control_margin": {
+        "under/hit": 5,
+        "under/miss": 7
+      },
+      "order_sha256": "ed2f3c6e34c8ffb44f8a1027a9250d582af18ae7c71b196f3b4f43cf09bd5a29",
+      "category_counts": {
+        "pass_att": 4,
+        "rush_rec_yd": 2,
+        "pass_yd": 2,
+        "rec": 1,
+        "rush_att": 1,
+        "rush_yd": 1,
+        "pass_cmp": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "miss",
+        "miss",
+        "miss",
+        "miss",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 9,
+        "candidate_only": 3,
+        "control_only": 3
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "1",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 7,
+        "hit": 4,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/miss": 7,
+        "over/hit": 4,
+        "over/unresolved": 1
+      },
+      "order_sha256": "256f385e49be4ea815992b5070dc43785d1a299c40e42c8b1906290778137b48",
+      "category_counts": {
+        "rush_yd": 2,
+        "rec": 2,
+        "rec_yd": 4,
+        "pass_att": 1,
+        "pass_cmp": 1,
+        "pass_yd": 1,
+        "pass_int": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "1",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 5,
+        "hit": 7
+      },
+      "control_margin": {
+        "under/miss": 5,
+        "under/hit": 7
+      },
+      "order_sha256": "7f80882c8d62c7da7488d7e2d3c361bee50c2eb28357a7bd440d9c9686b62b4c",
+      "category_counts": {
+        "pass_yd": 2,
+        "pass_att": 5,
+        "rush_rec_yd": 2,
+        "rush_att": 1,
+        "rec": 1,
+        "rush_yd": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "miss",
+        "hit",
+        "hit",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 6,
+        "hit": 3,
+        "unresolved": 3
+      },
+      "control_margin": {
+        "over/miss": 6,
+        "over/hit": 3,
+        "over/unresolved": 3
+      },
+      "order_sha256": "c987171ab35779fe30a4218f2a815421fec297fcf141af64006a4425fd4db2ed",
+      "category_counts": {
+        "rush_yd": 4,
+        "rec_yd": 5,
+        "pass_td": 1,
+        "pass_yd": 1,
+        "rec": 1
+      }
+    },
+    {
+      "week": 8,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 7,
+        "miss": 5
+      },
+      "control_margin": {
+        "under/hit": 7,
+        "under/miss": 5
+      },
+      "order_sha256": "24b80fc95dbd26eedfde00d80590acdb669fbbe4c11294c660e4fd99bdda91a9",
+      "category_counts": {
+        "pass_cmp": 3,
+        "rec": 2,
+        "pass_yd": 2,
+        "pass_att": 2,
+        "pass_td": 1,
+        "rush_rec_yd": 1,
+        "rush_att": 1
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "miss": 5,
+        "unresolved": 2
+      },
+      "control_margin": {
+        "over/hit": 5,
+        "over/miss": 5,
+        "over/unresolved": 2
+      },
+      "order_sha256": "5f1ceda1f2ea45833d1f97493dbda7d4da1d3f3aebea169160d828021a28c116",
+      "category_counts": {
+        "rush_yd": 3,
+        "pass_yd": 2,
+        "rec_yd": 5,
+        "pass_att": 1,
+        "rec": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 10,
+        "miss": 1,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 10,
+        "under/miss": 1,
+        "under/unresolved": 1
+      },
+      "order_sha256": "8af2f1876061bff52702a8d8d19baef7d06edf83b241684f02dba2294129e07a",
+      "category_counts": {
+        "rush_yd": 3,
+        "rec": 3,
+        "rush_att": 1,
+        "pass_yd": 1,
+        "rec_yd": 2,
+        "pass_att": 2
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_TYPED_DISPLAY",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "miss": 5,
+        "unresolved": 2
+      },
+      "control_margin": {
+        "over/hit": 5,
+        "over/miss": 5,
+        "over/unresolved": 2
+      },
+      "order_sha256": "521fe3013b4cc5cc7e4bb78841db573135006767b54a4419fb5078dda61bcf09",
+      "category_counts": {
+        "rush_yd": 3,
+        "pass_yd": 2,
+        "rec_yd": 5,
+        "pass_att": 1,
+        "rec": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_TYPED_DISPLAY",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 10,
+        "miss": 1,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 10,
+        "under/miss": 1,
+        "under/unresolved": 1
+      },
+      "order_sha256": "46a5ebc464638b5ad3095c203e33aca2ce3df4f46c7144d277b4cebaca0794f0",
+      "category_counts": {
+        "rush_yd": 3,
+        "rec": 3,
+        "rush_att": 1,
+        "pass_yd": 1,
+        "rec_yd": 2,
+        "pass_att": 2
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 6,
+        "hit": 6
+      },
+      "control_margin": {
+        "over/miss": 6,
+        "over/hit": 6
+      },
+      "order_sha256": "9b082aa665ad41a08cd3366c71c3248281720316cf2177862b6123b69c7250c1",
+      "category_counts": {
+        "rec_yd": 5,
+        "rush_yd": 6,
+        "pass_yd": 1
+      },
+      "overlap": {
+        "shared": 6,
+        "candidate_only": 6,
+        "control_only": 6
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 9,
+        "miss": 2,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 8,
+        "under/miss": 2,
+        "under/unresolved": 1,
+        "abstain/abstain": 1
+      },
+      "order_sha256": "5d1b471b9fd4d04d65c0dd317b25985d5dd026d89e36a418e7fb374b5d34b22a",
+      "category_counts": {
+        "rec": 3,
+        "rush_rec_yd": 3,
+        "rush_att": 2,
+        "pass_td": 1,
+        "pass_yd": 1,
+        "rush_yd": 2
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "miss"
+      ],
+      "overlap": {
+        "shared": 5,
+        "candidate_only": 7,
+        "control_only": 7
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "miss": 6,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/hit": 5,
+        "over/miss": 6,
+        "over/unresolved": 1
+      },
+      "order_sha256": "fc6fdee3b192f1c9909bc86c3840020acb8ba0fbc5fa3628450e8e156a9e1165",
+      "category_counts": {
+        "rush_yd": 3,
+        "pass_yd": 1,
+        "rec_yd": 6,
+        "rec": 1,
+        "pass_att": 1
+      },
+      "overlap": {
+        "shared": 10,
+        "candidate_only": 2,
+        "control_only": 2
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 2,
+        "unresolved": 2
+      },
+      "control_margin": {
+        "under/hit": 8,
+        "under/miss": 2,
+        "under/unresolved": 2
+      },
+      "order_sha256": "c66679d07144cd2956761c73a5f5a20c29aba098dcce65cc08b56c75c21d9967",
+      "category_counts": {
+        "rec": 3,
+        "rush_yd": 2,
+        "rush_att": 2,
+        "pass_yd": 1,
+        "rush_rec_yd": 2,
+        "pass_td": 1,
+        "rec_yd": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "miss",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 7,
+        "candidate_only": 5,
+        "control_only": 5
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "miss": 5,
+        "unresolved": 2
+      },
+      "control_margin": {
+        "over/hit": 5,
+        "over/miss": 5,
+        "over/unresolved": 2
+      },
+      "order_sha256": "521fe3013b4cc5cc7e4bb78841db573135006767b54a4419fb5078dda61bcf09",
+      "category_counts": {
+        "rush_yd": 3,
+        "pass_yd": 2,
+        "rec_yd": 5,
+        "pass_att": 1,
+        "rec": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 10,
+        "miss": 1,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 10,
+        "under/miss": 1,
+        "under/unresolved": 1
+      },
+      "order_sha256": "46a5ebc464638b5ad3095c203e33aca2ce3df4f46c7144d277b4cebaca0794f0",
+      "category_counts": {
+        "rush_yd": 3,
+        "rec": 3,
+        "rush_att": 1,
+        "pass_yd": 1,
+        "rec_yd": 2,
+        "pass_att": 2
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "hit",
+        "hit",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 6,
+        "hit": 6
+      },
+      "control_margin": {
+        "over/miss": 6,
+        "over/hit": 6
+      },
+      "order_sha256": "9b082aa665ad41a08cd3366c71c3248281720316cf2177862b6123b69c7250c1",
+      "category_counts": {
+        "rec_yd": 5,
+        "rush_yd": 6,
+        "pass_yd": 1
+      },
+      "overlap": {
+        "shared": 6,
+        "candidate_only": 6,
+        "control_only": 6
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 9,
+        "miss": 2,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 8,
+        "under/miss": 2,
+        "under/unresolved": 1,
+        "abstain/abstain": 1
+      },
+      "order_sha256": "5d1b471b9fd4d04d65c0dd317b25985d5dd026d89e36a418e7fb374b5d34b22a",
+      "category_counts": {
+        "rec": 3,
+        "rush_rec_yd": 3,
+        "rush_att": 2,
+        "pass_td": 1,
+        "pass_yd": 1,
+        "rush_yd": 2
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "miss"
+      ],
+      "overlap": {
+        "shared": 5,
+        "candidate_only": 7,
+        "control_only": 7
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0.5",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "miss": 6,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/hit": 5,
+        "over/miss": 6,
+        "over/unresolved": 1
+      },
+      "order_sha256": "fc6fdee3b192f1c9909bc86c3840020acb8ba0fbc5fa3628450e8e156a9e1165",
+      "category_counts": {
+        "rush_yd": 3,
+        "pass_yd": 1,
+        "rec_yd": 6,
+        "rec": 1,
+        "pass_att": 1
+      },
+      "overlap": {
+        "shared": 10,
+        "candidate_only": 2,
+        "control_only": 2
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0.5",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 2,
+        "unresolved": 2
+      },
+      "control_margin": {
+        "under/hit": 8,
+        "under/miss": 2,
+        "under/unresolved": 2
+      },
+      "order_sha256": "c66679d07144cd2956761c73a5f5a20c29aba098dcce65cc08b56c75c21d9967",
+      "category_counts": {
+        "rec": 3,
+        "rush_yd": 2,
+        "rush_att": 2,
+        "pass_yd": 1,
+        "rush_rec_yd": 2,
+        "pass_td": 1,
+        "rec_yd": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "miss",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 7,
+        "candidate_only": 5,
+        "control_only": 5
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "1",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "miss": 5,
+        "unresolved": 2
+      },
+      "control_margin": {
+        "over/hit": 5,
+        "over/miss": 5,
+        "over/unresolved": 2
+      },
+      "order_sha256": "521fe3013b4cc5cc7e4bb78841db573135006767b54a4419fb5078dda61bcf09",
+      "category_counts": {
+        "rush_yd": 3,
+        "pass_yd": 2,
+        "rec_yd": 5,
+        "pass_att": 1,
+        "rec": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "1",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 10,
+        "miss": 1,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 10,
+        "under/miss": 1,
+        "under/unresolved": 1
+      },
+      "order_sha256": "46a5ebc464638b5ad3095c203e33aca2ce3df4f46c7144d277b4cebaca0794f0",
+      "category_counts": {
+        "rush_yd": 3,
+        "rec": 3,
+        "rush_att": 1,
+        "pass_yd": 1,
+        "rec_yd": 2,
+        "pass_att": 2
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "hit",
+        "hit",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "miss": 6,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/hit": 5,
+        "over/miss": 6,
+        "over/unresolved": 1
+      },
+      "order_sha256": "10988ab891297931b920f9cb60260d3cff00f705c4decd1757fd3a90e70ddbfd",
+      "category_counts": {
+        "rush_yd": 2,
+        "pass_yd": 3,
+        "rec_yd": 5,
+        "pass_att": 1,
+        "rec": 1
+      }
+    },
+    {
+      "week": 9,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "under/hit": 8,
+        "under/miss": 4
+      },
+      "order_sha256": "4ab85a7f0373d3f734fd6c8382a727e65413520e6b800c22491cbda8dc3137f1",
+      "category_counts": {
+        "rush_yd": 1,
+        "rec": 3,
+        "pass_yd": 2,
+        "rush_att": 3,
+        "rec_yd": 1,
+        "pass_cmp": 1,
+        "pass_td": 1
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 4,
+        "hit": 7,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/miss": 4,
+        "over/hit": 7,
+        "over/unresolved": 1
+      },
+      "order_sha256": "9783624cc1118cff2748edebe0897a0c993893fa23a96334290ac7d267a77ed4",
+      "category_counts": {
+        "rec_yd": 3,
+        "rush_yd": 3,
+        "pass_yd": 2,
+        "pass_cmp": 3,
+        "rush_att": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 7,
+        "miss": 4,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 7,
+        "under/miss": 4,
+        "under/unresolved": 1
+      },
+      "order_sha256": "77b384006ae53f9f2b4bcdf238f4a2ba6a8d1c3713375341da265ed6313370ae",
+      "category_counts": {
+        "rush_att": 2,
+        "pass_cmp": 1,
+        "rec_yd": 1,
+        "rush_yd": 3,
+        "rec": 3,
+        "pass_yd": 1,
+        "rush_rec_yd": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_TYPED_DISPLAY",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 4,
+        "hit": 7,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/miss": 4,
+        "over/hit": 7,
+        "over/unresolved": 1
+      },
+      "order_sha256": "f723e1783bb6cbc6936369f4c9a56b8018cee2f0d40e214f002f8a45c6159fc6",
+      "category_counts": {
+        "rec_yd": 3,
+        "rush_yd": 3,
+        "pass_yd": 2,
+        "pass_cmp": 3,
+        "rush_att": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_TYPED_DISPLAY",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 7,
+        "miss": 4,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 7,
+        "under/miss": 4,
+        "under/unresolved": 1
+      },
+      "order_sha256": "b3dd2839deba2a4e26a7c2d285c763432dd10af2e285d5f7fe9a7bbe148d0704",
+      "category_counts": {
+        "rush_att": 2,
+        "pass_cmp": 1,
+        "rec_yd": 1,
+        "rush_yd": 3,
+        "rec": 3,
+        "pass_yd": 1,
+        "rush_rec_yd": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "abstain/abstain": 1,
+        "over/miss": 4,
+        "over/hit": 7
+      },
+      "order_sha256": "1b8b33f2206e958c3109e5d5361d5539973c2fc90d6146905e70895c2f495216",
+      "category_counts": {
+        "rec_yd": 4,
+        "rush_yd": 4,
+        "pass_yd": 2,
+        "pass_int": 1,
+        "rush_att": 1
+      },
+      "overlap": {
+        "shared": 6,
+        "candidate_only": 6,
+        "control_only": 6
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "miss": 5,
+        "unresolved": 2
+      },
+      "control_margin": {
+        "under/hit": 5,
+        "under/miss": 5,
+        "under/unresolved": 2
+      },
+      "order_sha256": "bc56de8f43de631a2f8754e224d335e2dfcfeaf9f91759b52cb25c9f7f93bd0c",
+      "category_counts": {
+        "rush_att": 3,
+        "rec": 4,
+        "rush_yd": 1,
+        "pass_cmp": 1,
+        "pass_yd": 1,
+        "pass_att": 1,
+        "pass_td": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "miss",
+        "miss",
+        "hit",
+        "hit",
+        "miss"
+      ],
+      "overlap": {
+        "shared": 6,
+        "candidate_only": 6,
+        "control_only": 6
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 4,
+        "hit": 7,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/miss": 4,
+        "over/hit": 7,
+        "over/unresolved": 1
+      },
+      "order_sha256": "7de42e50e3a0df88b34588fe1df3390ec58d9b605061a96b8f060a3315ad3f91",
+      "category_counts": {
+        "rec_yd": 3,
+        "pass_yd": 2,
+        "rush_yd": 4,
+        "pass_cmp": 2,
+        "pass_int": 1
+      },
+      "overlap": {
+        "shared": 10,
+        "candidate_only": 2,
+        "control_only": 2
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 3,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 8,
+        "under/miss": 3,
+        "under/unresolved": 1
+      },
+      "order_sha256": "840f32a64e82e0f7f451f58aec5eeddde18f625b9982565ca6d5be3f5cc50904",
+      "category_counts": {
+        "rush_att": 3,
+        "pass_cmp": 1,
+        "rush_yd": 2,
+        "rec_yd": 1,
+        "rec": 4,
+        "pass_yd": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "hit",
+        "miss",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 9,
+        "candidate_only": 3,
+        "control_only": 3
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 4,
+        "hit": 7,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/miss": 4,
+        "over/hit": 7,
+        "over/unresolved": 1
+      },
+      "order_sha256": "f723e1783bb6cbc6936369f4c9a56b8018cee2f0d40e214f002f8a45c6159fc6",
+      "category_counts": {
+        "rec_yd": 3,
+        "rush_yd": 3,
+        "pass_yd": 2,
+        "pass_cmp": 3,
+        "rush_att": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 7,
+        "miss": 4,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 7,
+        "under/miss": 4,
+        "under/unresolved": 1
+      },
+      "order_sha256": "b3dd2839deba2a4e26a7c2d285c763432dd10af2e285d5f7fe9a7bbe148d0704",
+      "category_counts": {
+        "rush_att": 2,
+        "pass_cmp": 1,
+        "rec_yd": 1,
+        "rush_yd": 3,
+        "rec": 3,
+        "pass_yd": 1,
+        "rush_rec_yd": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "hit",
+        "miss",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "abstain/abstain": 1,
+        "over/miss": 4,
+        "over/hit": 7
+      },
+      "order_sha256": "1b8b33f2206e958c3109e5d5361d5539973c2fc90d6146905e70895c2f495216",
+      "category_counts": {
+        "rec_yd": 4,
+        "rush_yd": 4,
+        "pass_yd": 2,
+        "pass_int": 1,
+        "rush_att": 1
+      },
+      "overlap": {
+        "shared": 6,
+        "candidate_only": 6,
+        "control_only": 6
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "miss": 5,
+        "unresolved": 2
+      },
+      "control_margin": {
+        "under/hit": 5,
+        "under/miss": 5,
+        "under/unresolved": 2
+      },
+      "order_sha256": "bc56de8f43de631a2f8754e224d335e2dfcfeaf9f91759b52cb25c9f7f93bd0c",
+      "category_counts": {
+        "rush_att": 3,
+        "rec": 4,
+        "rush_yd": 1,
+        "pass_cmp": 1,
+        "pass_yd": 1,
+        "pass_att": 1,
+        "pass_td": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "miss",
+        "miss",
+        "hit",
+        "hit",
+        "miss"
+      ],
+      "overlap": {
+        "shared": 7,
+        "candidate_only": 5,
+        "control_only": 5
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0.5",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 4,
+        "hit": 7,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/miss": 4,
+        "over/hit": 7,
+        "over/unresolved": 1
+      },
+      "order_sha256": "547f3c4534e47b2fe4708be76a9114c9f4a6a829422c5ded441fe395be4e5b23",
+      "category_counts": {
+        "rec_yd": 3,
+        "pass_yd": 2,
+        "rush_yd": 4,
+        "pass_int": 1,
+        "pass_cmp": 2
+      },
+      "overlap": {
+        "shared": 10,
+        "candidate_only": 2,
+        "control_only": 2
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0.5",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 3,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 8,
+        "under/miss": 3,
+        "under/unresolved": 1
+      },
+      "order_sha256": "480fc792785debf9e51f4a0cf76d0d188fd76b419aca2275d1b5484ea5ee2c14",
+      "category_counts": {
+        "rush_att": 3,
+        "pass_cmp": 1,
+        "rush_yd": 2,
+        "rec_yd": 1,
+        "rec": 4,
+        "pass_yd": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "hit",
+        "miss",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 10,
+        "candidate_only": 2,
+        "control_only": 2
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "1",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 4,
+        "hit": 7,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/miss": 4,
+        "over/hit": 7,
+        "over/unresolved": 1
+      },
+      "order_sha256": "f723e1783bb6cbc6936369f4c9a56b8018cee2f0d40e214f002f8a45c6159fc6",
+      "category_counts": {
+        "rec_yd": 3,
+        "rush_yd": 3,
+        "pass_yd": 2,
+        "pass_cmp": 3,
+        "rush_att": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "1",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 7,
+        "miss": 4,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 7,
+        "under/miss": 4,
+        "under/unresolved": 1
+      },
+      "order_sha256": "8fd36358f62b1783dff01e68b4072db710e6c98737a282e09fd3d594a4beceb8",
+      "category_counts": {
+        "rush_att": 2,
+        "pass_cmp": 1,
+        "rec_yd": 1,
+        "rush_yd": 3,
+        "rec": 3,
+        "pass_yd": 2
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "hit",
+        "miss",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 6,
+        "hit": 6
+      },
+      "control_margin": {
+        "over/miss": 6,
+        "over/hit": 6
+      },
+      "order_sha256": "f691fe3f80bff65ad5176d18be6d53d58d2a1faad0779608511346ab03d8e006",
+      "category_counts": {
+        "rec_yd": 4,
+        "rush_yd": 2,
+        "pass_yd": 2,
+        "pass_cmp": 3,
+        "rush_rec_yd": 1
+      }
+    },
+    {
+      "week": 10,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 6,
+        "miss": 6
+      },
+      "control_margin": {
+        "under/hit": 6,
+        "under/miss": 6
+      },
+      "order_sha256": "261adaeedb0f60200c3b3300e647a63dbdb68f7afbf1205261bfc277f9a6b86d",
+      "category_counts": {
+        "pass_att": 1,
+        "rec_yd": 2,
+        "rush_yd": 3,
+        "pass_td": 1,
+        "pass_yd": 1,
+        "rush_rec_yd": 1,
+        "rush_att": 1,
+        "rec": 2
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 4,
+        "hit": 6,
+        "unresolved": 2
+      },
+      "control_margin": {
+        "over/miss": 4,
+        "over/hit": 6,
+        "over/unresolved": 2
+      },
+      "order_sha256": "dda3ab0170157b04815a40dce16d50a2869ddf2ca7ff57c6b044225f64171450",
+      "category_counts": {
+        "rec_yd": 8,
+        "pass_yd": 2,
+        "pass_int": 1,
+        "pass_att": 1
+      },
+      "overlap": {
+        "shared": 11,
+        "candidate_only": 1,
+        "control_only": 1
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "under/hit": 8,
+        "under/miss": 4
+      },
+      "order_sha256": "0aeb9368f7e24a91826a2d6ffc933a8bf004a06c1c4c64d9274c76c8d347df33",
+      "category_counts": {
+        "pass_td": 2,
+        "pass_yd": 1,
+        "pass_att": 2,
+        "rush_yd": 1,
+        "rec": 5,
+        "pass_cmp": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_TYPED_DISPLAY",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 4,
+        "hit": 7,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/miss": 4,
+        "over/hit": 7,
+        "over/unresolved": 1
+      },
+      "order_sha256": "1fba71efe97b5b88f55ea4b8d92f092eed3836d9806b38b756917a980a318a42",
+      "category_counts": {
+        "rec_yd": 8,
+        "pass_yd": 2,
+        "pass_att": 1,
+        "rush_yd": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_TYPED_DISPLAY",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "under/hit": 8,
+        "under/miss": 4
+      },
+      "order_sha256": "944d84807ffcedb0ac14ece9b1a26bc5705d0ad5d1f719ffa7f131c42d9841bd",
+      "category_counts": {
+        "pass_td": 2,
+        "pass_yd": 1,
+        "pass_att": 2,
+        "rush_yd": 1,
+        "rec": 5,
+        "pass_cmp": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 8,
+        "hit": 4
+      },
+      "control_margin": {
+        "over/miss": 8,
+        "over/hit": 4
+      },
+      "order_sha256": "f8c6e4f1dab9f2a0515f1683960fb2bcdaa840374f06354f65f6e32a3b96083d",
+      "category_counts": {
+        "rec_yd": 8,
+        "rush_rec_yd": 1,
+        "rush_yd": 3
+      },
+      "overlap": {
+        "shared": 6,
+        "candidate_only": 6,
+        "control_only": 6
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 6,
+        "miss": 6
+      },
+      "control_margin": {
+        "under/hit": 6,
+        "under/miss": 5,
+        "abstain/abstain": 1
+      },
+      "order_sha256": "707ab1f97d6fe39e6cb85f7cbc193b5417a13f7dfd2d07edd8945839083e999a",
+      "category_counts": {
+        "pass_td": 3,
+        "pass_yd": 1,
+        "rec": 5,
+        "pass_att": 3
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "miss",
+        "hit",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 7,
+        "candidate_only": 5,
+        "control_only": 5
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 5,
+        "hit": 5,
+        "unresolved": 2
+      },
+      "control_margin": {
+        "over/miss": 5,
+        "over/hit": 5,
+        "over/unresolved": 2
+      },
+      "order_sha256": "65474191bf54b50398f0d3836c312ca87aa38c8aaa67e27f2e83b39ec8c48e7c",
+      "category_counts": {
+        "rec_yd": 8,
+        "pass_yd": 2,
+        "pass_int": 1,
+        "rush_yd": 1
+      },
+      "overlap": {
+        "shared": 10,
+        "candidate_only": 2,
+        "control_only": 2
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 6,
+        "miss": 6
+      },
+      "control_margin": {
+        "under/hit": 6,
+        "under/miss": 6
+      },
+      "order_sha256": "6fde04fc3c323956634af305fd354fee152e1fa8c21e9d8ae04bf30130e7a101",
+      "category_counts": {
+        "pass_td": 3,
+        "pass_yd": 1,
+        "rec": 5,
+        "pass_att": 2,
+        "pass_cmp": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "miss",
+        "hit",
+        "hit",
+        "hit",
+        "miss"
+      ],
+      "overlap": {
+        "shared": 9,
+        "candidate_only": 3,
+        "control_only": 3
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 4,
+        "hit": 7,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/miss": 4,
+        "over/hit": 7,
+        "over/unresolved": 1
+      },
+      "order_sha256": "1fba71efe97b5b88f55ea4b8d92f092eed3836d9806b38b756917a980a318a42",
+      "category_counts": {
+        "rec_yd": 8,
+        "pass_yd": 2,
+        "pass_att": 1,
+        "rush_yd": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "under/hit": 8,
+        "under/miss": 4
+      },
+      "order_sha256": "944d84807ffcedb0ac14ece9b1a26bc5705d0ad5d1f719ffa7f131c42d9841bd",
+      "category_counts": {
+        "pass_td": 2,
+        "pass_yd": 1,
+        "pass_att": 2,
+        "rush_yd": 1,
+        "rec": 5,
+        "pass_cmp": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "miss",
+        "hit",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 8,
+        "hit": 4
+      },
+      "control_margin": {
+        "over/miss": 8,
+        "over/hit": 4
+      },
+      "order_sha256": "f8c6e4f1dab9f2a0515f1683960fb2bcdaa840374f06354f65f6e32a3b96083d",
+      "category_counts": {
+        "rec_yd": 8,
+        "rush_rec_yd": 1,
+        "rush_yd": 3
+      },
+      "overlap": {
+        "shared": 6,
+        "candidate_only": 6,
+        "control_only": 6
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 6,
+        "miss": 6
+      },
+      "control_margin": {
+        "under/hit": 6,
+        "under/miss": 5,
+        "abstain/abstain": 1
+      },
+      "order_sha256": "707ab1f97d6fe39e6cb85f7cbc193b5417a13f7dfd2d07edd8945839083e999a",
+      "category_counts": {
+        "pass_td": 3,
+        "pass_yd": 1,
+        "rec": 5,
+        "pass_att": 3
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "miss",
+        "hit",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 7,
+        "candidate_only": 5,
+        "control_only": 5
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0.5",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 5,
+        "hit": 5,
+        "unresolved": 2
+      },
+      "control_margin": {
+        "over/miss": 5,
+        "over/hit": 5,
+        "over/unresolved": 2
+      },
+      "order_sha256": "65474191bf54b50398f0d3836c312ca87aa38c8aaa67e27f2e83b39ec8c48e7c",
+      "category_counts": {
+        "rec_yd": 8,
+        "pass_yd": 2,
+        "pass_int": 1,
+        "rush_yd": 1
+      },
+      "overlap": {
+        "shared": 10,
+        "candidate_only": 2,
+        "control_only": 2
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0.5",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 6,
+        "miss": 6
+      },
+      "control_margin": {
+        "under/hit": 6,
+        "under/miss": 6
+      },
+      "order_sha256": "6fde04fc3c323956634af305fd354fee152e1fa8c21e9d8ae04bf30130e7a101",
+      "category_counts": {
+        "pass_td": 3,
+        "pass_yd": 1,
+        "rec": 5,
+        "pass_att": 2,
+        "pass_cmp": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "miss",
+        "hit",
+        "hit",
+        "hit",
+        "miss"
+      ],
+      "overlap": {
+        "shared": 9,
+        "candidate_only": 3,
+        "control_only": 3
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "1",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "miss": 4,
+        "hit": 7,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/miss": 4,
+        "over/hit": 7,
+        "over/unresolved": 1
+      },
+      "order_sha256": "1fba71efe97b5b88f55ea4b8d92f092eed3836d9806b38b756917a980a318a42",
+      "category_counts": {
+        "rec_yd": 8,
+        "pass_yd": 2,
+        "pass_att": 1,
+        "rush_yd": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "1",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 8,
+        "miss": 4
+      },
+      "control_margin": {
+        "under/hit": 8,
+        "under/miss": 4
+      },
+      "order_sha256": "944d84807ffcedb0ac14ece9b1a26bc5705d0ad5d1f719ffa7f131c42d9841bd",
+      "category_counts": {
+        "pass_td": 2,
+        "pass_yd": 1,
+        "pass_att": 2,
+        "rush_yd": 1,
+        "rec": 5,
+        "pass_cmp": 1
+      },
+      "ticket": "FAIL",
+      "first_six": [
+        "hit",
+        "miss",
+        "hit",
+        "miss",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "miss": 5,
+        "unresolved": 2
+      },
+      "control_margin": {
+        "over/hit": 5,
+        "over/miss": 5,
+        "over/unresolved": 2
+      },
+      "order_sha256": "b6ebc74585a14d3cd97f5f26bfdd2c88ebdfd20cb136326949cfb03ce4ae7148",
+      "category_counts": {
+        "rec_yd": 6,
+        "pass_yd": 1,
+        "rec": 1,
+        "pass_att": 1,
+        "pass_td": 1,
+        "pass_int": 1,
+        "rush_yd": 1
+      }
+    },
+    {
+      "week": 11,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "miss": 4,
+        "hit": 8
+      },
+      "control_margin": {
+        "under/miss": 4,
+        "under/hit": 8
+      },
+      "order_sha256": "de8320e4a56e366774240fe5e20cdac2f7bbe6756f03e7af237f502bc69dfb77",
+      "category_counts": {
+        "pass_yd": 1,
+        "rec": 4,
+        "pass_att": 1,
+        "pass_cmp": 1,
+        "rec_yd": 1,
+        "rush_yd": 1,
+        "rush_att": 1,
+        "rush_rec_yd": 1,
+        "pass_td": 1
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "miss": 5,
+        "dnp": 1,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/hit": 5,
+        "over/miss": 5,
+        "over/dnp": 1,
+        "over/unresolved": 1
+      },
+      "order_sha256": "0b59b5746ecc6cb43313eab079cf5749e0b4720fdf0ff3066406a9e7ff21ff61",
+      "category_counts": {
+        "rec_yd": 6,
+        "rush_yd": 3,
+        "pass_yd": 2,
+        "pass_cmp": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 11,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 11,
+        "under/unresolved": 1
+      },
+      "order_sha256": "e8cc9e5bb444a4cb31d51584ae38c448c937b97cc70b34bc42f9e58cd512d4a3",
+      "category_counts": {
+        "pass_att": 3,
+        "rush_yd": 3,
+        "rec": 3,
+        "pass_yd": 2,
+        "pass_td": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_TYPED_DISPLAY",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "miss": 5,
+        "dnp": 1,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/hit": 5,
+        "over/miss": 5,
+        "over/dnp": 1,
+        "over/unresolved": 1
+      },
+      "order_sha256": "06a6023f03f6639abc06edea48a7551f5d0985fc10283e6507ae39544521cc1d",
+      "category_counts": {
+        "rec_yd": 6,
+        "rush_yd": 3,
+        "pass_yd": 2,
+        "pass_cmp": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_TYPED_DISPLAY",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 11,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 11,
+        "under/unresolved": 1
+      },
+      "order_sha256": "28b18dee66914c91827b6e6490f886d0d6769c9f72faea18f316cec3c68f6609",
+      "category_counts": {
+        "pass_att": 3,
+        "rush_yd": 3,
+        "rec": 3,
+        "pass_yd": 2,
+        "pass_td": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 9,
+        "miss": 2,
+        "dnp": 1
+      },
+      "control_margin": {
+        "over/hit": 9,
+        "over/miss": 2,
+        "over/dnp": 1
+      },
+      "order_sha256": "3770f23b053589a6e349e80555df19b51e727503d9b1b14dd851f2abd938ab6e",
+      "category_counts": {
+        "rush_yd": 4,
+        "rec_yd": 8
+      },
+      "overlap": {
+        "shared": 6,
+        "candidate_only": 6,
+        "control_only": 6
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 11,
+        "miss": 1
+      },
+      "control_margin": {
+        "under/hit": 11,
+        "under/miss": 1
+      },
+      "order_sha256": "29549fd79376f84f35a01dff26ad6f2b151fd158b73777c36061be13b306f077",
+      "category_counts": {
+        "pass_att": 3,
+        "rush_yd": 2,
+        "rec": 6,
+        "pass_td": 1
+      },
+      "ticket": "ALL_HIT",
+      "first_six": [
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 7,
+        "candidate_only": 5,
+        "control_only": 5
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 6,
+        "miss": 5,
+        "dnp": 1
+      },
+      "control_margin": {
+        "over/hit": 6,
+        "over/miss": 5,
+        "over/dnp": 1
+      },
+      "order_sha256": "1f72ed63a863aa4e4943391311b4b09b5f200fe6aa7c312fc6340256f396650b",
+      "category_counts": {
+        "rec_yd": 7,
+        "rush_yd": 3,
+        "pass_yd": 2
+      },
+      "overlap": {
+        "shared": 10,
+        "candidate_only": 2,
+        "control_only": 2
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "0.5",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 12
+      },
+      "control_margin": {
+        "under/hit": 12
+      },
+      "order_sha256": "6b7dd8857127640a60f2d90e163709647e580f664e6eba4c60885a8a896dfa97",
+      "category_counts": {
+        "pass_att": 3,
+        "rush_yd": 2,
+        "rec": 4,
+        "pass_td": 2,
+        "pass_yd": 1
+      },
+      "ticket": "ALL_HIT",
+      "first_six": [
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 10,
+        "candidate_only": 2,
+        "control_only": 2
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "miss": 5,
+        "dnp": 1,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/hit": 5,
+        "over/miss": 5,
+        "over/dnp": 1,
+        "over/unresolved": 1
+      },
+      "order_sha256": "06a6023f03f6639abc06edea48a7551f5d0985fc10283e6507ae39544521cc1d",
+      "category_counts": {
+        "rec_yd": 6,
+        "rush_yd": 3,
+        "pass_yd": 2,
+        "pass_cmp": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "1",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 11,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 11,
+        "under/unresolved": 1
+      },
+      "order_sha256": "28b18dee66914c91827b6e6490f886d0d6769c9f72faea18f316cec3c68f6609",
+      "category_counts": {
+        "pass_att": 3,
+        "rush_yd": 3,
+        "rec": 3,
+        "pass_yd": 2,
+        "pass_td": 1
+      },
+      "ticket": "ALL_HIT",
+      "first_six": [
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 9,
+        "miss": 2,
+        "dnp": 1
+      },
+      "control_margin": {
+        "over/hit": 9,
+        "over/miss": 2,
+        "over/dnp": 1
+      },
+      "order_sha256": "3770f23b053589a6e349e80555df19b51e727503d9b1b14dd851f2abd938ab6e",
+      "category_counts": {
+        "rush_yd": 4,
+        "rec_yd": 8
+      },
+      "overlap": {
+        "shared": 6,
+        "candidate_only": 6,
+        "control_only": 6
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 11,
+        "miss": 1
+      },
+      "control_margin": {
+        "under/hit": 11,
+        "under/miss": 1
+      },
+      "order_sha256": "29549fd79376f84f35a01dff26ad6f2b151fd158b73777c36061be13b306f077",
+      "category_counts": {
+        "pass_att": 3,
+        "rush_yd": 2,
+        "rec": 6,
+        "pass_td": 1
+      },
+      "ticket": "ALL_HIT",
+      "first_six": [
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 7,
+        "candidate_only": 5,
+        "control_only": 5
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0.5",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 6,
+        "miss": 5,
+        "dnp": 1
+      },
+      "control_margin": {
+        "over/hit": 6,
+        "over/miss": 5,
+        "over/dnp": 1
+      },
+      "order_sha256": "6699c9e2ee6c49258997c06a10d80ee68d1611c5f55f54991a9a1697ecc1a60c",
+      "category_counts": {
+        "rec_yd": 7,
+        "rush_yd": 3,
+        "pass_yd": 2
+      },
+      "overlap": {
+        "shared": 10,
+        "candidate_only": 2,
+        "control_only": 2
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "0.5",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 12
+      },
+      "control_margin": {
+        "under/hit": 12
+      },
+      "order_sha256": "dcd62fbdb71700f882c46fab52ca96f2d9aee68f68b34b9f70fe63e028063d76",
+      "category_counts": {
+        "pass_att": 3,
+        "rush_yd": 2,
+        "rec": 4,
+        "pass_td": 2,
+        "pass_yd": 1
+      },
+      "ticket": "ALL_HIT",
+      "first_six": [
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 10,
+        "candidate_only": 2,
+        "control_only": 2
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "1",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 5,
+        "miss": 5,
+        "dnp": 1,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "over/hit": 5,
+        "over/miss": 5,
+        "over/dnp": 1,
+        "over/unresolved": 1
+      },
+      "order_sha256": "eff189a604e5204c0d7e1808a1a3ccdb68b3a2bded7a41e30883e8ee37bb6f14",
+      "category_counts": {
+        "rec_yd": 6,
+        "rush_yd": 3,
+        "pass_yd": 2,
+        "pass_cmp": 1
+      },
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMMON",
+      "tier": "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+      "arm": "1",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 11,
+        "unresolved": 1
+      },
+      "control_margin": {
+        "under/hit": 11,
+        "under/unresolved": 1
+      },
+      "order_sha256": "7e96fc8bf0929f27ba58cf97eff5520183c5f8a05380430fa5f47e7fe024c6c8",
+      "category_counts": {
+        "pass_att": 3,
+        "rush_yd": 3,
+        "rec": 3,
+        "pass_yd": 2,
+        "pass_td": 1
+      },
+      "ticket": "ALL_HIT",
+      "first_six": [
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "hit",
+        "hit"
+      ],
+      "overlap": {
+        "shared": 12,
+        "candidate_only": 0,
+        "control_only": 0
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "over",
+      "selected": 12,
+      "record": {
+        "hit": 7,
+        "miss": 5
+      },
+      "control_margin": {
+        "over/hit": 7,
+        "over/miss": 5
+      },
+      "order_sha256": "1cdfbfad8a21a93d62a35e7270bdcbae707d39014d308b2bfb143d778af020ff",
+      "category_counts": {
+        "rec_yd": 6,
+        "rush_yd": 2,
+        "pass_yd": 2,
+        "pass_cmp": 1,
+        "rush_rec_yd": 1
+      }
+    },
+    {
+      "week": 12,
+      "lane": "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+      "tier": "ORIGINAL_INPUT",
+      "arm": "ORIGINAL_BOARD_LIST",
+      "side": "under",
+      "selected": 12,
+      "record": {
+        "hit": 10,
+        "miss": 2
+      },
+      "control_margin": {
+        "under/hit": 10,
+        "under/miss": 2
+      },
+      "order_sha256": "b8a7b93f25ce6af07fe0c7db5facd86edbbb16fbdc38d7d0358db5a2eca71bfa",
+      "category_counts": {
+        "pass_att": 4,
+        "rush_rec_yd": 1,
+        "rush_yd": 2,
+        "pass_yd": 1,
+        "rec": 3,
+        "pass_td": 1
+      }
+    }
+  ],
+  "sequential": {
+    "8": {
+      "list_views": 84,
+      "leg_views": 1003,
+      "retained_started_slots": 181,
+      "batches": 14
+    },
+    "9": {
+      "list_views": 54,
+      "leg_views": 648,
+      "retained_started_slots": 12,
+      "batches": 9
+    },
+    "10": {
+      "list_views": 66,
+      "leg_views": 792,
+      "retained_started_slots": 30,
+      "batches": 11
+    },
+    "11": {
+      "list_views": 24,
+      "leg_views": 288,
+      "retained_started_slots": 7,
+      "batches": 4
+    },
+    "12": {
+      "list_views": 36,
+      "leg_views": 432,
+      "retained_started_slots": 84,
+      "batches": 6
+    }
+  },
+  "stops": {
+    "7": {
+      "reason": "MISSING_EARLIEST_DECISION_BATCH",
+      "ref": "b32b13d2123e56ae9e490ab881d4306758a48db1",
+      "state": "STOPPED_AT_FIRST_UNQUALIFIED_BATCH"
+    },
+    "9": {
+      "reason": "MISSING_PREVIOUS_STARTED_PLAYER",
+      "ref": "b15c5867c39c4b40b10ae08995dff530f8374efd",
+      "state": "STOPPED_AT_FIRST_UNQUALIFIED_BATCH"
+    },
+    "10": {
+      "reason": "MISSING_PREVIOUS_STARTED_PLAYER",
+      "ref": "0e37e02fecb88dc8835c4c3d694958a61ba174af",
+      "state": "STOPPED_AT_FIRST_UNQUALIFIED_BATCH"
+    },
+    "11": {
+      "reason": "MISSING_PREVIOUS_STARTED_PLAYER",
+      "ref": "a59e32627836bedde65fbfeb5276ab0bc5807945",
+      "state": "STOPPED_AT_FIRST_UNQUALIFIED_BATCH"
+    },
+    "12": {
+      "reason": "MISSING_PREVIOUS_STARTED_PLAYER",
+      "ref": "9cf5958008b861473c14b46207af08f9fd045b89",
+      "state": "STOPPED_AT_FIRST_UNQUALIFIED_BATCH"
+    }
+  },
+  "group_summaries": [
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0",
+        "over",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        7
+      ],
+      "tally": {
+        "hit": 10,
+        "miss": 2,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 83.3
+      },
+      "tickets": {},
+      "equal_week_rate": 0.8333333333333334,
+      "leave_one_week_out": {
+        "7": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0",
+        "over",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "d56088350b8adf123816e4162e868aaecfd9e5181cd2f0780bb1053bd135e72f"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 4,
+        "miss": 5,
+        "unresolved": 3,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 9,
+        "pct": 44.4
+      },
+      "tickets": {},
+      "equal_week_rate": 0.4444444444444444,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0",
+        "over",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "551ee07861774ba2c90ad0e8097136c359807f92843dde5cd4b96ecffbe958ed"
+      ],
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tally": {
+        "hit": 27,
+        "miss": 20,
+        "unresolved": 0,
+        "dnp": 1,
+        "push": 0,
+        "n_decided": 47,
+        "pct": 57.4
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5795454545454546,
+      "leave_one_week_out": {
+        "9": 0.6,
+        "10": 0.5428571428571428,
+        "11": 0.6571428571428571,
+        "12": 0.5
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0",
+        "under",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        7
+      ],
+      "tally": {
+        "hit": 8,
+        "miss": 3,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 72.7
+      },
+      "tickets": {
+        "FAIL": 1
+      },
+      "equal_week_rate": 0.7272727272727273,
+      "leave_one_week_out": {
+        "7": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0",
+        "under",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "d56088350b8adf123816e4162e868aaecfd9e5181cd2f0780bb1053bd135e72f"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 3,
+        "miss": 8,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 27.3
+      },
+      "tickets": {
+        "FAIL": 1
+      },
+      "equal_week_rate": 0.2727272727272727,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0",
+        "under",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "551ee07861774ba2c90ad0e8097136c359807f92843dde5cd4b96ecffbe958ed"
+      ],
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tally": {
+        "hit": 31,
+        "miss": 14,
+        "unresolved": 3,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 45,
+        "pct": 68.9
+      },
+      "tickets": {
+        "ALL_HIT": 1,
+        "FAIL": 3
+      },
+      "equal_week_rate": 0.6837121212121212,
+      "leave_one_week_out": {
+        "9": 0.6470588235294118,
+        "10": 0.7428571428571429,
+        "11": 0.7575757575757576,
+        "12": 0.6060606060606061
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0.5",
+        "over",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        7
+      ],
+      "tally": {
+        "hit": 8,
+        "miss": 4,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 66.7
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6666666666666666,
+      "leave_one_week_out": {
+        "7": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0.5",
+        "over",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "d56088350b8adf123816e4162e868aaecfd9e5181cd2f0780bb1053bd135e72f"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 4,
+        "miss": 6,
+        "unresolved": 2,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 10,
+        "pct": 40.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.4,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0.5",
+        "over",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "551ee07861774ba2c90ad0e8097136c359807f92843dde5cd4b96ecffbe958ed"
+      ],
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tally": {
+        "hit": 23,
+        "miss": 20,
+        "unresolved": 4,
+        "dnp": 1,
+        "push": 0,
+        "n_decided": 43,
+        "pct": 53.5
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5340909090909091,
+      "leave_one_week_out": {
+        "9": 0.5625,
+        "10": 0.5,
+        "11": 0.5454545454545454,
+        "12": 0.53125
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0.5",
+        "under",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        7
+      ],
+      "tally": {
+        "hit": 7,
+        "miss": 4,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 63.6
+      },
+      "tickets": {
+        "FAIL": 1
+      },
+      "equal_week_rate": 0.6363636363636364,
+      "leave_one_week_out": {
+        "7": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0.5",
+        "under",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "d56088350b8adf123816e4162e868aaecfd9e5181cd2f0780bb1053bd135e72f"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 5,
+        "miss": 7,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 41.7
+      },
+      "tickets": {
+        "FAIL": 1
+      },
+      "equal_week_rate": 0.4166666666666667,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0.5",
+        "under",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "551ee07861774ba2c90ad0e8097136c359807f92843dde5cd4b96ecffbe958ed"
+      ],
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tally": {
+        "hit": 34,
+        "miss": 11,
+        "unresolved": 3,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 45,
+        "pct": 75.6
+      },
+      "tickets": {
+        "ALL_HIT": 1,
+        "FAIL": 3
+      },
+      "equal_week_rate": 0.7568181818181818,
+      "leave_one_week_out": {
+        "9": 0.7428571428571429,
+        "10": 0.7647058823529411,
+        "11": 0.8484848484848485,
+        "12": 0.6666666666666666
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "1",
+        "over",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        7
+      ],
+      "tally": {
+        "hit": 8,
+        "miss": 4,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 66.7
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6666666666666666,
+      "leave_one_week_out": {
+        "7": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "1",
+        "over",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "d56088350b8adf123816e4162e868aaecfd9e5181cd2f0780bb1053bd135e72f"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 4,
+        "miss": 7,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 36.4
+      },
+      "tickets": {},
+      "equal_week_rate": 0.36363636363636365,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "1",
+        "over",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "551ee07861774ba2c90ad0e8097136c359807f92843dde5cd4b96ecffbe958ed"
+      ],
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tally": {
+        "hit": 24,
+        "miss": 18,
+        "unresolved": 5,
+        "dnp": 1,
+        "push": 0,
+        "n_decided": 42,
+        "pct": 57.1
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5681818181818181,
+      "leave_one_week_out": {
+        "9": 0.59375,
+        "10": 0.5483870967741935,
+        "11": 0.5483870967741935,
+        "12": 0.59375
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "1",
+        "under",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        7
+      ],
+      "tally": {
+        "hit": 6,
+        "miss": 5,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 54.5
+      },
+      "tickets": {
+        "FAIL": 1
+      },
+      "equal_week_rate": 0.5454545454545454,
+      "leave_one_week_out": {
+        "7": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "1",
+        "under",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "d56088350b8adf123816e4162e868aaecfd9e5181cd2f0780bb1053bd135e72f"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 7,
+        "miss": 5,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 58.3
+      },
+      "tickets": {
+        "FAIL": 1
+      },
+      "equal_week_rate": 0.5833333333333334,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "1",
+        "under",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "551ee07861774ba2c90ad0e8097136c359807f92843dde5cd4b96ecffbe958ed"
+      ],
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tally": {
+        "hit": 36,
+        "miss": 9,
+        "unresolved": 3,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 45,
+        "pct": 80.0
+      },
+      "tickets": {
+        "ALL_HIT": 1,
+        "FAIL": 3
+      },
+      "equal_week_rate": 0.803030303030303,
+      "leave_one_week_out": {
+        "9": 0.7647058823529411,
+        "10": 0.8529411764705882,
+        "11": 0.8484848484848485,
+        "12": 0.7352941176470589
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "0",
+        "over",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        6,
+        7
+      ],
+      "tally": {
+        "hit": 14,
+        "miss": 8,
+        "unresolved": 2,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 22,
+        "pct": 63.6
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6166666666666667,
+      "leave_one_week_out": {
+        "6": 0.8333333333333334,
+        "7": 0.4
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "0",
+        "over",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "d56088350b8adf123816e4162e868aaecfd9e5181cd2f0780bb1053bd135e72f"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 4,
+        "miss": 5,
+        "unresolved": 3,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 9,
+        "pct": 44.4
+      },
+      "tickets": {},
+      "equal_week_rate": 0.4444444444444444,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "0",
+        "over",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "551ee07861774ba2c90ad0e8097136c359807f92843dde5cd4b96ecffbe958ed"
+      ],
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tally": {
+        "hit": 27,
+        "miss": 20,
+        "unresolved": 0,
+        "dnp": 1,
+        "push": 0,
+        "n_decided": 47,
+        "pct": 57.4
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5795454545454546,
+      "leave_one_week_out": {
+        "9": 0.6,
+        "10": 0.5428571428571428,
+        "11": 0.6571428571428571,
+        "12": 0.5
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "0",
+        "under",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        6,
+        7
+      ],
+      "tally": {
+        "hit": 16,
+        "miss": 7,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 23,
+        "pct": 69.6
+      },
+      "tickets": {
+        "FAIL": 2
+      },
+      "equal_week_rate": 0.696969696969697,
+      "leave_one_week_out": {
+        "6": 0.7272727272727273,
+        "7": 0.6666666666666666
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "0",
+        "under",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "d56088350b8adf123816e4162e868aaecfd9e5181cd2f0780bb1053bd135e72f"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 3,
+        "miss": 8,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 27.3
+      },
+      "tickets": {
+        "FAIL": 1
+      },
+      "equal_week_rate": 0.2727272727272727,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "0",
+        "under",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "551ee07861774ba2c90ad0e8097136c359807f92843dde5cd4b96ecffbe958ed"
+      ],
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tally": {
+        "hit": 31,
+        "miss": 14,
+        "unresolved": 3,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 45,
+        "pct": 68.9
+      },
+      "tickets": {
+        "ALL_HIT": 1,
+        "FAIL": 3
+      },
+      "equal_week_rate": 0.6837121212121212,
+      "leave_one_week_out": {
+        "9": 0.6470588235294118,
+        "10": 0.7428571428571429,
+        "11": 0.7575757575757576,
+        "12": 0.6060606060606061
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "0.5",
+        "over",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        6,
+        7
+      ],
+      "tally": {
+        "hit": 14,
+        "miss": 9,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 23,
+        "pct": 60.9
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6022727272727273,
+      "leave_one_week_out": {
+        "6": 0.75,
+        "7": 0.45454545454545453
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "0.5",
+        "over",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "d56088350b8adf123816e4162e868aaecfd9e5181cd2f0780bb1053bd135e72f"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 4,
+        "miss": 6,
+        "unresolved": 2,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 10,
+        "pct": 40.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.4,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "0.5",
+        "over",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "551ee07861774ba2c90ad0e8097136c359807f92843dde5cd4b96ecffbe958ed"
+      ],
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tally": {
+        "hit": 23,
+        "miss": 20,
+        "unresolved": 4,
+        "dnp": 1,
+        "push": 0,
+        "n_decided": 43,
+        "pct": 53.5
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5340909090909091,
+      "leave_one_week_out": {
+        "9": 0.5625,
+        "10": 0.5,
+        "11": 0.5454545454545454,
+        "12": 0.53125
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "0.5",
+        "under",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        6,
+        7
+      ],
+      "tally": {
+        "hit": 13,
+        "miss": 10,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 23,
+        "pct": 56.5
+      },
+      "tickets": {
+        "FAIL": 2
+      },
+      "equal_week_rate": 0.5643939393939394,
+      "leave_one_week_out": {
+        "6": 0.5454545454545454,
+        "7": 0.5833333333333334
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "0.5",
+        "under",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "d56088350b8adf123816e4162e868aaecfd9e5181cd2f0780bb1053bd135e72f"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 5,
+        "miss": 7,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 41.7
+      },
+      "tickets": {
+        "FAIL": 1
+      },
+      "equal_week_rate": 0.4166666666666667,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "0.5",
+        "under",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "551ee07861774ba2c90ad0e8097136c359807f92843dde5cd4b96ecffbe958ed"
+      ],
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tally": {
+        "hit": 34,
+        "miss": 11,
+        "unresolved": 3,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 45,
+        "pct": 75.6
+      },
+      "tickets": {
+        "ALL_HIT": 1,
+        "FAIL": 3
+      },
+      "equal_week_rate": 0.7568181818181818,
+      "leave_one_week_out": {
+        "9": 0.7428571428571429,
+        "10": 0.7647058823529411,
+        "11": 0.8484848484848485,
+        "12": 0.6666666666666666
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "1",
+        "over",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        6,
+        7
+      ],
+      "tally": {
+        "hit": 12,
+        "miss": 11,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 23,
+        "pct": 52.2
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5151515151515151,
+      "leave_one_week_out": {
+        "6": 0.6666666666666666,
+        "7": 0.36363636363636365
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "1",
+        "over",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "d56088350b8adf123816e4162e868aaecfd9e5181cd2f0780bb1053bd135e72f"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 5,
+        "miss": 7,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 41.7
+      },
+      "tickets": {},
+      "equal_week_rate": 0.4166666666666667,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "1",
+        "over",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "551ee07861774ba2c90ad0e8097136c359807f92843dde5cd4b96ecffbe958ed"
+      ],
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tally": {
+        "hit": 24,
+        "miss": 18,
+        "unresolved": 5,
+        "dnp": 1,
+        "push": 0,
+        "n_decided": 42,
+        "pct": 57.1
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5681818181818181,
+      "leave_one_week_out": {
+        "9": 0.59375,
+        "10": 0.5483870967741935,
+        "11": 0.5483870967741935,
+        "12": 0.59375
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "1",
+        "under",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        6,
+        7
+      ],
+      "tally": {
+        "hit": 14,
+        "miss": 9,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 23,
+        "pct": 60.9
+      },
+      "tickets": {
+        "FAIL": 2
+      },
+      "equal_week_rate": 0.606060606060606,
+      "leave_one_week_out": {
+        "6": 0.5454545454545454,
+        "7": 0.6666666666666666
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "1",
+        "under",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "d56088350b8adf123816e4162e868aaecfd9e5181cd2f0780bb1053bd135e72f"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 6,
+        "miss": 6,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 50.0
+      },
+      "tickets": {
+        "FAIL": 1
+      },
+      "equal_week_rate": 0.5,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "1",
+        "under",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "551ee07861774ba2c90ad0e8097136c359807f92843dde5cd4b96ecffbe958ed"
+      ],
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tally": {
+        "hit": 36,
+        "miss": 9,
+        "unresolved": 3,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 45,
+        "pct": 80.0
+      },
+      "tickets": {
+        "ALL_HIT": 1,
+        "FAIL": 3
+      },
+      "equal_week_rate": 0.803030303030303,
+      "leave_one_week_out": {
+        "9": 0.7647058823529411,
+        "10": 0.8529411764705882,
+        "11": 0.8484848484848485,
+        "12": 0.7352941176470589
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W06"
+      ],
+      "weeks": [
+        6
+      ],
+      "tally": {
+        "hit": 4,
+        "miss": 7,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 36.4
+      },
+      "tickets": {},
+      "equal_week_rate": 0.36363636363636365,
+      "leave_one_week_out": {
+        "6": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W07"
+      ],
+      "weeks": [
+        7
+      ],
+      "tally": {
+        "hit": 7,
+        "miss": 5,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 58.3
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5833333333333334,
+      "leave_one_week_out": {
+        "7": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W08"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 4,
+        "miss": 7,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 36.4
+      },
+      "tickets": {},
+      "equal_week_rate": 0.36363636363636365,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W09"
+      ],
+      "weeks": [
+        9
+      ],
+      "tally": {
+        "hit": 5,
+        "miss": 5,
+        "unresolved": 2,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 10,
+        "pct": 50.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5,
+      "leave_one_week_out": {
+        "9": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W10"
+      ],
+      "weeks": [
+        10
+      ],
+      "tally": {
+        "hit": 7,
+        "miss": 4,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 63.6
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6363636363636364,
+      "leave_one_week_out": {
+        "10": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W11"
+      ],
+      "weeks": [
+        11
+      ],
+      "tally": {
+        "hit": 6,
+        "miss": 4,
+        "unresolved": 2,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 10,
+        "pct": 60.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6,
+      "leave_one_week_out": {
+        "11": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W12"
+      ],
+      "weeks": [
+        12
+      ],
+      "tally": {
+        "hit": 5,
+        "miss": 5,
+        "unresolved": 1,
+        "dnp": 1,
+        "push": 0,
+        "n_decided": 10,
+        "pct": 50.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5,
+      "leave_one_week_out": {
+        "12": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W06"
+      ],
+      "weeks": [
+        6
+      ],
+      "tally": {
+        "hit": 8,
+        "miss": 4,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 66.7
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6666666666666666,
+      "leave_one_week_out": {
+        "6": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W07"
+      ],
+      "weeks": [
+        7
+      ],
+      "tally": {
+        "hit": 6,
+        "miss": 5,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 54.5
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5454545454545454,
+      "leave_one_week_out": {
+        "7": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W08"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 6,
+        "miss": 6,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 50.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W09"
+      ],
+      "weeks": [
+        9
+      ],
+      "tally": {
+        "hit": 10,
+        "miss": 1,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 90.9
+      },
+      "tickets": {},
+      "equal_week_rate": 0.9090909090909091,
+      "leave_one_week_out": {
+        "9": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W10"
+      ],
+      "weeks": [
+        10
+      ],
+      "tally": {
+        "hit": 7,
+        "miss": 4,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 63.6
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6363636363636364,
+      "leave_one_week_out": {
+        "10": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W11"
+      ],
+      "weeks": [
+        11
+      ],
+      "tally": {
+        "hit": 8,
+        "miss": 4,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 66.7
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6666666666666666,
+      "leave_one_week_out": {
+        "11": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W12"
+      ],
+      "weeks": [
+        12
+      ],
+      "tally": {
+        "hit": 11,
+        "miss": 0,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 100.0
+      },
+      "tickets": {},
+      "equal_week_rate": 1.0,
+      "leave_one_week_out": {
+        "12": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_TYPED_DISPLAY",
+        "over",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "d56088350b8adf123816e4162e868aaecfd9e5181cd2f0780bb1053bd135e72f"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 5,
+        "miss": 6,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 45.5
+      },
+      "tickets": {},
+      "equal_week_rate": 0.45454545454545453,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_TYPED_DISPLAY",
+        "over",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "551ee07861774ba2c90ad0e8097136c359807f92843dde5cd4b96ecffbe958ed"
+      ],
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tally": {
+        "hit": 24,
+        "miss": 18,
+        "unresolved": 5,
+        "dnp": 1,
+        "push": 0,
+        "n_decided": 42,
+        "pct": 57.1
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5681818181818181,
+      "leave_one_week_out": {
+        "9": 0.59375,
+        "10": 0.5483870967741935,
+        "11": 0.5483870967741935,
+        "12": 0.59375
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_TYPED_DISPLAY",
+        "under",
+        "sleeper-matchup-classic-fg-identity-v1",
+        "d56088350b8adf123816e4162e868aaecfd9e5181cd2f0780bb1053bd135e72f"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 6,
+        "miss": 5,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 54.5
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5454545454545454,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMMON",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_TYPED_DISPLAY",
+        "under",
+        "sleeper-matchup-classic-presence-strict-v2",
+        "551ee07861774ba2c90ad0e8097136c359807f92843dde5cd4b96ecffbe958ed"
+      ],
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tally": {
+        "hit": 36,
+        "miss": 9,
+        "unresolved": 3,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 45,
+        "pct": 80.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.803030303030303,
+      "leave_one_week_out": {
+        "9": 0.7647058823529411,
+        "10": 0.8529411764705882,
+        "11": 0.8484848484848485,
+        "12": 0.7352941176470589
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "ARCHIVE_UNATTRIBUTED_W04",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W04"
+      ],
+      "weeks": [
+        4
+      ],
+      "tally": {
+        "hit": 4,
+        "miss": 3,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 7,
+        "pct": 57.1
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5714285714285714,
+      "leave_one_week_out": {
+        "4": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "ARCHIVE_UNATTRIBUTED_W05",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W05"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 8,
+        "miss": 4,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 66.7
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6666666666666666,
+      "leave_one_week_out": {
+        "5": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "ARCHIVE_UNATTRIBUTED_W06",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W06"
+      ],
+      "weeks": [
+        6
+      ],
+      "tally": {
+        "hit": 5,
+        "miss": 6,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 45.5
+      },
+      "tickets": {},
+      "equal_week_rate": 0.45454545454545453,
+      "leave_one_week_out": {
+        "6": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "ARCHIVE_UNATTRIBUTED_W07",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W07"
+      ],
+      "weeks": [
+        7
+      ],
+      "tally": {
+        "hit": 6,
+        "miss": 6,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 50.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5,
+      "leave_one_week_out": {
+        "7": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "ARCHIVE_UNATTRIBUTED_W08",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W08"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 3,
+        "miss": 6,
+        "unresolved": 3,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 9,
+        "pct": 33.3
+      },
+      "tickets": {},
+      "equal_week_rate": 0.3333333333333333,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "ARCHIVE_UNATTRIBUTED_W09",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W09"
+      ],
+      "weeks": [
+        9
+      ],
+      "tally": {
+        "hit": 5,
+        "miss": 6,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 45.5
+      },
+      "tickets": {},
+      "equal_week_rate": 0.45454545454545453,
+      "leave_one_week_out": {
+        "9": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "ARCHIVE_UNATTRIBUTED_W10",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W10"
+      ],
+      "weeks": [
+        10
+      ],
+      "tally": {
+        "hit": 6,
+        "miss": 6,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 50.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5,
+      "leave_one_week_out": {
+        "10": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "ARCHIVE_UNATTRIBUTED_W11",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W11"
+      ],
+      "weeks": [
+        11
+      ],
+      "tally": {
+        "hit": 5,
+        "miss": 5,
+        "unresolved": 2,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 10,
+        "pct": 50.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5,
+      "leave_one_week_out": {
+        "11": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "ARCHIVE_UNATTRIBUTED_W12",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W12"
+      ],
+      "weeks": [
+        12
+      ],
+      "tally": {
+        "hit": 7,
+        "miss": 5,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 58.3
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5833333333333334,
+      "leave_one_week_out": {
+        "12": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "ARCHIVE_UNATTRIBUTED_W04",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W04"
+      ],
+      "weeks": [
+        4
+      ],
+      "tally": {
+        "hit": 2,
+        "miss": 3,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 5,
+        "pct": 40.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.4,
+      "leave_one_week_out": {
+        "4": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "ARCHIVE_UNATTRIBUTED_W05",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W05"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 6,
+        "miss": 6,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 50.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5,
+      "leave_one_week_out": {
+        "5": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "ARCHIVE_UNATTRIBUTED_W06",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W06"
+      ],
+      "weeks": [
+        6
+      ],
+      "tally": {
+        "hit": 6,
+        "miss": 6,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 50.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5,
+      "leave_one_week_out": {
+        "6": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "ARCHIVE_UNATTRIBUTED_W07",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W07"
+      ],
+      "weeks": [
+        7
+      ],
+      "tally": {
+        "hit": 8,
+        "miss": 4,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 66.7
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6666666666666666,
+      "leave_one_week_out": {
+        "7": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "ARCHIVE_UNATTRIBUTED_W08",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W08"
+      ],
+      "weeks": [
+        8
+      ],
+      "tally": {
+        "hit": 7,
+        "miss": 5,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 58.3
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5833333333333334,
+      "leave_one_week_out": {
+        "8": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "ARCHIVE_UNATTRIBUTED_W09",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W09"
+      ],
+      "weeks": [
+        9
+      ],
+      "tally": {
+        "hit": 8,
+        "miss": 4,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 66.7
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6666666666666666,
+      "leave_one_week_out": {
+        "9": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "ARCHIVE_UNATTRIBUTED_W10",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W10"
+      ],
+      "weeks": [
+        10
+      ],
+      "tally": {
+        "hit": 6,
+        "miss": 6,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 50.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5,
+      "leave_one_week_out": {
+        "10": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "ARCHIVE_UNATTRIBUTED_W11",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W11"
+      ],
+      "weeks": [
+        11
+      ],
+      "tally": {
+        "hit": 8,
+        "miss": 4,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 66.7
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6666666666666666,
+      "leave_one_week_out": {
+        "11": null
+      }
+    },
+    {
+      "group": [
+        "COMPACT_ARCHIVE_CLOCK_UNVERIFIED",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "ARCHIVE_UNATTRIBUTED_W12",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W12"
+      ],
+      "weeks": [
+        12
+      ],
+      "tally": {
+        "hit": 10,
+        "miss": 2,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 83.3
+      },
+      "tickets": {},
+      "equal_week_rate": 0.8333333333333334,
+      "leave_one_week_out": {
+        "12": null
+      }
+    },
+    {
+      "group": [
+        "OLDER_PRE_SLATE",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0",
+        "over",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 8,
+        "miss": 4,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 66.7
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6666666666666666,
+      "leave_one_week_out": {
+        "5": null
+      }
+    },
+    {
+      "group": [
+        "OLDER_PRE_SLATE",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0",
+        "under",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 3,
+        "miss": 8,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 27.3
+      },
+      "tickets": {
+        "FAIL": 1
+      },
+      "equal_week_rate": 0.2727272727272727,
+      "leave_one_week_out": {
+        "5": null
+      }
+    },
+    {
+      "group": [
+        "OLDER_PRE_SLATE",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0.5",
+        "over",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 8,
+        "miss": 4,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 66.7
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6666666666666666,
+      "leave_one_week_out": {
+        "5": null
+      }
+    },
+    {
+      "group": [
+        "OLDER_PRE_SLATE",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "0.5",
+        "under",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 5,
+        "miss": 6,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 45.5
+      },
+      "tickets": {
+        "FAIL": 1
+      },
+      "equal_week_rate": 0.45454545454545453,
+      "leave_one_week_out": {
+        "5": null
+      }
+    },
+    {
+      "group": [
+        "OLDER_PRE_SLATE",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "1",
+        "over",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 7,
+        "miss": 5,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 58.3
+      },
+      "tickets": {},
+      "equal_week_rate": 0.5833333333333334,
+      "leave_one_week_out": {
+        "5": null
+      }
+    },
+    {
+      "group": [
+        "OLDER_PRE_SLATE",
+        "LATER_CORRECTED_EVENT_MEMBERSHIP_BOARD_ROSTER_PROXY",
+        "1",
+        "under",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 4,
+        "miss": 7,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 36.4
+      },
+      "tickets": {
+        "FAIL": 1
+      },
+      "equal_week_rate": 0.36363636363636365,
+      "leave_one_week_out": {
+        "5": null
+      }
+    },
+    {
+      "group": [
+        "OLDER_PRE_SLATE",
+        "ORIGINAL_INPUT",
+        "0",
+        "over",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 8,
+        "miss": 4,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 66.7
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6666666666666666,
+      "leave_one_week_out": {
+        "5": null
+      }
+    },
+    {
+      "group": [
+        "OLDER_PRE_SLATE",
+        "ORIGINAL_INPUT",
+        "0",
+        "under",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 3,
+        "miss": 8,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 27.3
+      },
+      "tickets": {
+        "FAIL": 1
+      },
+      "equal_week_rate": 0.2727272727272727,
+      "leave_one_week_out": {
+        "5": null
+      }
+    },
+    {
+      "group": [
+        "OLDER_PRE_SLATE",
+        "ORIGINAL_INPUT",
+        "0.5",
+        "over",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 8,
+        "miss": 4,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 66.7
+      },
+      "tickets": {},
+      "equal_week_rate": 0.6666666666666666,
+      "leave_one_week_out": {
+        "5": null
+      }
+    },
+    {
+      "group": [
+        "OLDER_PRE_SLATE",
+        "ORIGINAL_INPUT",
+        "0.5",
+        "under",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 5,
+        "miss": 6,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 45.5
+      },
+      "tickets": {
+        "FAIL": 1
+      },
+      "equal_week_rate": 0.45454545454545453,
+      "leave_one_week_out": {
+        "5": null
+      }
+    },
+    {
+      "group": [
+        "OLDER_PRE_SLATE",
+        "ORIGINAL_INPUT",
+        "1",
+        "over",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 9,
+        "miss": 3,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 75.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.75,
+      "leave_one_week_out": {
+        "5": null
+      }
+    },
+    {
+      "group": [
+        "OLDER_PRE_SLATE",
+        "ORIGINAL_INPUT",
+        "1",
+        "under",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "e8cebeadaa5debd04c06cad9c19e72485618c0f43f29a9b4553122cfeeed0696"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 4,
+        "miss": 7,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 36.4
+      },
+      "tickets": {
+        "FAIL": 1
+      },
+      "equal_week_rate": 0.36363636363636365,
+      "leave_one_week_out": {
+        "5": null
+      }
+    },
+    {
+      "group": [
+        "OLDER_PRE_SLATE",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "over",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W05"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 9,
+        "miss": 3,
+        "unresolved": 0,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 12,
+        "pct": 75.0
+      },
+      "tickets": {},
+      "equal_week_rate": 0.75,
+      "leave_one_week_out": {
+        "5": null
+      }
+    },
+    {
+      "group": [
+        "OLDER_PRE_SLATE",
+        "ORIGINAL_INPUT",
+        "ORIGINAL_BOARD_LIST",
+        "under",
+        "HISTORICAL_TAG_UNKNOWN/build_blob=e691985174387ed0dc6ecdda1f35b55c1012499c",
+        "ORIGINAL_UNVERIFIED_SELECTOR_W05"
+      ],
+      "weeks": [
+        5
+      ],
+      "tally": {
+        "hit": 4,
+        "miss": 7,
+        "unresolved": 1,
+        "dnp": 0,
+        "push": 0,
+        "n_decided": 11,
+        "pct": 36.4
+      },
+      "tickets": {},
+      "equal_week_rate": 0.36363636363636365,
+      "leave_one_week_out": {
+        "5": null
+      }
+    }
+  ],
+  "discrepancies": [],
+  "elapsed": 7.742262693999692,
+  "cpu": 7.732634411,
+  "peak_RSS_bytes": 240070656,
+  "state": "PASS_DELIVERED_MEMBERSHIPS_GRADES_AND_RETAINED_SEQUENTIAL_PREFIXES",
+  "website_head": "ee6f2f3d8fcee3f50e5792b1eca13554daec9aec",
+  "scope": "B reopened the actual workflow ZIP and checked frozen outputs against public retained input revisions. Selection review covers snapshots and only the retained sequential prefixes. Experimental arms are counterfactual.",
+  "source_limits": [
+    "The historical quote observation, original feature vintage, real server display and venue settlement are unverified. B checked final graded native and adjudicated outcomes within their published evidence scope.",
+    "The later-corrected W13-derived prior-game history, with the historical board roster as proxy, is a retrospective sensitivity. Historical original-time v3 remains unavailable.",
+    "Common original-input arms have seven complete W6\u201312 pre-slate boards. Corrected-proxy lists cover six W7\u201312 common boards. No W6 corrected list qualified. Older W5 remains a separate diagnostic.",
+    "Observed archived board lists are compared to the archived list. Actual typed displays are checked to their original source document. Counterfactual ranking uses the frozen selector applied to each arm\u2019s eligible board.",
+    "The sequential artifact covers 44 retained pointer updates. Gaps in other refreshes, source clocks and the historical serving record prevent a full weekly issuance or venue-ticket claim.",
+    "The native audit targets lists, outcomes and continuity. It does not certify every native numerical metric, alternate origin, upstream factor reconstruction or probability product."
+  ],
+  "cost_scope": "Process-only final native checker measurements; the prior successful membership pass consumed 7.640342668 CPU seconds. Source readback, preliminary finality check stop, preparation, publication and connector overhead are separate. No closed scientific balance used."
+}

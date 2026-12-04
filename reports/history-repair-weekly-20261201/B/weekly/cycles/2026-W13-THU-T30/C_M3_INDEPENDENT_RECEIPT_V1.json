@@ -1,0 +1,123 @@
+{
+  "state": "ORIGINAL_VALUES_CHECKED_DELIVERY_PROOF_SEPARATE",
+  "event": "401873096",
+  "count": 17,
+  "native": 17,
+  "prior_only": 0,
+  "by_role": {
+    "TE": 8,
+    "WR": 9
+  },
+  "coverage": {
+    "exclusions": {
+      "CURRENT_ROSTER_CUT": 5,
+      "CURRENT_ROSTER_DEV": 7,
+      "CURRENT_ROSTER_RES": 11,
+      "MISSING_OR_AMBIGUOUS_IDENTITY": 1
+    },
+    "roster_rows": 41,
+    "supported": 17,
+    "unavailable": 24
+  },
+  "prior_weight": 0.05,
+  "max_abs_mean_discrepancy": 1.3322676295501878e-15,
+  "by_value_under_1e_minus_12": 17,
+  "minimum": 0.48816945250695976,
+  "maximum": 4.636735121909254,
+  "issued_UTC": "2026-12-04T00:40:06.082720+00:00",
+  "expires_UTC": "2026-12-04T01:10:00Z",
+  "model_sha256": "99e6c1db1c31324b29e5efe812e4db2bcf3f6c35553abdf146bfe37e53a57414",
+  "query_sha256": "82554b7501d5f11a8341586949611e1ea9fb8122ea70846a1060e4f3709ac8be",
+  "original_sha256": "de055e75c82cab44d72f486fa57b22c11f1cd9cef0bef229ca8251255d19e66c",
+  "controlling_receipt_state": "ISSUED_AWAITING_GITHUB_PROOF",
+  "clock_checks": true,
+  "C_fits_repeated": 0,
+  "source_vintages_independently_reproduced": false,
+  "CPU": 0.030755038000000005,
+  "wall": 0.03076991300258669,
+  "status": "ORIGINAL_VALUES_VERIFIED__FINAL_ENVELOPE_UNAVAILABLE",
+  "scope": "B independent zero-fit inference arithmetic on safe serialized JSON, comparison to C original rows, exact event, identities, source references, conditioning, chronology, registry and hosted check. Native source retrieval times are verified within owner manifests. B did not repeat upstream source qualification, fitting or independent NFL grading.",
+  "candidate": "C-M3-v1.1::rec::M3-0::base::MEAN_POINT",
+  "reviewer": "B",
+  "registry_UTC": "2026-12-04T00:34:49.363255+00:00",
+  "feature_cutoff_UTC": "2026-12-04T00:24:32.455252+00:00",
+  "native_status_observation_UTC": "2026-12-04T00:40:03.549802+00:00",
+  "server_readback_UTC_owner_reported": "2026-12-04T00:40:51Z",
+  "B_verified_hosted_result": {
+    "conclusion": "failure",
+    "created_at": "2026-12-04T00:45:44Z",
+    "event": "pull_request",
+    "head_sha": "fdfc8aebba9ff7f444c50b18ab47cba72f10f865",
+    "html_url": "https://github.com/NickNicky19/NFL-forecasting-NGS-C/actions/runs/47238475093",
+    "id": 47238475093,
+    "run_started_at": "2026-12-04T00:45:44Z",
+    "status": "completed",
+    "updated_at": "2026-12-04T00:46:49Z"
+  },
+  "website_disposition": "Website registered model/query for SHADOW. C closed final delivery after exact-head check failure. Website baseline retained. No qualified envelope or C primary activation.",
+  "operation_ledger": "3 delivered scientific bodies (original, model, query), one separate immutable directory pointer, four supporting receipts (Website registry, C input manifest, C run, hosted run), one permitted B review publication.",
+  "bodies": [
+    {
+      "name": "model.json.gz",
+      "source": "https://raw.githubusercontent.com/NickNicky19/NFL-forecasting-NGS-C/fdfc8aebba9ff7f444c50b18ab47cba72f10f865/prospective/runs/C-M3-REC-W13-KC-LA-THU-T30-v2/CURRENT_MODEL.json.gz",
+      "sha256": "99e6c1db1c31324b29e5efe812e4db2bcf3f6c35553abdf146bfe37e53a57414",
+      "bytes": 124509,
+      "observed_UTC": "2026-12-04T00:53:32.088944+00:00"
+    },
+    {
+      "name": "original.json.xz",
+      "source": "https://raw.githubusercontent.com/NickNicky19/NFL-forecasting-NGS-C/fdfc8aebba9ff7f444c50b18ab47cba72f10f865/prospective/runs/C-M3-REC-W13-KC-LA-THU-T30-v2/FORECASTS.json.xz",
+      "sha256": "de055e75c82cab44d72f486fa57b22c11f1cd9cef0bef229ca8251255d19e66c",
+      "bytes": 1176,
+      "observed_UTC": "2026-12-04T00:53:32.733441+00:00"
+    },
+    {
+      "name": "query.json",
+      "source": "https://raw.githubusercontent.com/NickNicky19/NFL-forecasting-NGS-C/fdfc8aebba9ff7f444c50b18ab47cba72f10f865/prospective/runs/C-M3-REC-W13-KC-LA-THU-T30-v2/QUERY_PROJECTION.json",
+      "sha256": "82554b7501d5f11a8341586949611e1ea9fb8122ea70846a1060e4f3709ac8be",
+      "bytes": 8424,
+      "observed_UTC": "2026-12-04T00:53:32.443986+00:00"
+    },
+    {
+      "name": "run.json",
+      "source": "https://raw.githubusercontent.com/NickNicky19/NFL-forecasting-NGS-C/fdfc8aebba9ff7f444c50b18ab47cba72f10f865/prospective/runs/C-M3-REC-W13-KC-LA-THU-T30-v2/RUN.json",
+      "sha256": "841235c6906124cae8e780dc546f5a05eea007c40bab05ecdda28bc5b3265b64",
+      "bytes": 2569,
+      "observed_UTC": "2026-12-04T00:53:33.325402+00:00"
+    },
+    {
+      "name": "source-manifest.json",
+      "source": "https://raw.githubusercontent.com/NickNicky19/NFL-forecasting-NGS-C/fdfc8aebba9ff7f444c50b18ab47cba72f10f865/prospective/runs/C-M3-REC-W13-KC-LA-THU-T30-v2/INPUT_MANIFEST.json",
+      "sha256": "603998716ef2c0107b5e620a994a6422fff9ea90a168b15ce0bc3d56b31ab35a",
+      "bytes": 11312,
+      "observed_UTC": "2026-12-04T00:53:32.985895+00:00"
+    },
+    {
+      "name": "website_registry.json",
+      "source": "https://raw.githubusercontent.com/NickNicky19/nicks-expert-nfl-picks/a3ee8e0db23e6922c989fb3f4c0e55cd9a1952d1/reports/probability-first-website-v1/w13-thursday/m3/REGISTRY.json",
+      "sha256": "3126ae915904c012a5b1378f1d1722353367cfefe4524cf89bb1107f42bb54a8",
+      "bytes": 1586,
+      "observed_UTC": "2026-12-04T00:52:59.149059+00:00"
+    }
+  ],
+  "checker_correction": "The first B arithmetic invocation stopped with an index error before producing a comparison: the safe forest indexes 64 columns, whereas the delivered query contains 32 raw values. B reconstructed the design as median-imputed values followed by their 32 missingness indicators, traversed the frozen trees and checked the saved means. No change to C data, model, probabilities or tolerance.",
+  "separate_account": {
+    "account": "B-PACKET-CHECK W13",
+    "limits_CPU_wall": [
+      35,
+      540
+    ],
+    "included_reserves": [
+      10,
+      180
+    ],
+    "fits": 0,
+    "metered_CPU_lower_seconds": 0.150104188,
+    "metered_wall_lower_seconds": 2.461409,
+    "limitation": "Includes timed scientific reads and successful arithmetic; failed checker wall is included. Public reporting, connector setup and other overhead are partially metered."
+  },
+  "original": "https://github.com/NickNicky19/NFL-forecasting-NGS-C/tree/fdfc8aebba9ff7f444c50b18ab47cba72f10f865/prospective/runs/C-M3-REC-W13-KC-LA-THU-T30-v2",
+  "preissue": "https://github.com/NickNicky19/nicks-expert-nfl-picks/pull/1#issuecomment-7396944598",
+  "terminal": "https://github.com/NickNicky19/nicks-expert-nfl-picks/pull/1#issuecomment-7397328689",
+  "recorded_UTC": "2026-12-04T00:57:58.056704+00:00"
+}

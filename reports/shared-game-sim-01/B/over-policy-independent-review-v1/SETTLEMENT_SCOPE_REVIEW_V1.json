@@ -1,0 +1,110 @@
+{
+  "id": "B-OVER-SETTLEMENT-SCOPE-REVIEW-v1",
+  "UTC": "2026-11-28T19:17:24.759156+00:00",
+  "owner": "B independent checker",
+  "state": "STATIC_SOURCE_REVIEW_COMPLETE;ACTUAL_NEW_FOCUSED_POLICY_RESULT_NOT_SUPPLIED",
+  "source": {
+    "repository": "NickNicky19/NFL-forecasting-NGS-C",
+    "commit": "da04664cef34635aa1e8a9385f8707e09ec0667b",
+    "path": "src/shared_game_sim01_metrics.py",
+    "bytes": 18269,
+    "SHA256": "352145505fbc671b2e4cfaf882420feceeb7b4bfd916c8808c5b2de548ea536d",
+    "scope": "Inspected retained exact source text only; did not import or run the C evaluator."
+  },
+  "reused_evidence": "B7dc0439 receiving-mask and named C mean-point verification stays COMPLETE; no rerun here.",
+  "static_findings": [
+    {
+      "id": "METHOD_INDEPENDENT_CANONICAL_GRADE_CALL",
+      "source_lines": [
+        38,
+        74,
+        81,
+        90,
+        96,
+        97
+      ],
+      "finding": "build_raw_grades binds all methods to the same canonical case/outcome map and calls grade(actual,line,selected_side,canonical statistical eligibility). It rejects target fields in frozen predictions and duplicate/foreign forecast keys.",
+      "expected_invariant": "Identical offered OVER bets under the same complete case/line/contract/outcome-version/eligibility must share WIN/LOSS/PUSH/VOID/UNKNOWN settlement, irrespective of method.",
+      "verification_limit": "No new focused raw-grade rows were provided; this is not empirical settlement parity or an independent implementation/model-fit reproduction."
+    },
+    {
+      "id": "BASELINE_ABSTENT_DECISIONS_MUST_REMAIN_VISIBLE",
+      "source_lines": [
+        184,
+        187,
+        191,
+        194
+      ],
+      "finding": "_pair checks canonical_case_key/outcome_version/actual equality but reports wins only where both statuses are WIN/LOSS. Baseline ABSTAIN/unavailable/unknown cases do not enter common_decided.",
+      "required_reporting": "On every candidate-selected pool, report candidate own selected/decided/unknown/push/void and the control availability x selected-side x status cross-tab, including baseline abstentions. Preserve the decided intersection and its exact membership separately.",
+      "interpretation": "This is the existing paired-mask definition, not a demonstrated grading defect. _pair alone is insufficient as the complete focused policy accounting."
+    },
+    {
+      "id": "IDENTICAL_OVER_BETS_ARE_NOT_A_DIRECTION_EDGE",
+      "finding": "A forced Over comparison on the exact same candidate-selected Over cases must reproduce the same settlement. A W0/W1 choosing Under is a different bet; a W0/W1 abstention is not a loss. Higher own-list Over accuracy on another selected pool is not a paired gain on identical Over bets.",
+      "required_reporting": "Show identical-Over overlap, candidate-only/control-only selections, different-side decisions, baseline abstentions, unavailability and unknowns separately."
+    },
+    {
+      "id": "OWN_LISTS_MATCHED_CAPACITY_AND_OVER_FILTER_ORDER",
+      "source_lines": [
+        205,
+        210,
+        251,
+        275,
+        282
+      ],
+      "finding": "The retained ranking admits both OVER and UNDER, uses non-push selected-side probability where present or absolute point gap otherwise, and has fixed floor(fraction*full-batch-size) capacities with stable case-ID ties. Matched capacity takes each policy own top min(list lengths) by batch.",
+      "required_freeze": "A focused Over policy must bind whether side filtering occurs before ranking/capacity or after the existing two-sided list. Do not silently borrow a different ranking or denominator. Select using forecast-time fields before outcome availability; selected unknowns stay selected.",
+      "separation": "Existing named own-list versus same-selected-direction comparisons remain distinct. The generic metric view does not establish an ordinary-margin or website Top Picks replay."
+    },
+    {
+      "id": "UNCERTAINTY_SCOPE",
+      "source_lines": [
+        161,
+        174,
+        181
+      ],
+      "finding": "The retained pair adapter reports game/week block bootstrap diagnostics with seed661107/2000draws and explicit unadjusted exposed-history/limited-cluster labels. Summary Wilson intervals are not a dependence-aware certificate.",
+      "verification_limit": "No new resampling or interval-endpoint reproduction performed. Actual selected game/week membership is required to verify reported cluster counts and adverse-week coverage."
+    },
+    {
+      "id": "STATISTICAL_NOT_VENUE_SETTLEMENT",
+      "source_lines": [
+        42,
+        96,
+        286
+      ],
+      "finding": "The raw view explicitly reuses canonical statistical eligibility rather than a new appearance audit, and the returned scope is NOT_VENUE_SETTLEMENT.",
+      "required_limit": "Do not upgrade this verification to authenticated pregame timing, bookmaker settlement/ROI or protected source/model parity."
+    }
+  ],
+  "actual_checks_pending": [
+    "New focused frozen eligibility/offer/origin/output/role/book/horizon contract and policy/filter/ranking/fallback definitions",
+    "Immutable forecast bytes and exact outcome/grade version bindings",
+    "Permitted exact selected case IDs or owner-local canonical membership witness for each policy and W0/W1",
+    "Raw selected-side/availability/settlement status for candidate and controls on the same fixed cases",
+    "Own-list and per-batch matched-capacity membership plus weekly counts including adverse/no-selection/unknown weeks",
+    "Published paired/own-side/coverage/abstention/uncertainty outputs for the actual focused comparison"
+  ],
+  "minimal_row_witness": [
+    "canonical case or opaque outcome-independent identity commitment",
+    "category/role/book/line/offer-contract/horizon/outcome-version commitment",
+    "season/week/game or compatible clustering commitment",
+    "method/output/policy ID and frozen selected membership/rank/batch",
+    "available/selected_side/status/native/prior/fallback/unavailable state"
+  ],
+  "privacy": "Use existing permitted retained owner routes; do not request publication of protected case/source/model/training rows. Aggregate arithmetic can be checked without claiming private-row parity.",
+  "new_focused_rows_checked": 0,
+  "new_grading_or_scoring": 0,
+  "new_model_fits": 0,
+  "new_NFL_source_GETs": 0,
+  "new_simulation": 0,
+  "old_fit_failures": "Both prior strict reproduction failures retain their FAILED scopes; arithmetic/static checks do not change them.",
+  "resource": {
+    "network_requests": 0,
+    "selection_source_reads": "Local retained metadata/source only",
+    "CPU_scope": "Small selected parse/serialize process; preparation/tool overhead incompletely metered; within parent 3CPU reporting stop bound, not a scientific allocation.",
+    "measured_final_serialization_CPU": 0.00026097200000000514
+  },
+  "next_owner_action": "C supplies its actual focused freeze/results and permitted canonical row/list witness, or lists the single source/execution dependency in its consolidated measured request. No duplicate common scorer or B peer fit."
+}

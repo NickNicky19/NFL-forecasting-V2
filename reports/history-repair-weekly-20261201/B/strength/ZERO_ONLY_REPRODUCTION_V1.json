@@ -1,0 +1,73 @@
+{
+  "id": "B-VERIFIED-INT-ZERO-ONLY-COUNTERFACTUAL-ARITHMETIC-v1",
+  "UTC": "2026-12-01T18:59:26.321406+00:00",
+  "website_commit": "ab10cbe2dd3e1d3dbd20fb6d54e45902a1e5cd6f",
+  "workbook_SHA256": "b0fe332b765cd0ef72887e06f36debef76829089e4f3ceb563f0ed85d93d0762",
+  "inputs": "Pinned W1-11 native cache, published W12 840-player roster proxy, exact partial48 verified zeros; no later membership fix, new roster fetch, model fit, source refresh or forecast issuance.",
+  "rows": 44,
+  "zero_overlay": {
+    "supplemented_explicit_zero": 48
+  },
+  "changed_factors": 42,
+  "source_strata": {
+    "average": {
+      "rows": 12,
+      "changed": 12
+    },
+    "model": {
+      "rows": 32,
+      "changed": 30
+    }
+  },
+  "workbook_claim_rows": 44,
+  "workbook_reproduction": "PASS_EXACT_FACTORS_AND_SAMPLE_COUNTS",
+  "mismatches": [],
+  "forecast_changes": 39,
+  "private_trace": {
+    "bytes": 132832,
+    "SHA256": "dccf5c794027fa2d96210c5cb79a0f62f2cb3ded922389c1469701c144f730ef",
+    "public": false
+  },
+  "source_time_scope": "Current-vintage W12 counterfactual. November grading observations are not backdated W4-9 features. No original-time cohort/input snapshot qualification.",
+  "dispositions": {
+    "technical": "Existing grading isolation intact; new history view not implemented in pinned main.",
+    "sensitivity": "Independent actual-cache and pinned Matchups arithmetic; source/membership limitations retained.",
+    "original_time": "NOT_ESTABLISHED",
+    "predictive_superiority": "NOT_TESTED"
+  },
+  "CPU_seconds": 1.252484774,
+  "controlled_wall_seconds": 0.8549028600000383,
+  "population_coverage": {
+    "eligible_player_games_under_published_roster_proxy": 360,
+    "unknown_after": 148,
+    "native_known": 166,
+    "excluded_no_supported_played": 165,
+    "supplemented_known": 46,
+    "conflict": 0
+  },
+  "population_definition": "All supported played QB player-weeks in retained W1-11 cache whose IDs occur in the fixed published840-player roster proxy, with known opponent; defined without selected bet outcomes. This is partial current-roster-proxy coverage, not authenticated historical roster/league completeness.",
+  "input_readback": "INPUT_READBACK_V1.json",
+  "production_language": "Python round for factors at3decimals and adjusted at2decimals; no Excel ROUND substitution.",
+  "native_input_bytes_unchanged": true,
+  "native_cache_SHA256": {
+    "stats_2026_01.json": "0ab6d60a50a7b78fa08a5b35d77ede9b0583a9b08c5a49ff3f896f174e748728",
+    "stats_2026_02.json": "2b1333bdc804684717ed3258ac68b17249ea6802985642ff56da0c1e63376877",
+    "stats_2026_03.json": "fcbcd389a8b6567624293667f72746413859aff42444f8e10b33d0a843fc987d",
+    "stats_2026_04.json": "4b618df9cd01579a0fd9642213c655e5793024d0297bd3bfeafa789fcee81993",
+    "stats_2026_05.json": "ae55b422151d663046a5847d2e567536a5fab82501fcb7b26db3d2d5921b21ea",
+    "stats_2026_06.json": "4838c66cbcf9547e4a5d96d4c33f6ccfa48193645c70c82f62c3e330d27b9cb0",
+    "stats_2026_07.json": "efe22d66d995b44192faf95fe54d441efbcb7fa250d5971aaf0bafc30418cdf7",
+    "stats_2026_08.json": "4a2e12bdc8238d26b5ee1ca6f8243310bde00369c68066768a68664facfab03a",
+    "stats_2026_09.json": "43a6899c5c83a1c130df5b9f777a4080f36bbdfdccb8ce143a6911121d8fa3a1",
+    "stats_2026_10.json": "dad00a3428c5619136136ab458f8d0d214c21b81f863f2fdb590d0f8fa2640d6",
+    "stats_2026_11.json": "c346b67471c0062a23ef2b45a78ff1a7fbb42547f850bea6c6068c531ba5d3a6"
+  },
+  "executed_audit_script_SHA256": "f818685eb3bbb3d132631df00aeca3e49411fae576cd0c9c102765a72f93af04",
+  "law_or_selection_changes_tested": false,
+  "before_counterfactual_vs_saved_publication": {
+    "rows": 44,
+    "factor_equal": 32,
+    "factor_and_n_equal": 32,
+    "scope": "Fixed-input current-vintage control is not identical to original-publication provenance. Zero-only changes compare this counterfactual control, not a replay authenticated at issuance."
+  }
+}

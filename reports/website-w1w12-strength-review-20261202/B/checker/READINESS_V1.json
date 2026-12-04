@@ -1,0 +1,103 @@
+{
+  "id": "B-WEBSITE-W1W12-STRENGTH-RESULT-CHECKER-READINESS-v1",
+  "UTC": "2026-12-02T17:27:13.216857+00:00",
+  "experiment": "WEBSITE-W1W12-MATCHUP-STRENGTH-2026-V1",
+  "owner": "B independent read-only review; Website executor and canonical grader; C coordination",
+  "state": "SOFTWARE_READY_EXPLICIT_NORMALIZED_WITNESS_REQUIRED",
+  "code": {
+    "path": "nfl_v2/strength_result_review.py",
+    "bytes": 14951,
+    "SHA256": "f00d33470938d981ea3b16244a4a1a654c284d78ce8555cec305a8bf4d1df91d"
+  },
+  "tests": {
+    "path": "tests/test_strength_result_review.py",
+    "bytes": 7696,
+    "SHA256": "2cf181ef873e11d4fe6d9207b09b3c7567d0428261f75d7d645bade622571410"
+  },
+  "unchanged_reused_arithmetic": {
+    "path": "nfl_v2/multiplier_strength_review.py",
+    "bytes": 2836,
+    "SHA256": "982309a78f8353b091caf716b9560a34f0c2764d1e0f39af95cbd8f9d03e0f77"
+  },
+  "checks": {
+    "synthetic_tests": 14,
+    "failures": 0,
+    "errors": 0,
+    "test_CPU_seconds": 0.012303040000000001,
+    "test_controlled_wall_seconds": 0.013590090999969107,
+    "NFL_rows": 0,
+    "new_source_GETs": 0,
+    "new_models": 0,
+    "new_forecasts": 0,
+    "new_canonical_grades": 0
+  },
+  "mechanisms": [
+    "Direction-free opportunity identity excludes arm and selected side; book, market, period, exact line, origin and snapshot remain required",
+    "Identical offer+side+outcome-version settlement checked separately from direction disagreements",
+    "Candidate-selected pool preserves reference abstentions, missing rows, unavailable forecasts and selected unknown outcomes",
+    "Numerical summaries deduplicate compatible book views and reject multiple undeclared primary origins",
+    "Saved own-list membership, original order at matched capacity and exact first-six Under prefix checked without reranking",
+    "Missing full board returns UNAVAILABLE; fewer than6 on a complete admitted board returnsNO_TICKET; unknown/push/statisticalDNP/bookvoid states remain distinct",
+    "Existing frozen alpha arithmetic reused, never infer exact base by rounded adjusted/factor division"
+  ],
+  "required_normalized_fields": {
+    "opportunity": [
+      "season",
+      "week",
+      "game_id",
+      "player_id",
+      "category",
+      "origin_id",
+      "book",
+      "market",
+      "period",
+      "line",
+      "offer_snapshot_id"
+    ],
+    "separate_outcome_contract": [
+      "outcome_version",
+      "outcome_state",
+      "actual",
+      "target_contract",
+      "conditioning"
+    ],
+    "procedure_and_decision": [
+      "arm",
+      "available",
+      "selected_side",
+      "status"
+    ],
+    "numerical_additions": [
+      "forecast",
+      "primary_origin",
+      "base_source"
+    ]
+  },
+  "new_W12_schema_notice": "Root reports retained W12 fields do not include explicit book/period/origin/offer-snapshot identities. Do not fabricate those to make the helper run. Root/other reviewer owns actual W12-body arithmetic and declared diagnostic scope; no duplication here.",
+  "limits": [
+    "No Website selector reconstruction; exact source selector code and admitted full-board inputs remain necessary for rank-rule reproduction",
+    "No authentic quote/input/publication-clock, participation/completeness or source-vintage claim from normalized flags",
+    "No prediction/model fit reproduction or new accuracy result",
+    "No claim fourteen software fixtures are NFL outcomes; old44-case sensitivity, PR27 review and earlier aggregate checks not repeated",
+    "No independently reproduced game-cluster intervals in this software-only stage; parent binds actual frozen uncertainty plan and rows"
+  ],
+  "accounting": "Ordinary preparation, independent software calculation and reporting under current direct request only. Closed DEN balances, C review-of-B15/90, C private witness30/180 and A allowances not charged. Test process meters only; prep/local reads/assistant/reporting/peakRSS not fully metered.",
+  "preparation_failures": [
+    "One targeted local rg referenced a nonexistent old checker filename and returned exit2; corrected by reading actual tools/verify_over_policy_artifacts_b_v1.py. No scientific worker failure."
+  ],
+  "initial_code_before_root_contract_guards": {
+    "path": "nfl_v2/strength_result_review.py",
+    "bytes": 14670,
+    "SHA256": "78193f04215518e72b302ffcd179dfe6767669ce2c7474e888cc6628e3701070"
+  },
+  "final_root_integration": {
+    "tests": 21,
+    "failures": 0,
+    "errors": 0,
+    "CPU_seconds": 0.0017705469999999973,
+    "wall_seconds": 0.00195712699996875,
+    "peak_RSS_bytes": 16121856,
+    "scope": "New review software only; no old44case/NFLfit/scoring rerun. Root guards require explicit target/conditioning and preserve known ticket loss alongside unknown leg."
+  },
+  "initial_tests_remain_preserved": "14 original boundary checks passed; root added two explicit contract/ticket-loss boundaries. Final combined16+5=21 passed; no NFL regrade."
+}

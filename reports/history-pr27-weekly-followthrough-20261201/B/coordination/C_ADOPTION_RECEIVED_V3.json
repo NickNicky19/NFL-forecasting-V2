@@ -1,0 +1,153 @@
+{
+  "id": "B-C-ADOPTION-RECEIVED-v3",
+  "source_commit": "b89a1333421b136de76aadfc411e17009a4cc804",
+  "source_paths": [
+    "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/C_OWNER_ACKNOWLEDGMENTS.json",
+    "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/EXECUTION_DECISION.json"
+  ],
+  "receipt_comment": "https://github.com/NickNicky19/NFL-forecasting-NGS-C/pull/65#issuecomment-7327012104",
+  "received_UTC": "2026-12-01T21:59:46.904Z",
+  "accepted_B_request": {
+    "url": "https://github.com/NickNicky19/NFL-forecasting-V2/blob/27c5d956a3e64ae10569a3e580f264acaf3d3e10/reports/history-repair-weekly-20261201/B/C_CONSOLIDATED_UNCOVERED_PACKAGE_V2.json",
+    "bytes": 7542,
+    "sha256": "cfc0e35e7f3925c3459033e8cbdd1d9b8420159c27a3078bb617f11a0d171bd5"
+  },
+  "accepted_B_roster": {
+    "url": "https://github.com/NickNicky19/NFL-forecasting-V2/blob/27c5d956a3e64ae10569a3e580f264acaf3d3e10/reports/history-repair-weekly-20261201/B/weekly/WEEKLY_ROSTER_V1.json",
+    "bytes": 46923,
+    "sha256": "c25040f46575029ef5c516d66acc291dde180285f4cdddbc067e3402075503c5"
+  },
+  "adopted_B_choices": true,
+  "B_limits": {
+    "actual_request": {
+      "url": "https://github.com/NickNicky19/NFL-forecasting-V2/blob/27c5d956a3e64ae10569a3e580f264acaf3d3e10/reports/history-repair-weekly-20261201/B/C_CONSOLIDATED_UNCOVERED_PACKAGE_V2.json",
+      "bytes": 7542,
+      "sha256": "cfc0e35e7f3925c3459033e8cbdd1d9b8420159c27a3078bb617f11a0d171bd5"
+    },
+    "id": "B-REV3-ONE-CONSOLIDATED-UNCOVERED-PACKAGE-v2",
+    "components": [
+      {
+        "id": "B-WEEKLY-TWO-CYCLE-UNCOVERED-SUBPACKAGE-v2",
+        "executor": "B producer; C/Website appoint other reviewer of B",
+        "reference": "weekly/UNCOVERED_WEEKLY_SUBPACKAGE_V2.json",
+        "cycles": 2,
+        "per_cycle": {
+          "CPU_seconds": 90,
+          "controlled_wall_seconds": 600,
+          "reserve_included_CPU_wall": [
+            30,
+            180
+          ],
+          "max_fit_attempts": 13,
+          "max_threads": 2,
+          "RSS_bytes": 2147483648,
+          "peak_private_bytes": 268435456,
+          "retained_private_bytes": 67108864,
+          "public_safe_bytes": 33554432,
+          "maximum_owner_handoff_body_reads": 33,
+          "maximum_metadata_reads": 4,
+          "maximum_input_body_bytes": 33554432,
+          "body_read_reservation": {
+            "query_packet": 1,
+            "source_bodies": 8,
+            "models_or_safe_replay_records": 13,
+            "policy_code_contracts": 4,
+            "outputs_proofs_readbacks": 7
+          },
+          "role_accounts_included_in_total": {
+            "B_producer": {
+              "CPU_seconds": 75,
+              "controlled_wall_seconds": 510,
+              "completion_reserve_included_CPU_wall": [
+                20,
+                120
+              ],
+              "handoff_body_reads": 31,
+              "metadata_reads": 3
+            },
+            "separate_reviewer_and_common_grading_owner": {
+              "CPU_seconds": 15,
+              "controlled_wall_seconds": 90,
+              "completion_reserve_included_CPU_wall": [
+                10,
+                60
+              ],
+              "handoff_body_reads": 2,
+              "metadata_reads": 1
+            },
+            "rules": "Joint requested cycle ceilings only:75+15=90 and510+90=600, reserves20+10=30/120+60=180. Bound actual named separate reviewer/account before launch. No existing B/C balance is transferred. Reviewer stage is delivered-output/metadata and later canonical grading, not private fit reproduction. Controlled wall is active worker time, not calendar time until outcomes. Website release uses separately valid owner authority or stays SHADOW."
+          }
+        },
+        "cumulative": {
+          "CPU_seconds": 180,
+          "controlled_wall_seconds": 1200,
+          "max_fit_attempts": 26,
+          "public_safe_bytes": 67108864,
+          "maximum_owner_handoff_body_reads": 66,
+          "maximum_metadata_reads": 8,
+          "maximum_input_body_bytes": 67108864
+        },
+        "completion": "Expected cases predeadline, immutable original current outputs/server readback, forecast-only where offers missing, all unavailable/late cells retained, C canonical grading after outcomes, website exact policy intake only under its own admission."
+      },
+      {
+        "id": "B-FOCUSED-HISTORICAL-ROW-LIST-CHECK-SUBPACKAGE-v1",
+        "executor": "C data-local on C-private canonical bodies with B-authored checker; B reviews permitted receipts. If a direct approved B-private route is separately bound, record actual executor/scope rather than presuming access.",
+        "reference": "focused/UNALLOCATED_ROW_CHECK_SUBPACKAGE_V1.json",
+        "one_use": {
+          "CPU_seconds": 30,
+          "controlled_wall_seconds": 180,
+          "completion_reserve_included_CPU_wall": [
+            10,
+            60
+          ],
+          "workers": 1,
+          "threads": 1,
+          "RSS_bytes": 1073741824,
+          "new_source_GETs": 0,
+          "new_fits": 0,
+          "new_inference": 0,
+          "existing_private_body_reads": 2,
+          "maximum_single_source_decoded_bytes": 67108864,
+          "maximum_derived_compressed_bytes": 8388608,
+          "maximum_derived_decoded_bytes": 33554432,
+          "new_private_derived_retention_bytes": 33554432,
+          "new_working_disk_bytes": 67108864,
+          "public_receipt_bytes": 65536,
+          "B_permitted_receipt_file_reads": 2
+        },
+        "completion": "Actual raw/list witness checked with honest executor provenance, all frozen seven policies accounted, independent arithmetic/settlement scope plus explicit ranking/source/fit/interval limits, durable permitted result and readback."
+      }
+    ],
+    "totals": {
+      "CPU_seconds": 210,
+      "controlled_wall_seconds": 1380,
+      "limits": "180/1200 producer account and30/180 historical data-local account remain separate, reserves included, no transfers. C whole-project/source/retention limits still apply."
+    },
+    "fit_accounting": {
+      "ten_nonempirical_primary_models": 10,
+      "rec_yd_empirical": 0,
+      "pass_td_HGB_challenger": 1,
+      "pass_cmp_direct_GLM_challenger": 1,
+      "required_B0_companion_for_FTN_B2_fallback": 1,
+      "total_fresh_per_cycle": 13,
+      "rule": "One registered procedure/target model, not separate player/role fits; failures count. Current compatible reuse not proved. CPU/wall/reserves unchanged; no new method or extra fit beyond frozen path."
+    },
+    "owner_and_retention": "B existing private durable owner store (specific authorized route still unbound); existing B EXPORT_INDEX key history_repair_weekly_20261201_B_v3 and reports/history-repair-weekly-20261201/B/weekly/cycles/{bound_cycle_id}/ENVELOPE_V1.json.",
+    "state": "OWNER_PROPOSED; C_ACCEPTS_INCLUDED_REVIEW; EXECUTION_UNFUNDED"
+  },
+  "source_state": "PARTIAL_OWNER_ACKNOWLEDGMENT; NO_NEW_EXECUTION_GRANT",
+  "source_grant": false,
+  "named_reviewer": "C; signed by C within the joint account. 15 CPU/90 controlled wall with 10/60 reserved, 2 body and 1 metadata read per cycle. Do not charge a separate reviewer to C.",
+  "common_origin": {
+    "Wednesday": "C adopted Website W13 14:30 cutoff/16:00 persistence as B whole-board timing target; no B packet/admission. W14 separately binds under two-cycle terms.",
+    "Thursday": "B's subsequently published operational return accepts clock/cohort conditionally, not an extra funded run or unconditional horizon admission. C b89 was committed before that return and still labels B enrollment pending.",
+    "B_return": "https://github.com/NickNicky19/NFL-forecasting-NGS-C/pull/65#issuecomment-7327091341"
+  },
+  "prepared_adapter": "0ff7be01de37c869f6fca6b7a55d16da90367cdf/nfl_v2/empirical_current_adapter.py",
+  "remaining_B": "Actual current qualified source/query/identity, approved durable recipient, native/adapter admission and numerical account; other learned-family current adapters remain unrestored.",
+  "supersedes": "Previous B 0ff7be scope describing C's derived two-cycle/13-fit/cap/challenger views as still unupdated; C b89 now incorporates them exactly. No re-fit or audit rerun.",
+  "scope": "Independent permitted receipt/byte-binding review, not original private-row access or fit reproduction.",
+  "new_fits": 0,
+  "new_forecasts": 0,
+  "accepted_original_byte_bindings": "PASS_B_REQUEST_AND_ROSTER_AT_EXACT_27C5"
+}

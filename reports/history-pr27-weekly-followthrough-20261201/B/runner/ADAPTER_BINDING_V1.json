@@ -1,0 +1,53 @@
+{
+  "id": "B-EMPIRICAL-CURRENT-ADAPTER-BINDING-v1",
+  "candidate_id": "B-SIM01-42da71d8bb5df4f101",
+  "origin": "B",
+  "target": "rec_yd",
+  "procedure_id": "empirical-player-history-control-v1:known-target-time-v1",
+  "history_policy_id": "H-RECENT",
+  "product": "LOWER_MEDIAN_POINT",
+  "state": "CURRENT_CAPABLE_KERNEL_PREPARED_NOT_CURRENT_SOURCE_OR_EXECUTION_READY",
+  "adapter": {
+    "path": "nfl_v2/empirical_current_adapter.py",
+    "bytes": 19653,
+    "SHA256": "68a4684f66b323c13c9f8b2cd84e66e1cd867db9c5fa85d0237ffdb52845bfb9"
+  },
+  "kernel": {
+    "path": "nfl_v2/empirical_benchmark.py",
+    "bytes": 24136,
+    "SHA256": "53ea90595bdc83a11289ef4daeec795b0bb320ce23b8c8ee8dddcdb6ca88d085",
+    "changed": false
+  },
+  "mechanism": "Unchanged prefix lower median from own eligible history; same-position pool if none, literal0 if neither; no optimization fit.",
+  "availability": "max(original kickoff+7days, actual source available clock, actual observed clock), strictly before frozen origin. Future source metadata gates do not authenticate earlier publication.",
+  "source": "Original NFLverse basic weekly stats + games only, exact2025/2026stats andgames body commitments; source-owner qualified normalized view with explicit stable namespace. No automatic GSIS/Sleeper/ESPN conversion. Website/Sleeper numerical values are not substitutes.",
+  "conditioning": "Retained appearance/stat-row conditional product; not participation/starter probability. Exact frozen roster conditioning/native-horizon IDs retained.",
+  "account": "Genuinely opened controllingV2 Bproducer account externally verified; max75CPU/510controlledwall with20CPU/120wall completion reserve. CLI mechanically binds typed receipt/hash, not user approval.",
+  "runtime": {
+    "worker": 1,
+    "threads": 1,
+    "maximum_RSS_bytes": 2147483648,
+    "maximum_input_body_bytes": 33554432,
+    "maximum_retained_private_bytes": 67108864,
+    "maximum_peak_private_bytes": 268435456,
+    "effective": "Actual supplied account may be narrower and is enforced; no allowance created."
+  },
+  "retention": "SafeJSON state+typed values+attempt+selfcheck, exclusive private recipient path bound by SHA and reopening; local fsync is not server persistence/offhost durability.",
+  "frozen_roster_changed": false,
+  "other_nominees": "Not implemented by this one-product adapter; every other expected case remains explicitly UNAVAILABLE if supplied to it.",
+  "handoff": "Use existing weekly_producer assemble and genuine source/catalog/consumer/server/independent checks. Kernel/adaptor/source/query/receipt hashes require C/Website preissue admission. No whole13-fit-family readiness claim.",
+  "remaining": [
+    "Actual source and query supplier/identity bridge and current body admission",
+    "Actual opened account/complete path and approved durable recipient",
+    "C/Website native-horizon/current consumer admission and genuine server proof",
+    "Actual current packet independent review; software self-check is not independent NFL verification"
+  ],
+  "source_interface_version": "B-EMPIRICAL-REC-YD-CURRENT-ADAPTER-v1",
+  "exact_execution_recipe_id": "empirical-player-history-control-v1:known-target-time-v1::B-EMPIRICAL-REC-YD-CURRENT-ADAPTER-v1",
+  "parent_procedure_id": "empirical-player-history-control-v1:known-target-time-v1",
+  "export_adapter": {
+    "path": "nfl_v2/weekly_producer.py",
+    "SHA256": "69592586d0c54260aaf3be47ba0d7f968f8124e9695afaec6b40167afe19eb56",
+    "gate": "New wrapper hash must occur in the actual C/Website common-origin admission receipt; old native-horizon admission alone cannot qualify it. Actual wrapper bytes must be reopened in the artifact manifest."
+  }
+}

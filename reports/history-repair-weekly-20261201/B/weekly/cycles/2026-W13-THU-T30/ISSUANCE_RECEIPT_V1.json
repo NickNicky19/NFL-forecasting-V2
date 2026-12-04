@@ -1,0 +1,114 @@
+{
+  "schema": "B-WEEKLY-ISSUANCE-DISPOSITION-v1",
+  "cycle": "2026-W13-THU-T30",
+  "event": "401873096",
+  "game": "2026_13_KC_LA",
+  "recorded_UTC": "2026-12-04T01:00:16.252277+00:00",
+  "status": "NO_PACKET",
+  "owner": "B",
+  "candidate": "B-SIM01-42da71d8bb5df4f101",
+  "procedure": "empirical-player-history-control-v1:known-target-time-v1",
+  "history": "H-RECENT",
+  "product": "rec_yd LOWER_MEDIAN_POINT",
+  "conditioning": "Original statistical appearance / stat-row population; RB/WR/TE",
+  "source_sha256": "b57e4860f7e4c313a833028a62c17e7589b26e4331addfe6f33a900a5780b243",
+  "history_known": 8565,
+  "history_known_2026": 3271,
+  "eligible_2026_games": 166,
+  "qualified_2026_receiving_yard_zeros": 946,
+  "source_query": {
+    "website_revision": "e70421b620544c4e6df2a8686bedb3378ca6af11",
+    "bytes": 36880,
+    "sha256": "c8cf2a18bd8da545f8457bf6f4ed9629dc190923366a809f6ce4a01d78093752",
+    "proof_sha256": "7f48529cdfb759c2ff3e2d0495c56c0e74439208039634ae74263e0f99bb658d",
+    "native_capture_UTC": "2026-12-04T00:17:21.603544Z",
+    "server_persisted_by_UTC": "2026-12-04T00:17:44Z",
+    "board_age_seconds": 1658.396456,
+    "max_age_seconds": 3600
+  },
+  "cutoff_UTC": "2026-12-04T00:45:00Z",
+  "issue_deadline_UTC": "2026-12-04T01:00:00Z",
+  "B_predeclared_expiry_UTC": "2026-12-04T01:00:00Z",
+  "kickoff_UTC": "2026-12-04T01:15:00Z",
+  "expected_cohort": {
+    "cases": 30,
+    "games": 1,
+    "distinct_players": 30,
+    "roles": {
+      "RB": 6,
+      "TE": 9,
+      "WR": 15
+    },
+    "bridges": {
+      "BOTH_EXACT_AGREE": 16,
+      "ESPN_ONLY": 1,
+      "SLEEPER_ONLY": 13
+    },
+    "membership_commitment": "b7bfa54e0f585f432ebb46e286773071c390d67a8025b5670f6de6504978178c",
+    "expected_body_sha256": "2de3e8cc25ef2a00255cc287c3ced3c9f9fb7dee8d23be8c68196ea9be4f75b7",
+    "expected_bytes": 14243,
+    "expected_recorded_UTC": "2026-12-04T00:24:02.275210+00:00",
+    "expected_server_time_UTC": "2026-12-04T00:24:46.466Z",
+    "expected_readback_UTC": "2026-12-04T00:25:07.236053+00:00",
+    "executable_freeze_sha256": "5778e47200d6ab6dfca63bf34b6d6621fd5731b56aa4581ee182357921d1aff9",
+    "executable_freeze_UTC": "2026-12-04T00:39:03.798261+00:00"
+  },
+  "outcomes": {
+    "player_inferences": 0,
+    "fit_attempts": 0,
+    "issued": 0,
+    "native": 0,
+    "fallback": 0,
+    "unavailable_frozen_cases": 30,
+    "abstained": 0,
+    "selected": 0,
+    "decided": 0,
+    "forecast_only_rows_issued": 0,
+    "grade": null,
+    "numerical_error": null,
+    "issued_feed": null,
+    "C_independent_review_of_B": "NO_PACKET_TO_REVIEW"
+  },
+  "reason": "The required full model state must be reopened by the assembler. No usable accounting disposition arrived by the original deadline to place this internally generated state under private output verification. Under inclusive decoded input accounting the known design alone exceeds the remaining balance. Source, actual query, exact membership, producer validity and private membership retention were ready.",
+  "account": {
+    "id": "B-WEEKLY-TWO-CYCLE-UNCOVERED-SUBPACKAGE-v2",
+    "opening_headroom_bytes": 739152,
+    "new_direct_owner_bodies_bytes": 39452,
+    "offhost_verified_expected_membership_bytes": 14243,
+    "external_plus_expected_unique_bytes": 53695,
+    "balance_after_these_three_distinct_bodies_upper": 685457,
+    "conservative_remaining_before_inference_after_new_preparation_bodies": 666878,
+    "minimum_model_design_decoded_bytes": 1088314,
+    "minimum_design_shortfall_inclusive_after_preparation": 421436,
+    "previous_whole_path_extra_projection_if_inclusive": 934288,
+    "extra_allowance_applied": 0,
+    "B_CPUseconds_metered_lower_bound": 3.169089717,
+    "B_controlled_wall_seconds_metered_lower_bound": 40.164697644,
+    "B_cpu_wall_ceiling": [
+      75,
+      510
+    ],
+    "B_completion_reserve": [
+      20,
+      120
+    ],
+    "B_new_handoff_operations": 4,
+    "B_remaining_body_operations_upper": 14,
+    "B_new_weekly_metadata_operations": 0,
+    "B_remaining_weekly_metadata_operations": 0,
+    "prior_private_relay_metadata_exception": 2,
+    "C_review_grading_ceiling_untouched": [
+      15,
+      90
+    ],
+    "metering_limits": "Source worker and measured private transfer/readback are counted. Some setup, connector and coordination overhead is unmetered. Calendar waiting is separate from controlled worker time."
+  },
+  "release": "SHADOW; no B numerical original, website decision or selection",
+  "scope": "Single KC-LAR origin. Other registered products have no issued B rows on this event. W14 is a separate cycle.",
+  "source_links": [
+    "https://github.com/NickNicky19/nicks-expert-nfl-picks/pull/1#issuecomment-7396650361",
+    "https://github.com/NickNicky19/nicks-expert-nfl-picks/pull/1#issuecomment-7396813864",
+    "https://github.com/NickNicky19/NFL-forecasting-NGS-C/pull/65#issuecomment-7396743481",
+    "https://github.com/NickNicky19/NFL-forecasting-NGS-C/pull/65#issuecomment-7391381311"
+  ]
+}

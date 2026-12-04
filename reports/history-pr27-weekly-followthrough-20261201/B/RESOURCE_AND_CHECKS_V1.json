@@ -1,0 +1,61 @@
+{
+  "id": "B-PR27-FOLLOWTHROUGH-RESOURCE-v1",
+  "UTC": "2026-12-01T21:52:46.180773+00:00",
+  "GETs_before_publication": {
+    "root": 11,
+    "PR27_review_agent": 14,
+    "C_coordination_agent": 13,
+    "ledger_agent": 0,
+    "runner_agent": 0,
+    "total": 38,
+    "failed_or_incomplete": "Root one404on guessed filename corrected from actual commitfilelist; agent profile response had metadata but no body."
+  },
+  "posted_coordination_comments": [
+    {
+      "repo": "C",
+      "PR": 65,
+      "id": 7326122967
+    },
+    {
+      "repo": "Website",
+      "PR": 27,
+      "id": 7326148921
+    }
+  ],
+  "C_owner_response": {
+    "comment": 7326179492,
+    "commit": "17403c7314259e2c9b9214d55156b5b57d603095",
+    "scope": "Accepted reviewer split and historical component, not numerical execution grant"
+  },
+  "selected_process_CPU_seconds": {
+    "PR27_scoped_worker": 0.305706534,
+    "ledger_initial_tests": 0.012694567,
+    "ledger_stage": 0.01261199,
+    "C_metadata_assertions": 0.001299447,
+    "runner_measured_test_runs": [
+      0.033668602,
+      0.026574784,
+      0.027496744
+    ],
+    "final_targeted_integration": 2.426362852
+  },
+  "selected_controlled_wall_seconds": {
+    "PR27_scoped_worker": 0.306177536,
+    "final_targeted_integration": 1.5236200270010158,
+    "last_export_regression": 1.379
+  },
+  "guard": "Actual full unchanged validate_checkpointPASS after exact migration; full process CPU/wall not separately metered. No guard relaxed.",
+  "metering_limits": "Selected meters only; metadata/network, failed helper/orchestrator, preparation, shell/Git, full-validator, assistant/reporting overhead and real peak not completely measured. Never present these as complete taskCPU.",
+  "failures_preserved": [
+    "Root wrong metadata path404before following actual publishedpath",
+    "Ledger agent one orchestrationJSsyntaxerrorbefore shell",
+    "C diagnostic roster print stopped on unsupportedPPR metadata entry and was corrected, not a newNFLresult"
+  ],
+  "new_NFL_fits": 0,
+  "new_current_forecasts": 0,
+  "new_canonical_grades": 0,
+  "private_original_row_check": 0,
+  "closed_balances_transferred": false,
+  "budgets": "FutureV2B75/510+C15/90 percycle and separate historical30/180 remain unspent by this reporting/preparation. Old25/540DENscope closed. Actual grant/complete source readiness missing.",
+  "working_private_evidence": "New external code/report bytes and two reused W4 source bodies only. Raw original ledger/lifecycle/allowlist preserved privately; no new private store or offhost durability claim."
+}

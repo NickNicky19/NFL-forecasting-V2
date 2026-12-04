@@ -1,0 +1,757 @@
+{
+  "experiment": "B-WEEKLY-TWO-CYCLE-UNCOVERED-SUBPACKAGE-v2",
+  "as_of_UTC": "2026-12-02T23:55:52.616391+00:00",
+  "state": "WEEKLY_GRANT_ACTIVE_C_REVIEW_BOUND; W13_PREISSUE_SOURCE_HANDOFF_PENDING; W14_SCHEDULE_BOUND",
+  "user_scope": "weekly component only, applied once",
+  "frozen_registration": "27c5d956a3e64ae10569a3e580f264acaf3d3e10",
+  "authority": {
+    "B_request_SHA256": "2baf3d3f9c512d654ef119dd66bef4ef26f645773af3d0aa15d08658833e1dc5",
+    "parent_request_SHA256": "cfc0e35e7f3925c3459033e8cbdd1d9b8420159c27a3078bb617f11a0d171bd5",
+    "roster_SHA256": "c25040f46575029ef5c516d66acc291dde180285f4cdddbc067e3402075503c5",
+    "C_adoption": "07afdb8db45b99516ad19744671663015822ae7b",
+    "C_receipt_path": "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/C_OWNER_ACKNOWLEDGMENTS.json",
+    "owner": "B",
+    "independent_reviewer_and_canonical_grader": "C",
+    "Website": "Own Thursday offer source, consumer and any policy replay",
+    "limits_per_cycle": {
+      "CPU_seconds": 90,
+      "controlled_wall_seconds": 600,
+      "reserve_included_CPU_wall": [
+        30,
+        180
+      ],
+      "max_fit_attempts": 13,
+      "max_threads": 2,
+      "RSS_bytes": 2147483648,
+      "peak_private_bytes": 268435456,
+      "retained_private_bytes": 67108864,
+      "public_safe_bytes": 33554432,
+      "maximum_owner_handoff_body_reads": 33,
+      "maximum_metadata_reads": 4,
+      "maximum_input_body_bytes": 33554432,
+      "body_read_reservation": {
+        "query_packet": 1,
+        "source_bodies": 8,
+        "models_or_safe_replay_records": 13,
+        "policy_code_contracts": 4,
+        "outputs_proofs_readbacks": 7
+      },
+      "role_accounts_included_in_total": {
+        "B_producer": {
+          "CPU_seconds": 75,
+          "controlled_wall_seconds": 510,
+          "completion_reserve_included_CPU_wall": [
+            20,
+            120
+          ],
+          "handoff_body_reads": 31,
+          "metadata_reads": 3
+        },
+        "separate_reviewer_and_common_grading_owner": {
+          "CPU_seconds": 15,
+          "controlled_wall_seconds": 90,
+          "completion_reserve_included_CPU_wall": [
+            10,
+            60
+          ],
+          "handoff_body_reads": 2,
+          "metadata_reads": 1
+        },
+        "rules": "Joint requested cycle ceilings only:75+15=90 and510+90=600, reserves20+10=30/120+60=180. Bound actual named separate reviewer/account before launch. No existing B/C balance is transferred. Reviewer stage is delivered-output/metadata and later canonical grading, not private fit reproduction. Controlled wall is active worker time, not calendar time until outcomes. Website release uses separately valid owner authority or stays SHADOW."
+      }
+    },
+    "cumulative": {
+      "CPU_seconds": 180,
+      "controlled_wall_seconds": 1200,
+      "max_fit_attempts": 26,
+      "public_safe_bytes": 67108864,
+      "maximum_owner_handoff_body_reads": 66,
+      "maximum_metadata_reads": 8,
+      "maximum_input_body_bytes": 67108864
+    },
+    "renewal": "After two consecutive cycles or any binding/resource failure; preserve failures and unused balances, no automatic extension."
+  },
+  "coordination": {
+    "C": "https://github.com/NickNicky19/NFL-forecasting-NGS-C/pull/65#issuecomment-7362382052",
+    "Website": "https://github.com/NickNicky19/nicks-expert-nfl-picks/pull/1#issuecomment-7362385959",
+    "meaning": "Requests received by GitHub. C adoption already bound. No supplier response or final query/offer received at this inspection."
+  },
+  "sources": {
+    "preparation_bodies": {
+      "schedule": {
+        "bytes": 2186988,
+        "SHA256": "6f707dcea8758bc6c0421559d23c07d4627f39658f93913908d5ddd1b27f6aae"
+      },
+      "november_stats": {
+        "bytes": 4241495,
+        "SHA256": "19789406c2bc142b17890632d745ad3a8228077f0a01fda18a76b6e99fd97c2d"
+      },
+      "identity": {
+        "bytes": 2502760,
+        "SHA256": "8af302c4c9f7ce9dbc0c725048e499216f662bccd1fb3569cc8be528b7162f47"
+      },
+      "website": {
+        "bytes": 5351570,
+        "SHA256": "37e907a800133ccdb52f3a0794023746aea91eb28bef9dfda257e63f3301c133"
+      },
+      "sleeper_id_crosswalk": {
+        "bytes": 536230,
+        "SHA256": "a44e42361de63e42339a563f57ce2c72da17aeffa2eb69e99ac5fb9e246a166d"
+      }
+    },
+    "source_observed_UTC": "2026-11-14T14:51:44.014257+00:00",
+    "newest_opened_regular_season_rows": 9534,
+    "newest_opened_stat_week_coverage": {
+      "1": 16,
+      "2": 16,
+      "3": 16,
+      "4": 16,
+      "5": 15,
+      "6": 14,
+      "7": 14,
+      "8": 14,
+      "9": 15,
+      "10": 1
+    },
+    "qualification": "November 14 grading acquisition. Game represented means at least one native row, regardless of observed value. Presence does not prove player completeness, historical feature permission or a current admissible vintage.",
+    "week7_and_week9": "Earlier snapshots superseded only for this coverage inventory.",
+    "prior_season_source": {
+      "name": "stats_player_week_2025.csv",
+      "bytes": 8656387,
+      "SHA256": "e5e0615b3d96a3eaebfaee91e55afb4a4e7fe0caf057454177bcd7d6ad4bcfc2",
+      "state": "EXISTING_PRIOR_SEASON_RECEIPT"
+    },
+    "required_supplier": "Existing owner must identify and deliver the permitted, retained 2026 NFLverse basic statistics body, compatible 2025 and schedule commitments, actual source observation times and feature/retention contract. C coordinates. No new NFL or price collection in this package."
+  },
+  "query_preparation": {
+    "website_commit": "6894e30222fd6523c31a4bcc726deadd91375fb3",
+    "website_generated_UTC": "2026-12-02T12:24:12.954391+00:00",
+    "all_event_rows": 58,
+    "role_counts": {
+      "RB": 12,
+      "WR": 22,
+      "TE": 14
+    },
+    "role_rows": 48,
+    "identity_states": {
+      "NO_BOARD_ESPN_ID": 28,
+      "EXACT_ID_PAIR": 20
+    },
+    "with_rec_yd_view": 30,
+    "with_rec_yd_view_identity_states": {
+      "NO_BOARD_ESPN_ID": 13,
+      "EXACT_ID_PAIR": 17
+    },
+    "private_projection_SHA256": "2dae9c14e61a483d19262724dbd56c009c79a4544e7d06868a5e0b5cf7fb5721",
+    "private_projection_bytes": 7608,
+    "exact_bridges": {
+      "SLEEPER_ONLY": 23,
+      "BOTH_EXACT_AGREE": 18,
+      "NO_EXACT_ID": 5,
+      "ESPN_ONLY": 2
+    },
+    "rec_yd_view_bridges": {
+      "SLEEPER_ONLY": 13,
+      "BOTH_EXACT_AGREE": 16,
+      "ESPN_ONLY": 1
+    },
+    "mapped_role_rows": 43,
+    "mapped_rec_yd_views": 30,
+    "method": "Keep game and role from the Website snapshot. Match exact ESPN or Sleeper to GSIS and require reverse uniqueness; both paths must agree where both exist. Earlier identity tables supply IDs only. Current event team/role, conditioning, membership and freshness require the actual Thursday query.",
+    "roles": [
+      "RB",
+      "WR",
+      "TE"
+    ],
+    "unmatched_role_rows": 5,
+    "target_outcomes_consumed": 0,
+    "forecast_values_consumed": 0,
+    "offers_promoted_from_early_board": 0,
+    "final_expected_count": null
+  },
+  "origins": {
+    "2026-W13-THU-T30": {
+      "game": "2026_13_KC_LA",
+      "event": "401873096",
+      "kickoff_UTC": "2026-12-04T01:15:00+00:00",
+      "cutoff_UTC": "2026-12-04T00:45:00Z",
+      "prior_eligible_scheduled_games": 166,
+      "represented_games": 137,
+      "absent_games": 29,
+      "absent_by_week": {
+        "10": 13,
+        "11": 13,
+        "12": 3
+      },
+      "represented_by_week": {
+        "1": 16,
+        "2": 16,
+        "3": 16,
+        "4": 16,
+        "5": 15,
+        "6": 14,
+        "7": 14,
+        "8": 14,
+        "9": 15,
+        "10": 1
+      },
+      "target_teams_missing_in_schedule_projection": 4,
+      "prepare": "2026-12-04T00:15:00Z",
+      "cutoff": "2026-12-04T00:45:00Z",
+      "persist_by": "2026-12-04T01:00:00Z",
+      "kickoff": "2026-12-04T01:15:00Z",
+      "state": "SOURCE_AND_QUERY_PENDING_PREWINDOW",
+      "source_clock_rule": "max(kickoff + seven days, real source availability, real observation) strictly before cutoff. Counts shown apply scheduled kickoff age only.",
+      "event_verified_against_retained_schedule": true,
+      "issued_forecasts": 0,
+      "issue_receipt": null,
+      "native": null,
+      "prior": null,
+      "fallback": null,
+      "selected": null,
+      "decided": null,
+      "abstentions": null,
+      "unknown_outcomes": null,
+      "unavailable_case_count": null,
+      "current_model_SHA256": null,
+      "current_source_admission": null,
+      "source_query_expiry": null,
+      "server_forecast_proof": null,
+      "B_envelope_path": "reports/history-repair-weekly-20261201/B/weekly/cycles/2026-W13-THU-T30/ENVELOPE_V1.json",
+      "C_reviewer_path": "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/cycles/2026-W13-THU-T30/B-REVIEW.json"
+    },
+    "2026-W14-THU-T30": {
+      "game": "2026_14_MIN_NE",
+      "event": "401873109",
+      "kickoff_UTC": "2026-12-11T01:15:00+00:00",
+      "cutoff_UTC": "2026-12-11T00:45:00Z",
+      "prior_eligible_scheduled_games": 179,
+      "represented_games": 137,
+      "absent_games": 42,
+      "absent_by_week": {
+        "10": 13,
+        "11": 13,
+        "12": 16
+      },
+      "represented_by_week": {
+        "1": 16,
+        "2": 16,
+        "3": 16,
+        "4": 16,
+        "5": 15,
+        "6": 14,
+        "7": 14,
+        "8": 14,
+        "9": 15,
+        "10": 1
+      },
+      "target_teams_missing_in_schedule_projection": 5,
+      "prepare": "2026-12-11T00:15:00Z",
+      "cutoff": "2026-12-11T00:45:00Z",
+      "persist_by": "2026-12-11T01:00:00Z",
+      "kickoff": "2026-12-11T01:15:00Z",
+      "state": "PLANNED_FUTURE_ORIGIN",
+      "source_clock_rule": "max(kickoff + seven days, real source availability, real observation) strictly before cutoff. Counts shown apply scheduled kickoff age only.",
+      "event_verified_against_retained_schedule": true,
+      "issued_forecasts": 0,
+      "issue_receipt": null,
+      "native": null,
+      "prior": null,
+      "fallback": null,
+      "selected": null,
+      "decided": null,
+      "abstentions": null,
+      "unknown_outcomes": null,
+      "unavailable_case_count": null,
+      "current_model_SHA256": null,
+      "current_source_admission": null,
+      "source_query_expiry": null,
+      "server_forecast_proof": null,
+      "B_envelope_path": "reports/history-repair-weekly-20261201/B/weekly/cycles/2026-W14-THU-T30/ENVELOPE_V1.json",
+      "C_reviewer_path": "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/cycles/2026-W14-THU-T30/B-REVIEW.json",
+      "owner_scope": "C and B recorded the clock. The reopened exact Website acceptance names W13. W14 needs its own Website event/offer binding at that origin."
+    }
+  },
+  "durable_recipient": {
+    "route": "Previously approved owner-private companion, owner-only folder metadata reopened",
+    "preparation_name": "B-W13-THU-query-preparation-v1.json",
+    "bytes": 2383,
+    "SHA256": "9b186173c4e9aa8f5f363c8eb059bbe5ecfe43de8987545c3c6aa499f57305bb",
+    "server_created_UTC": "2026-12-02T23:52:55.157Z",
+    "raw_server_readback": "EXACT_BYTE_MATCH",
+    "scope": "Aggregate identity/coverage preparation record. Capacity for a future larger private model or source body remains unmeasured. This receipt cannot serve as an original forecast or grant data rights.",
+    "typed_public_envelope": "B existing export discovery route only after genuine generation and immutable persistence."
+  },
+  "procedure_status": [
+    {
+      "category": "pass_yd",
+      "candidate_id": "B-SIM-pass_yd-D2_LEAF",
+      "procedure_id": "v2-qualified-position-defense-information-wave-v1:D2:strict-current-inputs:known-target-time-v1",
+      "product": "MEAN_POINT",
+      "nomination": "PRIMARY_NOMINEE",
+      "supported": true,
+      "roles": [
+        "QB"
+      ],
+      "history_policy_id": "H-CURRENT",
+      "conditioning_id": "B-RETAINED-TARGET-3e90e5dffd10c3b4f0e5",
+      "native_horizon_id": "v2-qualified-position-defense-information-wave-v1:D2:strict-current-inputs:known-target-time-v1::ORIGINAL_NATIVE_HORIZON",
+      "decision": "STRICT_POINT_VS_LINE",
+      "code_SHA256": [
+        "d7521ffb753726f66a6731d3ed3ef9de872df55b07fc3666715e22512b57ce1b",
+        "cdc1b0c570401aa6ca72c45fd59baea2822766de6e1c168a0ae003fe0b750e9f"
+      ],
+      "W13": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "W14": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "own_over": null,
+      "own_under": null,
+      "own_combined": null,
+      "numerical_error": null,
+      "issued": 0,
+      "current_model_SHA256": null,
+      "disposition": "SHADOW"
+    },
+    {
+      "category": "pass_td",
+      "candidate_id": "B-SIM-pass_td-D2_LEAF",
+      "procedure_id": "v2-qualified-position-defense-information-wave-v1:D2:known-target-time-v1",
+      "product": "LOWER_MEDIAN_POINT",
+      "nomination": "PRIMARY_NOMINEE",
+      "supported": true,
+      "roles": [
+        "QB"
+      ],
+      "history_policy_id": "H-RECENT",
+      "conditioning_id": "B-RETAINED-TARGET-910d22b7850646804c70",
+      "native_horizon_id": "v2-qualified-position-defense-information-wave-v1:D2:known-target-time-v1::ORIGINAL_NATIVE_HORIZON",
+      "decision": "STRICT_POINT_VS_LINE",
+      "code_SHA256": [
+        "d7521ffb753726f66a6731d3ed3ef9de872df55b07fc3666715e22512b57ce1b",
+        "cdc1b0c570401aa6ca72c45fd59baea2822766de6e1c168a0ae003fe0b750e9f"
+      ],
+      "W13": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "W14": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "own_over": null,
+      "own_under": null,
+      "own_combined": null,
+      "numerical_error": null,
+      "issued": 0,
+      "current_model_SHA256": null,
+      "disposition": "SHADOW"
+    },
+    {
+      "category": "pass_att",
+      "candidate_id": "B-SIM-pass_att-C02_LEAF",
+      "procedure_id": "v2-c02-explicit-lag-block-removal-leaf-cdf-v1:strict-current-inputs:known-target-time-v1",
+      "product": "LOWER_MEDIAN_POINT",
+      "nomination": "PRIMARY_NOMINEE",
+      "supported": true,
+      "roles": [
+        "QB"
+      ],
+      "history_policy_id": "H-CURRENT",
+      "conditioning_id": "B-RETAINED-TARGET-5bb7b2331993ebd404e6",
+      "native_horizon_id": "v2-c02-explicit-lag-block-removal-leaf-cdf-v1:strict-current-inputs:known-target-time-v1::ORIGINAL_NATIVE_HORIZON",
+      "decision": "STRICT_POINT_VS_LINE",
+      "code_SHA256": [
+        "25018ed79c9c1de76267ad560760676fa254e19c406996100232144dd1e15998",
+        "14f034249f38cd12d5a0ea36b05e64086e0859cc4209f83a55c913cda5742f4d"
+      ],
+      "W13": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "W14": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "own_over": null,
+      "own_under": null,
+      "own_combined": null,
+      "numerical_error": null,
+      "issued": 0,
+      "current_model_SHA256": null,
+      "disposition": "SHADOW"
+    },
+    {
+      "category": "pass_int",
+      "candidate_id": "B-SIM-pass_int-C02_LEAF",
+      "procedure_id": "v2-c02-explicit-lag-block-removal-leaf-cdf-v1:known-target-time-v1",
+      "product": "LOWER_MEDIAN_POINT",
+      "nomination": "PRIMARY_NOMINEE",
+      "supported": true,
+      "roles": [
+        "QB"
+      ],
+      "history_policy_id": "H-CURRENT",
+      "conditioning_id": "B-RETAINED-TARGET-7f437e45698ee03abe70",
+      "native_horizon_id": "v2-c02-explicit-lag-block-removal-leaf-cdf-v1:known-target-time-v1::ORIGINAL_NATIVE_HORIZON",
+      "decision": "STRICT_POINT_VS_LINE",
+      "code_SHA256": [
+        "25018ed79c9c1de76267ad560760676fa254e19c406996100232144dd1e15998",
+        "14f034249f38cd12d5a0ea36b05e64086e0859cc4209f83a55c913cda5742f4d"
+      ],
+      "W13": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "W14": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "own_over": null,
+      "own_under": null,
+      "own_combined": null,
+      "numerical_error": null,
+      "issued": 0,
+      "current_model_SHA256": null,
+      "disposition": "SHADOW"
+    },
+    {
+      "category": "pass_cmp",
+      "candidate_id": "B-SIM-pass_cmp-R3_FTN_LEAF",
+      "procedure_id": "B-FTN-BALL-QUALITY-COMPLETION-v1:B2",
+      "product": "COUNT_LAW",
+      "nomination": "PRIMARY_NOMINEE",
+      "supported": true,
+      "roles": [
+        "QB"
+      ],
+      "history_policy_id": "H-RECENT previousseason+earliercurrentlabels;expanding2022features",
+      "conditioning_id": "B-RETAINED-TARGET-31ddf0e309e153db5663",
+      "native_horizon_id": "B-FTN-BALL-QUALITY-COMPLETION-v1:B2::ORIGINAL_NATIVE_HORIZON",
+      "decision": "EXACT_LAW_MORE_PROBABLE_VALID_SIDE",
+      "code_SHA256": [
+        "8848eb416555069bc2e90c59669ef2e1dcf28c49b9f2312fa0a30a461d66ae1a",
+        "d66b300b568bd83d190811ef391f1ad80d967d85c25aefb435d46ed9a8be7e6a",
+        "08c058d73d64973f46f5fae3f698ea850d96cbd114aa0f292e9c7c11df025eff",
+        "14f034249f38cd12d5a0ea36b05e64086e0859cc4209f83a55c913cda5742f4d"
+      ],
+      "W13": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "W14": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "own_over": null,
+      "own_under": null,
+      "own_combined": null,
+      "numerical_error": null,
+      "issued": 0,
+      "current_model_SHA256": null,
+      "disposition": "SHADOW"
+    },
+    {
+      "category": "rush_yd",
+      "candidate_id": "B-SIM01-9e315e876799c2e77d",
+      "procedure_id": "hgb-direct-history-controls-v1:absolute_error_point:known-target-time-v1",
+      "product": "ABSOLUTE_LOSS_POINT",
+      "nomination": "PRIMARY_NOMINEE",
+      "supported": true,
+      "roles": [
+        "QB",
+        "RB"
+      ],
+      "history_policy_id": "H-MULTI",
+      "conditioning_id": "B-RETAINED-TARGET-d4ec30d4a85ca35d9e0a",
+      "native_horizon_id": "hgb-direct-history-controls-v1:absolute_error_point:known-target-time-v1::ORIGINAL_NATIVE_HORIZON",
+      "decision": "P1_STRICT_POINT_VS_LINE",
+      "code_SHA256": [
+        "13ad5627152d4aed81540f93088b63716acb98a00bce52089a8ec8cbb619cccf"
+      ],
+      "W13": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "W14": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "own_over": null,
+      "own_under": null,
+      "own_combined": null,
+      "numerical_error": null,
+      "issued": 0,
+      "current_model_SHA256": null,
+      "disposition": "SHADOW"
+    },
+    {
+      "category": "rush_att",
+      "candidate_id": "B-SIM01-6bac0483d2935fa2c3",
+      "procedure_id": "v2-qualified-position-defense-information-wave-v1:D2:known-target-time-v1",
+      "product": "LOWER_MEDIAN_POINT",
+      "nomination": "PRIMARY_NOMINEE",
+      "supported": true,
+      "roles": [
+        "QB",
+        "RB"
+      ],
+      "history_policy_id": "H-CURRENT",
+      "conditioning_id": "B-RETAINED-TARGET-ae4762f3d750a4a359ff",
+      "native_horizon_id": "v2-qualified-position-defense-information-wave-v1:D2:known-target-time-v1::ORIGINAL_NATIVE_HORIZON",
+      "decision": "P1_STRICT_POINT_VS_LINE",
+      "code_SHA256": [
+        "d7521ffb753726f66a6731d3ed3ef9de872df55b07fc3666715e22512b57ce1b"
+      ],
+      "W13": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "W14": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "own_over": null,
+      "own_under": null,
+      "own_combined": null,
+      "numerical_error": null,
+      "issued": 0,
+      "current_model_SHA256": null,
+      "disposition": "SHADOW"
+    },
+    {
+      "category": "rec",
+      "candidate_id": "B-SIM01-2d9fb1d864929a32c4",
+      "procedure_id": "v2-qualified-position-defense-information-wave-v1:D2:known-target-time-v1",
+      "product": "MEAN_POINT",
+      "nomination": "PRIMARY_NOMINEE",
+      "supported": true,
+      "roles": [
+        "RB",
+        "WR",
+        "TE"
+      ],
+      "history_policy_id": "H-MULTI",
+      "conditioning_id": "B-RETAINED-TARGET-c525295e36180c3147bf",
+      "native_horizon_id": "v2-qualified-position-defense-information-wave-v1:D2:known-target-time-v1::ORIGINAL_NATIVE_HORIZON",
+      "decision": "P1_STRICT_POINT_VS_LINE",
+      "code_SHA256": [
+        "d7521ffb753726f66a6731d3ed3ef9de872df55b07fc3666715e22512b57ce1b"
+      ],
+      "W13": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "W14": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "own_over": null,
+      "own_under": null,
+      "own_combined": null,
+      "numerical_error": null,
+      "issued": 0,
+      "current_model_SHA256": null,
+      "disposition": "SHADOW"
+    },
+    {
+      "category": "rec_yd",
+      "candidate_id": "B-SIM01-42da71d8bb5df4f101",
+      "procedure_id": "empirical-player-history-control-v1:known-target-time-v1",
+      "product": "LOWER_MEDIAN_POINT",
+      "nomination": "PRIMARY_NOMINEE",
+      "supported": true,
+      "roles": [
+        "RB",
+        "WR",
+        "TE"
+      ],
+      "history_policy_id": "H-RECENT",
+      "conditioning_id": "B-RETAINED-TARGET-f738ca4d39544fa0fd9b",
+      "native_horizon_id": "empirical-player-history-control-v1:known-target-time-v1::ORIGINAL_NATIVE_HORIZON",
+      "decision": "P1_STRICT_POINT_VS_LINE",
+      "code_SHA256": [
+        "53ea90595bdc83a11289ef4daeec795b0bb320ce23b8c8ee8dddcdb6ca88d085"
+      ],
+      "W13": "EMPIRICAL_READY_FOR_QUALIFIED_INPUTS",
+      "W14": "EMPIRICAL_READY_FOR_QUALIFIED_INPUTS",
+      "own_over": null,
+      "own_under": null,
+      "own_combined": null,
+      "numerical_error": null,
+      "issued": 0,
+      "current_model_SHA256": null,
+      "disposition": "SHADOW"
+    },
+    {
+      "category": "rush_rec_yd",
+      "candidate_id": "B-SIM01-2e4ee2f3e48fa5acd5",
+      "procedure_id": "v2-c02-explicit-lag-block-removal-leaf-cdf-v1:strict-current-inputs:known-target-time-v1",
+      "product": "LOWER_MEDIAN_POINT",
+      "nomination": "PRIMARY_NOMINEE",
+      "supported": true,
+      "roles": [
+        "RB",
+        "WR",
+        "TE"
+      ],
+      "history_policy_id": "H-CURRENT-STRICT",
+      "conditioning_id": "B-RETAINED-TARGET-7ff36c1a03438f3d178e",
+      "native_horizon_id": "v2-c02-explicit-lag-block-removal-leaf-cdf-v1:strict-current-inputs:known-target-time-v1::ORIGINAL_NATIVE_HORIZON",
+      "decision": "P1_STRICT_POINT_VS_LINE",
+      "code_SHA256": [
+        "25018ed79c9c1de76267ad560760676fa254e19c406996100232144dd1e15998"
+      ],
+      "W13": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "W14": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "own_over": null,
+      "own_under": null,
+      "own_combined": null,
+      "numerical_error": null,
+      "issued": 0,
+      "current_model_SHA256": null,
+      "disposition": "SHADOW"
+    },
+    {
+      "category": "anytime_td",
+      "candidate_id": "B-SIM01-7c0f4afad04b58e53f",
+      "procedure_id": "hgb-direct-history-controls-v1:log_loss_probability",
+      "product": "EVENT_PROBABILITY",
+      "nomination": "PRIMARY_NOMINEE",
+      "supported": true,
+      "roles": [
+        "RB",
+        "WR",
+        "TE"
+      ],
+      "history_policy_id": "H-MULTI",
+      "conditioning_id": "B-RETAINED-TARGET-15bcbd0bdd6883a225f8",
+      "native_horizon_id": "hgb-direct-history-controls-v1:log_loss_probability::ORIGINAL_NATIVE_HORIZON",
+      "decision": "INHERITED_RUSH_OR_REC_TD_BINARY_EVENT;NO_UNOFFERED_NO_SIDE",
+      "code_SHA256": [
+        "13ad5627152d4aed81540f93088b63716acb98a00bce52089a8ec8cbb619cccf"
+      ],
+      "W13": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "W14": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "own_over": null,
+      "own_under": null,
+      "own_combined": null,
+      "numerical_error": null,
+      "issued": 0,
+      "current_model_SHA256": null,
+      "disposition": "SHADOW"
+    },
+    {
+      "category": "nick-chart-ppr-v1",
+      "candidate_id": "B-SIM01-b0c10fe4c98abf87b3",
+      "procedure_id": "v2-qualified-position-defense-information-wave-v1:D2:common-feature-memory",
+      "product": "LOWER_MEDIAN_POINT",
+      "nomination": "VISIBLE_UNSUPPORTED_NOT_PRIMARY",
+      "supported": false,
+      "roles": [
+        "QB",
+        "RB",
+        "WR",
+        "TE"
+      ],
+      "history_policy_id": "H-MULTI",
+      "conditioning_id": "B-RETAINED-TARGET-d0a37744b8c0936447ae",
+      "native_horizon_id": "v2-qualified-position-defense-information-wave-v1:D2:common-feature-memory::ORIGINAL_NATIVE_HORIZON",
+      "decision": "P1_IF_EXACT_CHART_LINE_QUALIFIES;CURRENT_NO_MATCHING_OFFER",
+      "code_SHA256": [
+        "d7521ffb753726f66a6731d3ed3ef9de872df55b07fc3666715e22512b57ce1b"
+      ],
+      "W13": "UNSUPPORTED_EXACT_PPR_PRIMITIVES",
+      "W14": "UNSUPPORTED_EXACT_PPR_PRIMITIVES",
+      "own_over": null,
+      "own_under": null,
+      "own_combined": null,
+      "numerical_error": null,
+      "issued": 0,
+      "current_model_SHA256": null,
+      "disposition": "SHADOW"
+    },
+    {
+      "category": "pass_td",
+      "candidate_id": "B-SIM-pass_td-HGB",
+      "procedure_id": "hgb-direct-history-controls-v1:squared_error_mean:known-target-time-v1",
+      "product": "MEAN_POINT",
+      "nomination": "FIXED_CHALLENGER",
+      "supported": true,
+      "roles": [
+        "QB"
+      ],
+      "history_policy_id": "H-MULTI",
+      "conditioning_id": "B-RETAINED-TARGET-4fc0246b3484dbfd71a6",
+      "native_horizon_id": "hgb-direct-history-controls-v1:squared_error_mean:known-target-time-v1::ORIGINAL_NATIVE_HORIZON",
+      "decision": "STRICT_POINT_VS_LINE",
+      "code_SHA256": [
+        "13ad5627152d4aed81540f93088b63716acb98a00bce52089a8ec8cbb619cccf"
+      ],
+      "W13": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "W14": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "own_over": null,
+      "own_under": null,
+      "own_combined": null,
+      "numerical_error": null,
+      "issued": 0,
+      "current_model_SHA256": null,
+      "disposition": "SHADOW"
+    },
+    {
+      "category": "pass_cmp",
+      "candidate_id": "B-SIM-pass_cmp-DIRECT_GLM",
+      "procedure_id": "v2-distribution-controls-reconstruction-v2:regularized_glm_law:strict-current-inputs:weekly-kickoff-retrospective-extension-v1",
+      "product": "COUNT_LAW",
+      "nomination": "FIXED_CHALLENGER",
+      "supported": true,
+      "roles": [
+        "QB"
+      ],
+      "history_policy_id": "H-CURRENT-STRICT;source-compatibleupdatearms separatelytyped",
+      "conditioning_id": "B-RETAINED-TARGET-cca453bc9712e1e479c0",
+      "native_horizon_id": "v2-distribution-controls-reconstruction-v2:regularized_glm_law:strict-current-inputs:weekly-kickoff-retrospective-extension-v1::ORIGINAL_NATIVE_HORIZON",
+      "decision": "EXACT_LAW_MORE_PROBABLE_VALID_SIDE",
+      "code_SHA256": [
+        "c533573fd4b386d2e8922945ecd982122940546829889f0c59cefcd121127bee",
+        "8104237f116da05d43cbf67c94ad008b75f6a4f104f88681967baeadaeb99b9b"
+      ],
+      "W13": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "W14": "CURRENT_TYPED_RUNNER_SOURCE_AND_MODEL_UNBOUND",
+      "own_over": null,
+      "own_under": null,
+      "own_combined": null,
+      "numerical_error": null,
+      "issued": 0,
+      "current_model_SHA256": null,
+      "disposition": "SHADOW"
+    }
+  ],
+  "current_empirical": {
+    "candidate": "B-SIM01-42da71d8bb5df4f101",
+    "code": {
+      "kernel": {
+        "path": "nfl_v2/empirical_benchmark.py",
+        "bytes": 24136,
+        "SHA256": "53ea90595bdc83a11289ef4daeec795b0bb320ce23b8c8ee8dddcdb6ca88d085",
+        "changed": false
+      },
+      "adapter": {
+        "path": "nfl_v2/empirical_current_adapter.py",
+        "bytes": 19653,
+        "SHA256": "68a4684f66b323c13c9f8b2cd84e66e1cd867db9c5fa85d0237ffdb52845bfb9"
+      },
+      "export_adapter": {
+        "path": "nfl_v2/weekly_producer.py",
+        "SHA256": "69592586d0c54260aaf3be47ba0d7f968f8124e9695afaec6b40167afe19eb56",
+        "gate": "New wrapper hash must occur in the actual C/Website common-origin admission receipt; old native-horizon admission alone cannot qualify it. Actual wrapper bytes must be reopened in the artifact manifest."
+      }
+    },
+    "decision": "Strict point crossing only when a qualified actual offer exists; otherwise forecast-only.",
+    "history": "2025 and eligible earlier 2026; own lower median, then same-position prior and literal-zero prior only under frozen source semantics. Absence of admitted history is a technical block.",
+    "verification": "All eleven distinct frozen source code paths present and their hashes matched the roster. Current-origin model state or a compatibility proof remains absent for all products."
+  },
+  "accounting": {
+    "measured_preparation": {
+      "local_probe_CPU_seconds": 0.8439758430000001,
+      "local_probe_wall_seconds": 0.8476078359999519,
+      "peak_observed_probe_RSS_bytes": 59105280,
+      "private_upload_transport_wall_seconds": 9.77,
+      "private_readback_transport_wall_seconds": 0.791,
+      "owner_handoff_source_bodies_received": 0,
+      "forecast_calls": 0,
+      "optimizer_fit_attempts": 0,
+      "C_review_started": false,
+      "body_readback_operations": 1,
+      "recipient_metadata_operations": 2,
+      "distinct_cached_source_input_count": 5,
+      "distinct_cached_source_bytes": 14819043,
+      "accounting_limit": "Local headers and repeated cached metadata/body inspection, initial connector timings, reporting, Git, and host overhead were not comprehensively metered. Active worker time differs from calendar time."
+    },
+    "W13_enforcement": {
+      "remaining_B_file_ops_upper_bound": 25,
+      "remaining_B_metadata_ops_upper_bound": 1,
+      "source_and_readback_debits": "Conservatively reserve five already-opened input bodies and one evidence readback from the 31 B operations. Two actual recipient metadata reads charged to B. Public routing and Git reporting handled as reporting operations. Carry cached body byte footprint and verified new deliveries once; compare full input, normalized view, output and retention cost with the remaining caps before launch.",
+      "prior_preparation_unique_input_and_readback_bytes": 14821426,
+      "current_fit_attempts": 0,
+      "C_role_untouched": true,
+      "recorded_CPU_wall": [
+        0.843976,
+        11.408608
+      ],
+      "maximum_remaining_before_unmetered_or_later_charges_CPU_wall": [
+        74.156024,
+        498.591392
+      ],
+      "maximum_before_completion_reserve_and_other_charges_CPU_wall": [
+        54.156024,
+        378.591392
+      ],
+      "basis": "Recorded subtotals only. Account for actual later charges and conservative overhead in the full-path projection before supplying net balances to the worker. The registered reserves are unchanged."
+    },
+    "W14_enforcement": "Distinct cycle at original caps, conditional on its own qualified inputs and genuine window. W14 schedule check shared the W13 preflight only. Never transfer balances.",
+    "execution_guard": "Source/query/adapter/roster hash and actual time-window gate, constrained one-thread empirical process. Feed the net B remainder, with the completion reserve included. Debit before any new run, including failures. Do not issue an OPEN input-bound receipt with missing bodies. No C reviewer charge before actual delivery."
+  },
+  "completion_path": [
+    "At existing owner handoff bind current history bytes, rights, availability and matching schedule. Reuse the established private recipient.",
+    "Website freezes the actual Thursday event/query and any admitted offers. B reapplies exact identity/roles and records expected cases before issuance. Keep native cutoff, expiry, strict conditioning and previously frozen roles.",
+    "For each independently qualified product, bind exact model or earlier-only registered fit, estimates and account. Execute empirical without a fit when supported. Persist values with actual server readback by the registered deadline. Late originals stay separately labeled.",
+    "C independently receives the immutable output and performs canonical grading on its included account. Website owns consumer and selector decisions. Missing offers allow qualified numerical-only forecasts."
+  ]
+}

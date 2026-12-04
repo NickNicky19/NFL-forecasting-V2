@@ -1,0 +1,2415 @@
+{
+  "id": "B-RETAINED-REC-PASS-TD-OVER-COMPARISON-NOMINEES-v1",
+  "UTC": "2026-11-28T19:14:58.943176+00:00",
+  "state": "SIX_RETAINED_NOMINEES_AND_EXISTING_BINDINGS_SUPPLIED_NO_NEW_JOIN_OR_GRADE",
+  "source_commit_for_packet_and_freeze": "f397a9f00ffce7ca7095ffb111dc14b48b71210b",
+  "completed_scope_reused": "7dc0439ab85f20872355d6af6a53771dfad88bfc receiving-mask/two-C-mean and named B raw arithmetic scopes; no repeat",
+  "packet_contract": {
+    "canonical_case_sha256": "19ccf34b3037e1790ee3b2bf61d3357f33e63916779c2f36023a232f6a66ea18",
+    "freeze_sha256": "83468a702b6c52ea151511e6ad4ab086f4b1abf64d2039cd326f86ff0b02f6ad",
+    "full_case_count": 3474,
+    "outcome_contract": "Websitev1; unknowns not loaded or filtered",
+    "output_semantics": "Only exact own B derived forecasts/availability keyed by canonical case ordinal. No source identities/line/book/outcome/roster/training/context/model state. Non-category cases are NOT_APPLICABLE in the full frame.",
+    "schema": "B-SHARED-SIM-ORDINAL-SAVED-FORECASTS-v1",
+    "state": "FORECAST_BINDINGS_ONLY_NOT_GRADED"
+  },
+  "source_bindings": {
+    "roster": {
+      "path": "reports/shared-game-sim-01/B/B_FROZEN_CANDIDATE_ROSTER_V3.json",
+      "bytes": 182640,
+      "SHA256": "d23b7ac1f7dcd462d26f61e465862c8c439b727d26e19a67c6fddcf9c8ec9309"
+    },
+    "freeze": {
+      "path": "reports/shared-game-sim-01/B/execution-follow-through-v1/JOIN_FREEZE_V4.json",
+      "bytes": 55696,
+      "SHA256": "83468a702b6c52ea151511e6ad4ab086f4b1abf64d2039cd326f86ff0b02f6ad"
+    },
+    "packet": {
+      "path": "reports/shared-game-sim-01/B/execution-follow-through-v1/B_ORDINAL_FROZEN_OUTPUTS_V3.json.gz",
+      "bytes": 90346,
+      "SHA256": "4847b6a6152e7db3830f93bf451e27c6127fec274b6631e7c6055bb6daaec60d"
+    },
+    "join_receipt": {
+      "path": "reports/shared-game-sim-01/B/execution-follow-through-v1/B_JOIN_RESULT_V3.json",
+      "bytes": 25810,
+      "SHA256": "0d6d3b1a91aa238e7719e87d4048402be2fbe7dc539628663503989a94f3bff8"
+    },
+    "delivered_record_view": {
+      "path": "reports/shared-game-sim-01/B/mask-grade-delivery-follow-through-v1/B_REFRESHED_PRODUCT_RECORDS_V1.json",
+      "bytes": 2084782,
+      "SHA256": "dec4ecd2dde1fdfa1fa4f47e5386d3a42f1d051053a81b8f9b91a1ee57d183b3"
+    }
+  },
+  "nominees": [
+    {
+      "candidate_id": "B-SIM01-2d9fb1d864929a32c4",
+      "origin_session": "B",
+      "origin_repository": "NickNicky19/NFL-forecasting-V2",
+      "method": "defense_D2",
+      "family_lineage": "LEAF_CDF_QUALIFIED_DEFENSE",
+      "exact_procedure_id": "v2-qualified-position-defense-information-wave-v1:D2:known-target-time-v1",
+      "history": "H-MULTI",
+      "primary_output": "mean",
+      "roles": [
+        "RB",
+        "WR",
+        "TE"
+      ],
+      "frozen_direction_policy": "P1_STRICT_POINT_VS_LINE",
+      "point_field": "prediction",
+      "exact_source_selectors": {
+        "target": "rec",
+        "history_regime": "H-MULTI",
+        "season": 2026,
+        "population": "primary",
+        "product_id": [
+          "mean"
+        ],
+        "run_id": "v2-qualified-position-defense-information-wave-v1",
+        "procedure_id": "v2-qualified-position-defense-information-wave-v1:D2:common-feature-memory",
+        "policy_id": "H-MULTI-COMMON",
+        "information_group": "D2"
+      },
+      "original_source_packet_commitments": [
+        {
+          "sha256": "363c84a1ffa49ca31b51bafbbe132909d3e5024ff685938eb547d2138f3263fe",
+          "bytes": 60400,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "14af42eba2ba059ba4e9e64135d2acfb83df5f895c3cca060cd7d854b22fc3df",
+          "bytes": 58383,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "d2ab30dc4312b8dee1d005e4f557cb57dfa60a0b913a82298f5046dfd2ada280",
+          "bytes": 53725,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "a8a4575f12a6baaf4934f39b7942459460033151239426465b6a08d1f819458f",
+          "bytes": 51942,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        }
+      ],
+      "shared_frozen_binding": {
+        "packet_source_commit": "f397a9f00ffce7ca7095ffb111dc14b48b71210b",
+        "packet_path": "reports/shared-game-sim-01/B/execution-follow-through-v1/B_ORDINAL_FROZEN_OUTPUTS_V3.json.gz",
+        "packet_bytes": 90346,
+        "packet_SHA256": "4847b6a6152e7db3830f93bf451e27c6127fec274b6631e7c6055bb6daaec60d",
+        "candidate_rows": 922,
+        "available": 546,
+        "status_counts": {
+          "AVAILABLE": 546,
+          "MISSING_FROZEN_ORIGIN_OR_QUERY": 374,
+          "MISSING_PRIOR_EXPLICIT_PLAYER_ID": 2
+        },
+        "fallback_labels": {
+          "none": 544,
+          "cold_start_role_prior": 2
+        },
+        "source_clock_labels": {
+          "DECLARED_KICKOFF_LEFT_LIMIT;OBSERVED_LATEST_BEFORE_T90": 478,
+          "DECLARED_KICKOFF_LEFT_LIMIT;SOURCE_AVAILABILITY_PARTIAL_OR_NOT_T90": 68
+        },
+        "primary_T90_labels": {
+          "ORIGINAL_ORIGIN_DIFFERS;C_ADMISSION_REQUIRED": 546
+        },
+        "saved_probability_triples": 0,
+        "saved_mean_siblings": 0,
+        "saved_median_siblings": 0
+      },
+      "law_availability": "NO_ARBITRARY_LINE_PROBABILITY_IN_DELIVERED_PACKET; rec complete-law nominee unavailable because exact query/support binding absent. Point/lower-median products must not fabricate a law.",
+      "old_roster_evidence": {
+        "scope": "Exact primary existing evidence; not new website-frame grades.",
+        "actual_scored_2026_weeks": [
+          5,
+          6,
+          7
+        ],
+        "source": {
+          "path": "reports/baselines-coverage-20261031h/probability/w5-w7-cumulative-v1/SCORES.json",
+          "record_id": "H3-P1-1fc16711b0d6753622846c6a"
+        }
+      },
+      "already_joined_weekly_availability": [
+        {
+          "counts": {
+            "AVAILABLE": 27,
+            "RECORDED_NO_FALLBACK": 27
+          },
+          "week": 4
+        },
+        {
+          "counts": {
+            "AVAILABLE": 171,
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 5,
+            "MISSING_PRIOR_EXPLICIT_PLAYER_ID": 1,
+            "RECORDED_FALLBACK": 1,
+            "RECORDED_NO_FALLBACK": 170
+          },
+          "week": 5
+        },
+        {
+          "counts": {
+            "AVAILABLE": 182,
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 6,
+            "RECORDED_FALLBACK": 1,
+            "RECORDED_NO_FALLBACK": 181
+          },
+          "week": 6
+        },
+        {
+          "counts": {
+            "AVAILABLE": 166,
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 6,
+            "RECORDED_NO_FALLBACK": 166
+          },
+          "week": 7
+        },
+        {
+          "counts": {
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 175
+          },
+          "week": 8
+        },
+        {
+          "counts": {
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 182,
+            "MISSING_PRIOR_EXPLICIT_PLAYER_ID": 1
+          },
+          "week": 9
+        }
+      ],
+      "later_C_graded_diagnostic": {
+        "C_commit": "0f5859c661c0404b02f0914826cf560f1754ed24",
+        "source_view": "7dc0439ab85f20872355d6af6a53771dfad88bfc/reports/shared-game-sim-01/B/mask-grade-delivery-follow-through-v1/B_REFRESHED_PRODUCT_RECORDS_V1.json",
+        "actual_decided_weeks": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "own_records": {
+          "OVER": {
+            "selected": 245,
+            "wins": 139,
+            "losses": 63,
+            "decided": 202,
+            "rate": 0.6881188118811881
+          },
+          "UNDER": {
+            "selected": 301,
+            "wins": 154,
+            "losses": 129,
+            "decided": 283,
+            "rate": 0.5441696113074205
+          },
+          "COMBINED": {
+            "selected": 546,
+            "wins": 293,
+            "losses": 192,
+            "decided": 485,
+            "rate": 0.6041237113402061
+          },
+          "eligible": 922,
+          "available": 546,
+          "unavailable": 376,
+          "abstentions": 0,
+          "selected_unknown": 61,
+          "unknown_outcomes": 142,
+          "native": 544,
+          "fallback": 2,
+          "attribution_unknown": 0,
+          "pushes": 0,
+          "voids": 0,
+          "numerical": {
+            "n": 485,
+            "MAE": 1.481570008980235,
+            "bias": -0.5996589964877039,
+            "RMSE": 2.04551730292739
+          },
+          "probability": {
+            "n": 0,
+            "half_multiclass_Brier": null,
+            "raw_log_loss": null,
+            "zero_probability_actual_events": 0,
+            "calibration": "RAW_UNCALIBRATED_UNLESS_ORIGIN_PROCEDURE_EXPLICITLY_CALIBRATED",
+            "reliability": []
+          }
+        },
+        "matched_broad_direction_W0_W1": [
+          {
+            "candidate": "B::B-SIM01-2d9fb1d864929a32c4::PRIMARY",
+            "control": "W0",
+            "category": "rec",
+            "week": "ALL",
+            "scope": "DIFFERENT_HORIZON_TIMING_UNVERIFIED_DEVELOPMENT_DIAGNOSTICS",
+            "matched_cases": 922,
+            "common_decided": 482,
+            "primary_wins": 292,
+            "control_wins": 277,
+            "win_difference": 15,
+            "paired_rate_difference": 0.03112033195020747,
+            "primary_only_wins": 103,
+            "control_only_wins": 88,
+            "common_decided_mask_SHA256": "5b5963ea9dd3a8667a68078badff80a0928d78a7276dcf586e2ebe6cd6bac45c",
+            "game_uncertainty": {
+              "kind": "GAME_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 45,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.03327276856688621,
+              "high": 0.0899418751850596,
+              "limited_clusters": false,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            },
+            "week_sensitivity": {
+              "kind": "WEEK_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 4,
+              "draws": 2000,
+              "seed": 661107,
+              "low": 0.0033500837520938024,
+              "high": 0.0718232044198895,
+              "limited_clusters": true,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            }
+          },
+          {
+            "candidate": "B::B-SIM01-2d9fb1d864929a32c4::PRIMARY",
+            "control": "W1",
+            "category": "rec",
+            "week": "ALL",
+            "scope": "DIFFERENT_HORIZON_TIMING_UNVERIFIED_DEVELOPMENT_DIAGNOSTICS",
+            "matched_cases": 922,
+            "common_decided": 480,
+            "primary_wins": 291,
+            "control_wins": 286,
+            "win_difference": 5,
+            "paired_rate_difference": 0.010416666666666666,
+            "primary_only_wins": 95,
+            "control_only_wins": 90,
+            "common_decided_mask_SHA256": "5d25cec037a09e74ba6ada7e7ba5f0b29e82803d17a64d885d6c2a45776823af",
+            "game_uncertainty": {
+              "kind": "GAME_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 45,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.04593868805625755,
+              "high": 0.06530946120779599,
+              "limited_clusters": false,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            },
+            "week_sensitivity": {
+              "kind": "WEEK_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 4,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.023605150214592276,
+              "high": 0.06629834254143646,
+              "limited_clusters": true,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            }
+          }
+        ],
+        "existing_frozen_own_capacity_views": [
+          {
+            "fraction": 0.5,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 922,
+            "achieved_coverage": 0.2928416485900217,
+            "sides": {
+              "OVER": {
+                "selected": 117,
+                "wins": 70,
+                "losses": 26,
+                "decided": 96,
+                "rate": 0.7291666666666666
+              },
+              "UNDER": {
+                "selected": 153,
+                "wins": 82,
+                "losses": 65,
+                "decided": 147,
+                "rate": 0.5578231292517006
+              },
+              "COMBINED": {
+                "selected": 270,
+                "wins": 152,
+                "losses": 91,
+                "decided": 243,
+                "rate": 0.6255144032921811
+              },
+              "selected_unknown": 27,
+              "native": 268,
+              "fallback": 2,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              8,
+              9
+            ]
+          },
+          {
+            "fraction": 0.25,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 922,
+            "achieved_coverage": 0.1334056399132321,
+            "sides": {
+              "OVER": {
+                "selected": 43,
+                "wins": 25,
+                "losses": 7,
+                "decided": 32,
+                "rate": 0.78125
+              },
+              "UNDER": {
+                "selected": 80,
+                "wins": 43,
+                "losses": 34,
+                "decided": 77,
+                "rate": 0.5584415584415584
+              },
+              "COMBINED": {
+                "selected": 123,
+                "wins": 68,
+                "losses": 41,
+                "decided": 109,
+                "rate": 0.6238532110091743
+              },
+              "selected_unknown": 14,
+              "native": 122,
+              "fallback": 1,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              8,
+              9
+            ]
+          },
+          {
+            "fraction": 0.1,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 922,
+            "achieved_coverage": 0.0455531453362256,
+            "sides": {
+              "OVER": {
+                "selected": 9,
+                "wins": 5,
+                "losses": 3,
+                "decided": 8,
+                "rate": 0.625
+              },
+              "UNDER": {
+                "selected": 33,
+                "wins": 14,
+                "losses": 17,
+                "decided": 31,
+                "rate": 0.45161290322580644
+              },
+              "COMBINED": {
+                "selected": 42,
+                "wins": 19,
+                "losses": 20,
+                "decided": 39,
+                "rate": 0.48717948717948717
+              },
+              "selected_unknown": 3,
+              "native": 42,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              8,
+              9
+            ]
+          }
+        ],
+        "scope": "Previously scored different-horizon timing-unverified exposed diagnostic; these are NOT newly scored focused Over-policy results. Full-frame game count is not available/selected game support."
+      },
+      "prior_independent_verification": "Receptions D2/HGB named primary own counts and W0/W1 exact common masks previously independently checked at7dc0439. This subtask does not repeat it; pass_td fitting/raw grades not independently reproduced here.",
+      "scientific_limits": [
+        "Original B kickoff-left-limit policy differs from C canonical T90. Latest observed input beforeT90 does not authenticate the original update horizon.",
+        "No new current-query feed or deployment supplied; DEN-PIT closed without forecasts.",
+        "Existing capacity policies are game-origin point-gap diagnostics, not calibrated Over-only gates, website margins or cross-category Top Picks.",
+        "A frozen focused Over-only wrapper needs C exact eligibility, offers, role masks and own-list rule; RB+WR+TE nominees cannot silently define a WR/TE comparison.",
+        "Identical Over bets with identical event/line/side/settlement/outcome-version must settle identically. Own-list rate differences alone are not same-bet paired improvement."
+      ],
+      "category": "rec"
+    },
+    {
+      "candidate_id": "B-SIM01-c0b1b9acab53581d97",
+      "origin_session": "B",
+      "origin_repository": "NickNicky19/NFL-forecasting-V2",
+      "method": "own_leaf_law",
+      "family_lineage": "ORDERED_LEAF_CDF",
+      "exact_procedure_id": "v2-distribution-controls-reconstruction-v2:ordered_leaf_cdf:known-target-time-v1",
+      "history": "H-CURRENT",
+      "primary_output": "saved_complete_leaf_law",
+      "roles": [
+        "RB",
+        "WR",
+        "TE"
+      ],
+      "frozen_direction_policy": "P2_MORE_PROBABLE_VALID_SIDE_TIE_ABSTAIN",
+      "point_field": "prediction",
+      "exact_source_selectors": {
+        "target": "rec",
+        "history_regime": "H-CURRENT",
+        "season": 2026,
+        "population": "primary",
+        "product_id": [
+          "mean",
+          "lower_median"
+        ],
+        "run_id": "v2-distribution-controls-reconstruction-v2",
+        "procedure_id": "v2-distribution-controls-reconstruction-v2:ordered_leaf_cdf:common-feature-memory",
+        "policy_id": "H-CURRENT-COMMON"
+      },
+      "original_source_packet_commitments": [
+        {
+          "sha256": "9e6b7f1269887a542baeb74ea4f2f07bf17a7258312747ca23b36ecd24fb2ae0",
+          "bytes": 40951,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "2ba2551e4846513c0b2c96d4b27584d92a2008c7112637eec7e2dca91d41cc1d",
+          "bytes": 41281,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "82c4b2c555f34afeb466dd00581df65eb5bdfb16b57d98e04364189d8e2d4da2",
+          "bytes": 39510,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "2b0e51647f608f609f842b4b3571ba1441cd3251aa06bd80b6d5c1f1d8a8d097",
+          "bytes": 38404,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "bd9abe00d7abe59bd1a4348a124037209a0f0c2d3bb866a374823470feb0aaf4",
+          "bytes": 62299,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        }
+      ],
+      "shared_frozen_binding": {
+        "packet_source_commit": "f397a9f00ffce7ca7095ffb111dc14b48b71210b",
+        "packet_path": "reports/shared-game-sim-01/B/execution-follow-through-v1/B_ORDINAL_FROZEN_OUTPUTS_V3.json.gz",
+        "packet_bytes": 90346,
+        "packet_SHA256": "4847b6a6152e7db3830f93bf451e27c6127fec274b6631e7c6055bb6daaec60d",
+        "candidate_rows": 922,
+        "available": 0,
+        "status_counts": {
+          "LAW_QUERY_BINDING_REQUIRED": 922
+        },
+        "fallback_labels": {},
+        "source_clock_labels": {},
+        "primary_T90_labels": {},
+        "saved_probability_triples": 0,
+        "saved_mean_siblings": 0,
+        "saved_median_siblings": 0
+      },
+      "law_availability": "NO_ARBITRARY_LINE_PROBABILITY_IN_DELIVERED_PACKET; rec complete-law nominee unavailable because exact query/support binding absent. Point/lower-median products must not fabricate a law.",
+      "old_roster_evidence": {
+        "scope": "Exact primary existing evidence; not new website-frame grades.",
+        "actual_scored_2026_weeks": [
+          5,
+          6,
+          7
+        ],
+        "source": {
+          "path": "reports/baselines-coverage-20261031h/probability/w5-w7-primary-p2-v1/SCORES.json",
+          "record_id": "H3-P2-1ee5bd5480ce026e49fe664c"
+        }
+      },
+      "already_joined_weekly_availability": [
+        {
+          "counts": {
+            "LAW_QUERY_BINDING_REQUIRED": 27
+          },
+          "week": 4
+        },
+        {
+          "counts": {
+            "LAW_QUERY_BINDING_REQUIRED": 177
+          },
+          "week": 5
+        },
+        {
+          "counts": {
+            "LAW_QUERY_BINDING_REQUIRED": 188
+          },
+          "week": 6
+        },
+        {
+          "counts": {
+            "LAW_QUERY_BINDING_REQUIRED": 172
+          },
+          "week": 7
+        },
+        {
+          "counts": {
+            "LAW_QUERY_BINDING_REQUIRED": 175
+          },
+          "week": 8
+        },
+        {
+          "counts": {
+            "LAW_QUERY_BINDING_REQUIRED": 183
+          },
+          "week": 9
+        }
+      ],
+      "later_C_graded_diagnostic": {
+        "C_commit": "0f5859c661c0404b02f0914826cf560f1754ed24",
+        "source_view": "7dc0439ab85f20872355d6af6a53771dfad88bfc/reports/shared-game-sim-01/B/mask-grade-delivery-follow-through-v1/B_REFRESHED_PRODUCT_RECORDS_V1.json",
+        "actual_decided_weeks": [],
+        "own_records": {
+          "OVER": {
+            "selected": 0,
+            "wins": null,
+            "losses": null,
+            "decided": 0,
+            "rate": null
+          },
+          "UNDER": {
+            "selected": 0,
+            "wins": null,
+            "losses": null,
+            "decided": 0,
+            "rate": null
+          },
+          "COMBINED": {
+            "selected": 0,
+            "wins": null,
+            "losses": null,
+            "decided": 0,
+            "rate": null
+          },
+          "eligible": 922,
+          "available": 0,
+          "unavailable": 922,
+          "abstentions": 0,
+          "selected_unknown": 0,
+          "unknown_outcomes": 142,
+          "native": 0,
+          "fallback": 0,
+          "attribution_unknown": 0,
+          "pushes": 0,
+          "voids": 0,
+          "numerical": {
+            "n": 0,
+            "MAE": null,
+            "bias": null,
+            "RMSE": null
+          },
+          "probability": {
+            "n": 0,
+            "half_multiclass_Brier": null,
+            "raw_log_loss": null,
+            "zero_probability_actual_events": 0,
+            "calibration": "RAW_UNCALIBRATED_UNLESS_ORIGIN_PROCEDURE_EXPLICITLY_CALIBRATED",
+            "reliability": []
+          }
+        },
+        "matched_broad_direction_W0_W1": [
+          {
+            "candidate": "B::B-SIM01-c0b1b9acab53581d97::PRIMARY",
+            "control": "W0",
+            "category": "rec",
+            "week": "ALL",
+            "scope": "DIFFERENT_HORIZON_TIMING_UNVERIFIED_DEVELOPMENT_DIAGNOSTICS",
+            "matched_cases": 922,
+            "common_decided": 0,
+            "primary_wins": 0,
+            "control_wins": 0,
+            "win_difference": 0,
+            "paired_rate_difference": null,
+            "primary_only_wins": 0,
+            "control_only_wins": 0,
+            "common_decided_mask_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "game_uncertainty": {
+              "kind": "N/A_NO_COMMON_DECIDED",
+              "clusters": 0,
+              "low": null,
+              "high": null
+            },
+            "week_sensitivity": {
+              "kind": "N/A_NO_COMMON_DECIDED",
+              "clusters": 0,
+              "low": null,
+              "high": null
+            }
+          },
+          {
+            "candidate": "B::B-SIM01-c0b1b9acab53581d97::PRIMARY",
+            "control": "W1",
+            "category": "rec",
+            "week": "ALL",
+            "scope": "DIFFERENT_HORIZON_TIMING_UNVERIFIED_DEVELOPMENT_DIAGNOSTICS",
+            "matched_cases": 922,
+            "common_decided": 0,
+            "primary_wins": 0,
+            "control_wins": 0,
+            "win_difference": 0,
+            "paired_rate_difference": null,
+            "primary_only_wins": 0,
+            "control_only_wins": 0,
+            "common_decided_mask_SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "game_uncertainty": {
+              "kind": "N/A_NO_COMMON_DECIDED",
+              "clusters": 0,
+              "low": null,
+              "high": null
+            },
+            "week_sensitivity": {
+              "kind": "N/A_NO_COMMON_DECIDED",
+              "clusters": 0,
+              "low": null,
+              "high": null
+            }
+          }
+        ],
+        "existing_frozen_own_capacity_views": [
+          {
+            "fraction": 0.5,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 922,
+            "achieved_coverage": 0.0,
+            "sides": {
+              "OVER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "UNDER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "COMBINED": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "selected_unknown": 0,
+              "native": 0,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "fraction": 0.25,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 922,
+            "achieved_coverage": 0.0,
+            "sides": {
+              "OVER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "UNDER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "COMBINED": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "selected_unknown": 0,
+              "native": 0,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "fraction": 0.1,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 922,
+            "achieved_coverage": 0.0,
+            "sides": {
+              "OVER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "UNDER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "COMBINED": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "selected_unknown": 0,
+              "native": 0,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "scope": "Previously scored different-horizon timing-unverified exposed diagnostic; these are NOT newly scored focused Over-policy results. Full-frame game count is not available/selected game support."
+      },
+      "prior_independent_verification": "Receptions D2/HGB named primary own counts and W0/W1 exact common masks previously independently checked at7dc0439. This subtask does not repeat it; pass_td fitting/raw grades not independently reproduced here.",
+      "scientific_limits": [
+        "Original B kickoff-left-limit policy differs from C canonical T90. Latest observed input beforeT90 does not authenticate the original update horizon.",
+        "No new current-query feed or deployment supplied; DEN-PIT closed without forecasts.",
+        "Existing capacity policies are game-origin point-gap diagnostics, not calibrated Over-only gates, website margins or cross-category Top Picks.",
+        "A frozen focused Over-only wrapper needs C exact eligibility, offers, role masks and own-list rule; RB+WR+TE nominees cannot silently define a WR/TE comparison.",
+        "Identical Over bets with identical event/line/side/settlement/outcome-version must settle identically. Own-list rate differences alone are not same-bet paired improvement."
+      ],
+      "category": "rec"
+    },
+    {
+      "candidate_id": "B-SIM01-f0b13c56dbdd37a2b3",
+      "origin_session": "B",
+      "origin_repository": "NickNicky19/NFL-forecasting-V2",
+      "method": "hgb_squared",
+      "family_lineage": "HGB_DIRECT",
+      "exact_procedure_id": "hgb-direct-history-controls-v1:squared_error_mean",
+      "history": "H-MULTI",
+      "primary_output": "squared_error_mean",
+      "roles": [
+        "RB",
+        "WR",
+        "TE"
+      ],
+      "frozen_direction_policy": "P1_STRICT_POINT_VS_LINE",
+      "point_field": "prediction",
+      "exact_source_selectors": {
+        "target": "rec",
+        "history_regime": "H-MULTI",
+        "season": 2026,
+        "population": "primary",
+        "objective": [
+          "squared_error_mean"
+        ],
+        "run_id": "v2-hgb-direct-history-controls-v1"
+      },
+      "original_source_packet_commitments": [
+        {
+          "sha256": "ebcdd8231d719058400b80ef6d2191e33576c340618d52bbf4e5374f0d7396bd",
+          "bytes": 8459,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "7d9a2b1cbb5096903a454d12697dc7c65f2ff70a912ffe6bd7dc1415bdd0f239",
+          "bytes": 8074,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "190708934eacc9d2401ffe2c1bdfa1672d373f50b628902abfa742e348727cca",
+          "bytes": 7518,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "76019aad31ab03f228e257bf6118be8a7d616f725b763ed4d9dc228cd814a169",
+          "bytes": 7344,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "78401d615395b6d9486db4e71f5651ed4328397be140e1f24d06b6448f41a8c8",
+          "bytes": 30132,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        }
+      ],
+      "shared_frozen_binding": {
+        "packet_source_commit": "f397a9f00ffce7ca7095ffb111dc14b48b71210b",
+        "packet_path": "reports/shared-game-sim-01/B/execution-follow-through-v1/B_ORDINAL_FROZEN_OUTPUTS_V3.json.gz",
+        "packet_bytes": 90346,
+        "packet_SHA256": "4847b6a6152e7db3830f93bf451e27c6127fec274b6631e7c6055bb6daaec60d",
+        "candidate_rows": 922,
+        "available": 546,
+        "status_counts": {
+          "AVAILABLE": 546,
+          "MISSING_FROZEN_ORIGIN_OR_QUERY": 374,
+          "MISSING_PRIOR_EXPLICIT_PLAYER_ID": 2
+        },
+        "fallback_labels": {
+          "none": 546
+        },
+        "source_clock_labels": {
+          "DECLARED_KICKOFF_LEFT_LIMIT;OBSERVED_LATEST_BEFORE_T90": 536,
+          "DECLARED_KICKOFF_LEFT_LIMIT;SOURCE_AVAILABILITY_PARTIAL_OR_NOT_T90": 10
+        },
+        "primary_T90_labels": {
+          "ORIGINAL_ORIGIN_DIFFERS;C_ADMISSION_REQUIRED": 546
+        },
+        "saved_probability_triples": 0,
+        "saved_mean_siblings": 0,
+        "saved_median_siblings": 0
+      },
+      "law_availability": "NO_ARBITRARY_LINE_PROBABILITY_IN_DELIVERED_PACKET; rec complete-law nominee unavailable because exact query/support binding absent. Point/lower-median products must not fabricate a law.",
+      "old_roster_evidence": {
+        "scope": "Exact primary existing evidence; not new website-frame grades.",
+        "actual_scored_2026_weeks": null,
+        "source": null
+      },
+      "already_joined_weekly_availability": [
+        {
+          "counts": {
+            "AVAILABLE": 27,
+            "RECORDED_NO_FALLBACK": 27
+          },
+          "week": 4
+        },
+        {
+          "counts": {
+            "AVAILABLE": 171,
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 5,
+            "MISSING_PRIOR_EXPLICIT_PLAYER_ID": 1,
+            "RECORDED_NO_FALLBACK": 171
+          },
+          "week": 5
+        },
+        {
+          "counts": {
+            "AVAILABLE": 182,
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 6,
+            "RECORDED_NO_FALLBACK": 182
+          },
+          "week": 6
+        },
+        {
+          "counts": {
+            "AVAILABLE": 166,
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 6,
+            "RECORDED_NO_FALLBACK": 166
+          },
+          "week": 7
+        },
+        {
+          "counts": {
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 175
+          },
+          "week": 8
+        },
+        {
+          "counts": {
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 182,
+            "MISSING_PRIOR_EXPLICIT_PLAYER_ID": 1
+          },
+          "week": 9
+        }
+      ],
+      "later_C_graded_diagnostic": {
+        "C_commit": "0f5859c661c0404b02f0914826cf560f1754ed24",
+        "source_view": "7dc0439ab85f20872355d6af6a53771dfad88bfc/reports/shared-game-sim-01/B/mask-grade-delivery-follow-through-v1/B_REFRESHED_PRODUCT_RECORDS_V1.json",
+        "actual_decided_weeks": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "own_records": {
+          "OVER": {
+            "selected": 240,
+            "wins": 134,
+            "losses": 65,
+            "decided": 199,
+            "rate": 0.6733668341708543
+          },
+          "UNDER": {
+            "selected": 306,
+            "wins": 152,
+            "losses": 134,
+            "decided": 286,
+            "rate": 0.5314685314685315
+          },
+          "COMBINED": {
+            "selected": 546,
+            "wins": 286,
+            "losses": 199,
+            "decided": 485,
+            "rate": 0.5896907216494846
+          },
+          "eligible": 922,
+          "available": 546,
+          "unavailable": 376,
+          "abstentions": 0,
+          "selected_unknown": 61,
+          "unknown_outcomes": 142,
+          "native": 546,
+          "fallback": 0,
+          "attribution_unknown": 0,
+          "pushes": 0,
+          "voids": 0,
+          "numerical": {
+            "n": 485,
+            "MAE": 1.4859014149489882,
+            "bias": -0.5986296263390614,
+            "RMSE": 2.051034718460385
+          },
+          "probability": {
+            "n": 0,
+            "half_multiclass_Brier": null,
+            "raw_log_loss": null,
+            "zero_probability_actual_events": 0,
+            "calibration": "RAW_UNCALIBRATED_UNLESS_ORIGIN_PROCEDURE_EXPLICITLY_CALIBRATED",
+            "reliability": []
+          }
+        },
+        "matched_broad_direction_W0_W1": [
+          {
+            "candidate": "B::B-SIM01-f0b13c56dbdd37a2b3::PRIMARY",
+            "control": "W0",
+            "category": "rec",
+            "week": "ALL",
+            "scope": "DIFFERENT_HORIZON_TIMING_UNVERIFIED_DEVELOPMENT_DIAGNOSTICS",
+            "matched_cases": 922,
+            "common_decided": 482,
+            "primary_wins": 285,
+            "control_wins": 277,
+            "win_difference": 8,
+            "paired_rate_difference": 0.016597510373443983,
+            "primary_only_wins": 100,
+            "control_only_wins": 92,
+            "common_decided_mask_SHA256": "5b5963ea9dd3a8667a68078badff80a0928d78a7276dcf586e2ebe6cd6bac45c",
+            "game_uncertainty": {
+              "kind": "GAME_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 45,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.05063360843138348,
+              "high": 0.07341787174992694,
+              "limited_clusters": false,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            },
+            "week_sensitivity": {
+              "kind": "WEEK_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 4,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.017057569296375266,
+              "high": 0.0718232044198895,
+              "limited_clusters": true,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            }
+          },
+          {
+            "candidate": "B::B-SIM01-f0b13c56dbdd37a2b3::PRIMARY",
+            "control": "W1",
+            "category": "rec",
+            "week": "ALL",
+            "scope": "DIFFERENT_HORIZON_TIMING_UNVERIFIED_DEVELOPMENT_DIAGNOSTICS",
+            "matched_cases": 922,
+            "common_decided": 480,
+            "primary_wins": 284,
+            "control_wins": 286,
+            "win_difference": -2,
+            "paired_rate_difference": -0.004166666666666667,
+            "primary_only_wins": 90,
+            "control_only_wins": 92,
+            "common_decided_mask_SHA256": "5d25cec037a09e74ba6ada7e7ba5f0b29e82803d17a64d885d6c2a45776823af",
+            "game_uncertainty": {
+              "kind": "GAME_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 45,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.06238007488007488,
+              "high": 0.052521114506408624,
+              "limited_clusters": false,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            },
+            "week_sensitivity": {
+              "kind": "WEEK_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 4,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.046822742474916385,
+              "high": 0.06629834254143646,
+              "limited_clusters": true,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            }
+          }
+        ],
+        "existing_frozen_own_capacity_views": [
+          {
+            "fraction": 0.5,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 922,
+            "achieved_coverage": 0.2928416485900217,
+            "sides": {
+              "OVER": {
+                "selected": 115,
+                "wins": 71,
+                "losses": 27,
+                "decided": 98,
+                "rate": 0.7244897959183674
+              },
+              "UNDER": {
+                "selected": 155,
+                "wins": 84,
+                "losses": 66,
+                "decided": 150,
+                "rate": 0.56
+              },
+              "COMBINED": {
+                "selected": 270,
+                "wins": 155,
+                "losses": 93,
+                "decided": 248,
+                "rate": 0.625
+              },
+              "selected_unknown": 22,
+              "native": 270,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              8,
+              9
+            ]
+          },
+          {
+            "fraction": 0.25,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 922,
+            "achieved_coverage": 0.1334056399132321,
+            "sides": {
+              "OVER": {
+                "selected": 42,
+                "wins": 28,
+                "losses": 6,
+                "decided": 34,
+                "rate": 0.8235294117647058
+              },
+              "UNDER": {
+                "selected": 81,
+                "wins": 42,
+                "losses": 36,
+                "decided": 78,
+                "rate": 0.5384615384615384
+              },
+              "COMBINED": {
+                "selected": 123,
+                "wins": 70,
+                "losses": 42,
+                "decided": 112,
+                "rate": 0.625
+              },
+              "selected_unknown": 11,
+              "native": 123,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              8,
+              9
+            ]
+          },
+          {
+            "fraction": 0.1,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 922,
+            "achieved_coverage": 0.0455531453362256,
+            "sides": {
+              "OVER": {
+                "selected": 10,
+                "wins": 7,
+                "losses": 2,
+                "decided": 9,
+                "rate": 0.7777777777777778
+              },
+              "UNDER": {
+                "selected": 32,
+                "wins": 13,
+                "losses": 18,
+                "decided": 31,
+                "rate": 0.41935483870967744
+              },
+              "COMBINED": {
+                "selected": 42,
+                "wins": 20,
+                "losses": 20,
+                "decided": 40,
+                "rate": 0.5
+              },
+              "selected_unknown": 2,
+              "native": 42,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              8,
+              9
+            ]
+          }
+        ],
+        "scope": "Previously scored different-horizon timing-unverified exposed diagnostic; these are NOT newly scored focused Over-policy results. Full-frame game count is not available/selected game support."
+      },
+      "prior_independent_verification": "Receptions D2/HGB named primary own counts and W0/W1 exact common masks previously independently checked at7dc0439. This subtask does not repeat it; pass_td fitting/raw grades not independently reproduced here.",
+      "scientific_limits": [
+        "Original B kickoff-left-limit policy differs from C canonical T90. Latest observed input beforeT90 does not authenticate the original update horizon.",
+        "No new current-query feed or deployment supplied; DEN-PIT closed without forecasts.",
+        "Existing capacity policies are game-origin point-gap diagnostics, not calibrated Over-only gates, website margins or cross-category Top Picks.",
+        "A frozen focused Over-only wrapper needs C exact eligibility, offers, role masks and own-list rule; RB+WR+TE nominees cannot silently define a WR/TE comparison.",
+        "Identical Over bets with identical event/line/side/settlement/outcome-version must settle identically. Own-list rate differences alone are not same-bet paired improvement."
+      ],
+      "category": "rec"
+    },
+    {
+      "candidate_id": "B-SIM-pass_td-D2_LEAF",
+      "origin_session": "B",
+      "origin_repository": "NickNicky19/NFL-forecasting-V2",
+      "method": "Qualified defense-rate Leaf-CDF",
+      "family_lineage": "Same Leaf-CDF/D2 supported opponent rates; count PMF distinct from expectedTD mean",
+      "exact_procedure_id": "v2-qualified-position-defense-information-wave-v1:D2:known-target-time-v1",
+      "history": "H-RECENT",
+      "primary_output": "lower_median",
+      "roles": [
+        "QB"
+      ],
+      "frozen_direction_policy": "STRICT_POINT_VS_LINE",
+      "point_field": "prediction",
+      "exact_source_selectors": {
+        "target": "pass_td",
+        "season": 2026,
+        "history_regime": "H-RECENT",
+        "population": "primary",
+        "procedure_id": "v2-qualified-position-defense-information-wave-v1:D2:common-feature-memory",
+        "product_id": [
+          "lower_median"
+        ]
+      },
+      "original_source_packet_commitments": [
+        {
+          "sha256": "6c197afc12f06899869c36b5a1fc50d28b23086538ac51daa1fda3f59404c67f",
+          "bytes": 6106,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "62ba06fdbdffddfcb63aa1c37c368df50d1ec6c714b7d9f7356e44e2a74abc4c",
+          "bytes": 6518,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "54a5c2901f6e77dbc4f810d0483564c7bf5e6a74d5f444753d3b05a6f0af3ce0",
+          "bytes": 5367,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "ab5677babc54a9e373325a89ff3842e776f41d5485dbf16b46d6e96669f60534",
+          "bytes": 5767,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        }
+      ],
+      "shared_frozen_binding": {
+        "packet_source_commit": "f397a9f00ffce7ca7095ffb111dc14b48b71210b",
+        "packet_path": "reports/shared-game-sim-01/B/execution-follow-through-v1/B_ORDINAL_FROZEN_OUTPUTS_V3.json.gz",
+        "packet_bytes": 90346,
+        "packet_SHA256": "4847b6a6152e7db3830f93bf451e27c6127fec274b6631e7c6055bb6daaec60d",
+        "candidate_rows": 148,
+        "available": 90,
+        "status_counts": {
+          "AVAILABLE": 90,
+          "MISSING_FROZEN_ORIGIN_OR_QUERY": 58
+        },
+        "fallback_labels": {
+          "none": 90
+        },
+        "source_clock_labels": {
+          "DECLARED_KICKOFF_LEFT_LIMIT;OBSERVED_LATEST_BEFORE_T90": 78,
+          "DECLARED_KICKOFF_LEFT_LIMIT;SOURCE_AVAILABILITY_PARTIAL_OR_NOT_T90": 12
+        },
+        "primary_T90_labels": {
+          "ORIGINAL_ORIGIN_DIFFERS;C_ADMISSION_REQUIRED": 90
+        },
+        "saved_probability_triples": 0,
+        "saved_mean_siblings": 0,
+        "saved_median_siblings": 0
+      },
+      "law_availability": "NO_ARBITRARY_LINE_PROBABILITY_IN_DELIVERED_PACKET; rec complete-law nominee unavailable because exact query/support binding absent. Point/lower-median products must not fabricate a law.",
+      "old_roster_evidence": {
+        "scope": "Exact primary existing evidence; not new website-frame grades.",
+        "actual_scored_2026_weeks": [
+          5,
+          6,
+          7
+        ],
+        "source": "reports/baselines-coverage-20261031h/probability/w5-w7-cumulative-v1/SCORES.json"
+      },
+      "already_joined_weekly_availability": [
+        {
+          "counts": {
+            "AVAILABLE": 4,
+            "RECORDED_NO_FALLBACK": 4
+          },
+          "week": 4
+        },
+        {
+          "counts": {
+            "AVAILABLE": 30,
+            "RECORDED_NO_FALLBACK": 30
+          },
+          "week": 5
+        },
+        {
+          "counts": {
+            "AVAILABLE": 28,
+            "RECORDED_NO_FALLBACK": 28
+          },
+          "week": 6
+        },
+        {
+          "counts": {
+            "AVAILABLE": 28,
+            "RECORDED_NO_FALLBACK": 28
+          },
+          "week": 7
+        },
+        {
+          "counts": {
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 28
+          },
+          "week": 8
+        },
+        {
+          "counts": {
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 30
+          },
+          "week": 9
+        }
+      ],
+      "later_C_graded_diagnostic": {
+        "C_commit": "0f5859c661c0404b02f0914826cf560f1754ed24",
+        "source_view": "7dc0439ab85f20872355d6af6a53771dfad88bfc/reports/shared-game-sim-01/B/mask-grade-delivery-follow-through-v1/B_REFRESHED_PRODUCT_RECORDS_V1.json",
+        "actual_decided_weeks": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "own_records": {
+          "OVER": {
+            "selected": 22,
+            "wins": 14,
+            "losses": 2,
+            "decided": 16,
+            "rate": 0.875
+          },
+          "UNDER": {
+            "selected": 68,
+            "wins": 32,
+            "losses": 26,
+            "decided": 58,
+            "rate": 0.5517241379310345
+          },
+          "COMBINED": {
+            "selected": 90,
+            "wins": 46,
+            "losses": 28,
+            "decided": 74,
+            "rate": 0.6216216216216216
+          },
+          "eligible": 148,
+          "available": 90,
+          "unavailable": 58,
+          "abstentions": 0,
+          "selected_unknown": 16,
+          "unknown_outcomes": 33,
+          "native": 90,
+          "fallback": 0,
+          "attribution_unknown": 0,
+          "pushes": 0,
+          "voids": 0,
+          "numerical": {
+            "n": 74,
+            "MAE": 0.7297297297297297,
+            "bias": -0.6486486486486487,
+            "RMSE": 1.115008180796555
+          },
+          "probability": {
+            "n": 0,
+            "half_multiclass_Brier": null,
+            "raw_log_loss": null,
+            "zero_probability_actual_events": 0,
+            "calibration": "RAW_UNCALIBRATED_UNLESS_ORIGIN_PROCEDURE_EXPLICITLY_CALIBRATED",
+            "reliability": []
+          }
+        },
+        "matched_broad_direction_W0_W1": [
+          {
+            "candidate": "B::B-SIM-pass_td-D2_LEAF::PRIMARY",
+            "control": "W0",
+            "category": "pass_td",
+            "week": "ALL",
+            "scope": "DIFFERENT_HORIZON_TIMING_UNVERIFIED_DEVELOPMENT_DIAGNOSTICS",
+            "matched_cases": 148,
+            "common_decided": 73,
+            "primary_wins": 46,
+            "control_wins": 48,
+            "win_difference": -2,
+            "paired_rate_difference": -0.0273972602739726,
+            "primary_only_wins": 11,
+            "control_only_wins": 13,
+            "common_decided_mask_SHA256": "0cd431f8d689c0480a50bf5a140226edb8efde73257c52447645196903ba302f",
+            "game_uncertainty": {
+              "kind": "GAME_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 42,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.16444063926940639,
+              "high": 0.10670270270270252,
+              "limited_clusters": false,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            },
+            "week_sensitivity": {
+              "kind": "WEEK_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 4,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.10344827586206896,
+              "high": 0.038461538461538464,
+              "limited_clusters": true,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            }
+          },
+          {
+            "candidate": "B::B-SIM-pass_td-D2_LEAF::PRIMARY",
+            "control": "W1",
+            "category": "pass_td",
+            "week": "ALL",
+            "scope": "DIFFERENT_HORIZON_TIMING_UNVERIFIED_DEVELOPMENT_DIAGNOSTICS",
+            "matched_cases": 148,
+            "common_decided": 74,
+            "primary_wins": 46,
+            "control_wins": 47,
+            "win_difference": -1,
+            "paired_rate_difference": -0.013513513513513514,
+            "primary_only_wins": 12,
+            "control_only_wins": 13,
+            "common_decided_mask_SHA256": "f6a1e6ed7e466baec71e40146e8fc41d61ac24aad33e864a936bccf59b589581",
+            "game_uncertainty": {
+              "kind": "GAME_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 42,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.15793287566742945,
+              "high": 0.12162162162162163,
+              "limited_clusters": false,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            },
+            "week_sensitivity": {
+              "kind": "WEEK_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 4,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.034482758620689655,
+              "high": 0.0,
+              "limited_clusters": true,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            }
+          }
+        ],
+        "existing_frozen_own_capacity_views": [
+          {
+            "fraction": 0.5,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 148,
+            "achieved_coverage": 0.30405405405405406,
+            "sides": {
+              "OVER": {
+                "selected": 9,
+                "wins": 6,
+                "losses": 0,
+                "decided": 6,
+                "rate": 1.0
+              },
+              "UNDER": {
+                "selected": 36,
+                "wins": 19,
+                "losses": 13,
+                "decided": 32,
+                "rate": 0.59375
+              },
+              "COMBINED": {
+                "selected": 45,
+                "wins": 25,
+                "losses": 13,
+                "decided": 38,
+                "rate": 0.6578947368421053
+              },
+              "selected_unknown": 7,
+              "native": 45,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              8,
+              9
+            ]
+          },
+          {
+            "fraction": 0.25,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 148,
+            "achieved_coverage": 0.0,
+            "sides": {
+              "OVER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "UNDER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "COMBINED": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "selected_unknown": 0,
+              "native": 0,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "fraction": 0.1,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 148,
+            "achieved_coverage": 0.0,
+            "sides": {
+              "OVER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "UNDER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "COMBINED": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "selected_unknown": 0,
+              "native": 0,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "scope": "Previously scored different-horizon timing-unverified exposed diagnostic; these are NOT newly scored focused Over-policy results. Full-frame game count is not available/selected game support."
+      },
+      "prior_independent_verification": "Receptions D2/HGB named primary own counts and W0/W1 exact common masks previously independently checked at7dc0439. This subtask does not repeat it; pass_td fitting/raw grades not independently reproduced here.",
+      "scientific_limits": [
+        "Original B kickoff-left-limit policy differs from C canonical T90. Latest observed input beforeT90 does not authenticate the original update horizon.",
+        "No new current-query feed or deployment supplied; DEN-PIT closed without forecasts.",
+        "Existing capacity policies are game-origin point-gap diagnostics, not calibrated Over-only gates, website margins or cross-category Top Picks.",
+        "A frozen focused Over-only wrapper needs C exact eligibility, offers, role masks and own-list rule; RB+WR+TE nominees cannot silently define a WR/TE comparison.",
+        "Identical Over bets with identical event/line/side/settlement/outcome-version must settle identically. Own-list rate differences alone are not same-bet paired improvement."
+      ],
+      "category": "pass_td"
+    },
+    {
+      "candidate_id": "B-SIM-pass_td-HGB",
+      "origin_session": "B",
+      "origin_repository": "NickNicky19/NFL-forecasting-V2",
+      "method": "Direct squared-error boosting point",
+      "family_lineage": "HistGradientBoosting squared_error trained on eligible earlier target history; pointmean only, no probability invented",
+      "exact_procedure_id": "hgb-direct-history-controls-v1:squared_error_mean:known-target-time-v1",
+      "history": "H-MULTI",
+      "primary_output": "squared_error_mean",
+      "roles": [
+        "QB"
+      ],
+      "frozen_direction_policy": "STRICT_POINT_VS_LINE",
+      "point_field": "prediction",
+      "exact_source_selectors": {
+        "target": "pass_td",
+        "season": 2026,
+        "history_regime": "H-MULTI",
+        "population": "primary",
+        "objective": [
+          "squared_error_mean"
+        ],
+        "run_id": "v2-hgb-direct-history-controls-v1"
+      },
+      "original_source_packet_commitments": [
+        {
+          "sha256": "98355beac12e048d9add1fd5d826ba153e31043a39e92b064a107985d89b3117",
+          "bytes": 1468,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "a4eab6a7b2b54faa921a4481f0e3c9de55dc3b3ff815cbe1d3eb734af8847613",
+          "bytes": 1512,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "6032ffda0277dc13135a08875ca5967fdbefc99d82245f2200e4107f19c8c1bd",
+          "bytes": 1337,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        },
+        {
+          "sha256": "582624523f758d4bfb455a2366feb214cfc6fa5e3c936a1c8e22563f95b7f5e5",
+          "bytes": 1381,
+          "serializer": "GZIP_JSON_UTF8_OBJECT_ROWS"
+        }
+      ],
+      "shared_frozen_binding": {
+        "packet_source_commit": "f397a9f00ffce7ca7095ffb111dc14b48b71210b",
+        "packet_path": "reports/shared-game-sim-01/B/execution-follow-through-v1/B_ORDINAL_FROZEN_OUTPUTS_V3.json.gz",
+        "packet_bytes": 90346,
+        "packet_SHA256": "4847b6a6152e7db3830f93bf451e27c6127fec274b6631e7c6055bb6daaec60d",
+        "candidate_rows": 148,
+        "available": 90,
+        "status_counts": {
+          "AVAILABLE": 90,
+          "MISSING_FROZEN_ORIGIN_OR_QUERY": 58
+        },
+        "fallback_labels": {
+          "none": 90
+        },
+        "source_clock_labels": {
+          "DECLARED_KICKOFF_LEFT_LIMIT;OBSERVED_LATEST_BEFORE_T90": 88,
+          "DECLARED_KICKOFF_LEFT_LIMIT;SOURCE_AVAILABILITY_PARTIAL_OR_NOT_T90": 2
+        },
+        "primary_T90_labels": {
+          "ORIGINAL_ORIGIN_DIFFERS;C_ADMISSION_REQUIRED": 90
+        },
+        "saved_probability_triples": 0,
+        "saved_mean_siblings": 0,
+        "saved_median_siblings": 0
+      },
+      "law_availability": "NO_ARBITRARY_LINE_PROBABILITY_IN_DELIVERED_PACKET; rec complete-law nominee unavailable because exact query/support binding absent. Point/lower-median products must not fabricate a law.",
+      "old_roster_evidence": {
+        "scope": "Exact primary existing evidence; not new website-frame grades.",
+        "actual_scored_2026_weeks": [
+          5,
+          6,
+          7
+        ],
+        "source": "reports/baselines-coverage-20261031h/probability/w5-w7-cumulative-v1/SCORES.json"
+      },
+      "already_joined_weekly_availability": [
+        {
+          "counts": {
+            "AVAILABLE": 4,
+            "RECORDED_NO_FALLBACK": 4
+          },
+          "week": 4
+        },
+        {
+          "counts": {
+            "AVAILABLE": 30,
+            "RECORDED_NO_FALLBACK": 30
+          },
+          "week": 5
+        },
+        {
+          "counts": {
+            "AVAILABLE": 28,
+            "RECORDED_NO_FALLBACK": 28
+          },
+          "week": 6
+        },
+        {
+          "counts": {
+            "AVAILABLE": 28,
+            "RECORDED_NO_FALLBACK": 28
+          },
+          "week": 7
+        },
+        {
+          "counts": {
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 28
+          },
+          "week": 8
+        },
+        {
+          "counts": {
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 30
+          },
+          "week": 9
+        }
+      ],
+      "later_C_graded_diagnostic": {
+        "C_commit": "0f5859c661c0404b02f0914826cf560f1754ed24",
+        "source_view": "7dc0439ab85f20872355d6af6a53771dfad88bfc/reports/shared-game-sim-01/B/mask-grade-delivery-follow-through-v1/B_REFRESHED_PRODUCT_RECORDS_V1.json",
+        "actual_decided_weeks": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "own_records": {
+          "OVER": {
+            "selected": 51,
+            "wins": 30,
+            "losses": 10,
+            "decided": 40,
+            "rate": 0.75
+          },
+          "UNDER": {
+            "selected": 39,
+            "wins": 24,
+            "losses": 10,
+            "decided": 34,
+            "rate": 0.7058823529411765
+          },
+          "COMBINED": {
+            "selected": 90,
+            "wins": 54,
+            "losses": 20,
+            "decided": 74,
+            "rate": 0.7297297297297297
+          },
+          "eligible": 148,
+          "available": 90,
+          "unavailable": 58,
+          "abstentions": 0,
+          "selected_unknown": 16,
+          "unknown_outcomes": 33,
+          "native": 90,
+          "fallback": 0,
+          "attribution_unknown": 0,
+          "pushes": 0,
+          "voids": 0,
+          "numerical": {
+            "n": 74,
+            "MAE": 0.7142912527660151,
+            "bias": -0.33363770884758587,
+            "RMSE": 0.9363049270822495
+          },
+          "probability": {
+            "n": 0,
+            "half_multiclass_Brier": null,
+            "raw_log_loss": null,
+            "zero_probability_actual_events": 0,
+            "calibration": "RAW_UNCALIBRATED_UNLESS_ORIGIN_PROCEDURE_EXPLICITLY_CALIBRATED",
+            "reliability": []
+          }
+        },
+        "matched_broad_direction_W0_W1": [
+          {
+            "candidate": "B::B-SIM-pass_td-HGB::PRIMARY",
+            "control": "W0",
+            "category": "pass_td",
+            "week": "ALL",
+            "scope": "DIFFERENT_HORIZON_TIMING_UNVERIFIED_DEVELOPMENT_DIAGNOSTICS",
+            "matched_cases": 148,
+            "common_decided": 73,
+            "primary_wins": 53,
+            "control_wins": 48,
+            "win_difference": 5,
+            "paired_rate_difference": 0.0684931506849315,
+            "primary_only_wins": 14,
+            "control_only_wins": 9,
+            "common_decided_mask_SHA256": "0cd431f8d689c0480a50bf5a140226edb8efde73257c52447645196903ba302f",
+            "game_uncertainty": {
+              "kind": "GAME_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 42,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.07697368421052632,
+              "high": 0.2051369863013698,
+              "limited_clusters": false,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            },
+            "week_sensitivity": {
+              "kind": "WEEK_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 4,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.08247422680412371,
+              "high": 0.2692307692307692,
+              "limited_clusters": true,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            }
+          },
+          {
+            "candidate": "B::B-SIM-pass_td-HGB::PRIMARY",
+            "control": "W1",
+            "category": "pass_td",
+            "week": "ALL",
+            "scope": "DIFFERENT_HORIZON_TIMING_UNVERIFIED_DEVELOPMENT_DIAGNOSTICS",
+            "matched_cases": 148,
+            "common_decided": 74,
+            "primary_wins": 54,
+            "control_wins": 47,
+            "win_difference": 7,
+            "paired_rate_difference": 0.0945945945945946,
+            "primary_only_wins": 12,
+            "control_only_wins": 5,
+            "common_decided_mask_SHA256": "f6a1e6ed7e466baec71e40146e8fc41d61ac24aad33e864a936bccf59b589581",
+            "game_uncertainty": {
+              "kind": "GAME_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 42,
+              "draws": 2000,
+              "seed": 661107,
+              "low": 0.0,
+              "high": 0.2054794520547945,
+              "limited_clusters": false,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            },
+            "week_sensitivity": {
+              "kind": "WEEK_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 4,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.01020408163265306,
+              "high": 0.23076923076923078,
+              "limited_clusters": true,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            }
+          }
+        ],
+        "existing_frozen_own_capacity_views": [
+          {
+            "fraction": 0.5,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 148,
+            "achieved_coverage": 0.30405405405405406,
+            "sides": {
+              "OVER": {
+                "selected": 23,
+                "wins": 12,
+                "losses": 4,
+                "decided": 16,
+                "rate": 0.75
+              },
+              "UNDER": {
+                "selected": 22,
+                "wins": 15,
+                "losses": 6,
+                "decided": 21,
+                "rate": 0.7142857142857143
+              },
+              "COMBINED": {
+                "selected": 45,
+                "wins": 27,
+                "losses": 10,
+                "decided": 37,
+                "rate": 0.7297297297297297
+              },
+              "selected_unknown": 8,
+              "native": 45,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              8,
+              9
+            ]
+          },
+          {
+            "fraction": 0.25,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 148,
+            "achieved_coverage": 0.0,
+            "sides": {
+              "OVER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "UNDER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "COMBINED": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "selected_unknown": 0,
+              "native": 0,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "fraction": 0.1,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 148,
+            "achieved_coverage": 0.0,
+            "sides": {
+              "OVER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "UNDER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "COMBINED": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "selected_unknown": 0,
+              "native": 0,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "scope": "Previously scored different-horizon timing-unverified exposed diagnostic; these are NOT newly scored focused Over-policy results. Full-frame game count is not available/selected game support."
+      },
+      "prior_independent_verification": "Receptions D2/HGB named primary own counts and W0/W1 exact common masks previously independently checked at7dc0439. This subtask does not repeat it; pass_td fitting/raw grades not independently reproduced here.",
+      "scientific_limits": [
+        "Original B kickoff-left-limit policy differs from C canonical T90. Latest observed input beforeT90 does not authenticate the original update horizon.",
+        "No new current-query feed or deployment supplied; DEN-PIT closed without forecasts.",
+        "Existing capacity policies are game-origin point-gap diagnostics, not calibrated Over-only gates, website margins or cross-category Top Picks.",
+        "A frozen focused Over-only wrapper needs C exact eligibility, offers, role masks and own-list rule; RB+WR+TE nominees cannot silently define a WR/TE comparison.",
+        "Identical Over bets with identical event/line/side/settlement/outcome-version must settle identically. Own-list rate differences alone are not same-bet paired improvement."
+      ],
+      "category": "pass_td"
+    },
+    {
+      "candidate_id": "B-SIM-pass_td-EMPIRICAL",
+      "origin_session": "B",
+      "origin_repository": "NickNicky19/NFL-forecasting-V2",
+      "method": "Earlier-player empirical median",
+      "family_lineage": "Same-history earlier player/position sample and originalfallback",
+      "exact_procedure_id": "empirical-player-history-control-v1:known-target-time-v1",
+      "history": "H-RECENT",
+      "primary_output": "lower_median",
+      "roles": [
+        "QB"
+      ],
+      "frozen_direction_policy": "STRICT_POINT_VS_LINE",
+      "point_field": "prediction",
+      "exact_source_selectors": {
+        "target": "pass_td",
+        "season": 2026,
+        "history_regime": "H-RECENT",
+        "population": "primary",
+        "product": [
+          "lower_median"
+        ]
+      },
+      "original_source_packet_commitments": [
+        {
+          "sha256": "52d0c4476ac8a3d45b6128fd092b94c73bf6f9a5c9408f2878df8e33e03a513f",
+          "bytes": 7561537,
+          "serializer": "GZIP_CSV_UTF8_DICTREADER"
+        }
+      ],
+      "shared_frozen_binding": {
+        "packet_source_commit": "f397a9f00ffce7ca7095ffb111dc14b48b71210b",
+        "packet_path": "reports/shared-game-sim-01/B/execution-follow-through-v1/B_ORDINAL_FROZEN_OUTPUTS_V3.json.gz",
+        "packet_bytes": 90346,
+        "packet_SHA256": "4847b6a6152e7db3830f93bf451e27c6127fec274b6631e7c6055bb6daaec60d",
+        "candidate_rows": 148,
+        "available": 90,
+        "status_counts": {
+          "AVAILABLE": 90,
+          "MISSING_FROZEN_ORIGIN_OR_QUERY": 58
+        },
+        "fallback_labels": {
+          "none": 90
+        },
+        "source_clock_labels": {
+          "DECLARED_KICKOFF_LEFT_LIMIT;SOURCE_AVAILABILITY_PARTIAL_OR_NOT_T90": 90
+        },
+        "primary_T90_labels": {
+          "CLOCK_FIELDS_NOT_SUFFICIENT_FOR_AUTHENTICATION": 90
+        },
+        "saved_probability_triples": 0,
+        "saved_mean_siblings": 0,
+        "saved_median_siblings": 0
+      },
+      "law_availability": "NO_ARBITRARY_LINE_PROBABILITY_IN_DELIVERED_PACKET; rec complete-law nominee unavailable because exact query/support binding absent. Point/lower-median products must not fabricate a law.",
+      "old_roster_evidence": {
+        "scope": "Exact primary existing evidence; not new website-frame grades.",
+        "actual_scored_2026_weeks": [
+          5,
+          6,
+          7
+        ],
+        "source": "reports/baselines-coverage-20261031h/probability/w5-w7-cumulative-v1/SCORES.json"
+      },
+      "already_joined_weekly_availability": [
+        {
+          "counts": {
+            "AVAILABLE": 4,
+            "RECORDED_NO_FALLBACK": 4
+          },
+          "week": 4
+        },
+        {
+          "counts": {
+            "AVAILABLE": 30,
+            "RECORDED_NO_FALLBACK": 30
+          },
+          "week": 5
+        },
+        {
+          "counts": {
+            "AVAILABLE": 28,
+            "RECORDED_NO_FALLBACK": 28
+          },
+          "week": 6
+        },
+        {
+          "counts": {
+            "AVAILABLE": 28,
+            "RECORDED_NO_FALLBACK": 28
+          },
+          "week": 7
+        },
+        {
+          "counts": {
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 28
+          },
+          "week": 8
+        },
+        {
+          "counts": {
+            "MISSING_FROZEN_ORIGIN_OR_QUERY": 30
+          },
+          "week": 9
+        }
+      ],
+      "later_C_graded_diagnostic": {
+        "C_commit": "0f5859c661c0404b02f0914826cf560f1754ed24",
+        "source_view": "7dc0439ab85f20872355d6af6a53771dfad88bfc/reports/shared-game-sim-01/B/mask-grade-delivery-follow-through-v1/B_REFRESHED_PRODUCT_RECORDS_V1.json",
+        "actual_decided_weeks": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "own_records": {
+          "OVER": {
+            "selected": 34,
+            "wins": 19,
+            "losses": 8,
+            "decided": 27,
+            "rate": 0.7037037037037037
+          },
+          "UNDER": {
+            "selected": 56,
+            "wins": 26,
+            "losses": 21,
+            "decided": 47,
+            "rate": 0.5531914893617021
+          },
+          "COMBINED": {
+            "selected": 90,
+            "wins": 45,
+            "losses": 29,
+            "decided": 74,
+            "rate": 0.6081081081081081
+          },
+          "eligible": 148,
+          "available": 90,
+          "unavailable": 58,
+          "abstentions": 0,
+          "selected_unknown": 16,
+          "unknown_outcomes": 33,
+          "native": 90,
+          "fallback": 0,
+          "attribution_unknown": 0,
+          "pushes": 0,
+          "voids": 0,
+          "numerical": {
+            "n": 74,
+            "MAE": 0.7702702702702703,
+            "bias": -0.5,
+            "RMSE": 1.0966780305553232
+          },
+          "probability": {
+            "n": 0,
+            "half_multiclass_Brier": null,
+            "raw_log_loss": null,
+            "zero_probability_actual_events": 0,
+            "calibration": "RAW_UNCALIBRATED_UNLESS_ORIGIN_PROCEDURE_EXPLICITLY_CALIBRATED",
+            "reliability": []
+          }
+        },
+        "matched_broad_direction_W0_W1": [
+          {
+            "candidate": "B::B-SIM-pass_td-EMPIRICAL::PRIMARY",
+            "control": "W0",
+            "category": "pass_td",
+            "week": "ALL",
+            "scope": "DIFFERENT_HORIZON_TIMING_UNVERIFIED_DEVELOPMENT_DIAGNOSTICS",
+            "matched_cases": 148,
+            "common_decided": 73,
+            "primary_wins": 44,
+            "control_wins": 48,
+            "win_difference": -4,
+            "paired_rate_difference": -0.0547945205479452,
+            "primary_only_wins": 9,
+            "control_only_wins": 13,
+            "common_decided_mask_SHA256": "0cd431f8d689c0480a50bf5a140226edb8efde73257c52447645196903ba302f",
+            "game_uncertainty": {
+              "kind": "GAME_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 42,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.18424812030075186,
+              "high": 0.05970149253731343,
+              "limited_clusters": false,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            },
+            "week_sensitivity": {
+              "kind": "WEEK_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 4,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.1134020618556701,
+              "high": 0.038461538461538464,
+              "limited_clusters": true,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            }
+          },
+          {
+            "candidate": "B::B-SIM-pass_td-EMPIRICAL::PRIMARY",
+            "control": "W1",
+            "category": "pass_td",
+            "week": "ALL",
+            "scope": "DIFFERENT_HORIZON_TIMING_UNVERIFIED_DEVELOPMENT_DIAGNOSTICS",
+            "matched_cases": 148,
+            "common_decided": 74,
+            "primary_wins": 45,
+            "control_wins": 47,
+            "win_difference": -2,
+            "paired_rate_difference": -0.02702702702702703,
+            "primary_only_wins": 10,
+            "control_only_wins": 12,
+            "common_decided_mask_SHA256": "f6a1e6ed7e466baec71e40146e8fc41d61ac24aad33e864a936bccf59b589581",
+            "game_uncertainty": {
+              "kind": "GAME_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 42,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.1506849315068493,
+              "high": 0.09090909090909091,
+              "limited_clusters": false,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            },
+            "week_sensitivity": {
+              "kind": "WEEK_BLOCK_BOOTSTRAP95_DESCRIPTIVE",
+              "clusters": 4,
+              "draws": 2000,
+              "seed": 661107,
+              "low": -0.11538461538461539,
+              "high": 0.07407407407407407,
+              "limited_clusters": true,
+              "multiplicity": "UNADJUSTED_EXPOSED_DESCRIPTIVE;NOT_CONFIRMATORY_SUPERIORITY"
+            }
+          }
+        ],
+        "existing_frozen_own_capacity_views": [
+          {
+            "fraction": 0.5,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 148,
+            "achieved_coverage": 0.30405405405405406,
+            "sides": {
+              "OVER": {
+                "selected": 12,
+                "wins": 7,
+                "losses": 2,
+                "decided": 9,
+                "rate": 0.7777777777777778
+              },
+              "UNDER": {
+                "selected": 33,
+                "wins": 19,
+                "losses": 10,
+                "decided": 29,
+                "rate": 0.6551724137931034
+              },
+              "COMBINED": {
+                "selected": 45,
+                "wins": 26,
+                "losses": 12,
+                "decided": 38,
+                "rate": 0.6842105263157895
+              },
+              "selected_unknown": 7,
+              "native": 45,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              8,
+              9
+            ]
+          },
+          {
+            "fraction": 0.25,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 148,
+            "achieved_coverage": 0.0,
+            "sides": {
+              "OVER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "UNDER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "COMBINED": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "selected_unknown": 0,
+              "native": 0,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "fraction": 0.1,
+            "policy": "CATEGORY_GAME_ORIGIN_CAP_STABLE_CASE_ID",
+            "ranking": "POINT_GAP_DIAGNOSTIC_NOT_PROBABILITY_OR_TOPPICKS",
+            "eligible_board": 148,
+            "achieved_coverage": 0.0,
+            "sides": {
+              "OVER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "UNDER": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "COMBINED": {
+                "selected": 0,
+                "wins": null,
+                "losses": null,
+                "decided": 0,
+                "rate": null
+              },
+              "selected_unknown": 0,
+              "native": 0,
+              "fallback": 0,
+              "abstentions": 0,
+              "pushes": 0,
+              "voids": 0
+            },
+            "zero_selection_weeks": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "scope": "Previously scored different-horizon timing-unverified exposed diagnostic; these are NOT newly scored focused Over-policy results. Full-frame game count is not available/selected game support."
+      },
+      "prior_independent_verification": "Receptions D2/HGB named primary own counts and W0/W1 exact common masks previously independently checked at7dc0439. This subtask does not repeat it; pass_td fitting/raw grades not independently reproduced here.",
+      "scientific_limits": [
+        "Original B kickoff-left-limit policy differs from C canonical T90. Latest observed input beforeT90 does not authenticate the original update horizon.",
+        "No new current-query feed or deployment supplied; DEN-PIT closed without forecasts.",
+        "Existing capacity policies are game-origin point-gap diagnostics, not calibrated Over-only gates, website margins or cross-category Top Picks.",
+        "A frozen focused Over-only wrapper needs C exact eligibility, offers, role masks and own-list rule; RB+WR+TE nominees cannot silently define a WR/TE comparison.",
+        "Identical Over bets with identical event/line/side/settlement/outcome-version must settle identically. Own-list rate differences alone are not same-bet paired improvement."
+      ],
+      "category": "pass_td"
+    }
+  ],
+  "policy_separation": "M2, INFORMATION-SKILL, opportunity and TabICLv2 are distinct products; none is inserted as a reception/pass_td alias or new nominee by this scoped handoff. No completed fit is rerun.",
+  "delivery": "No DEN-PIT packet exists per latest owner instruction; actual recovered forecast artifacts must be bound before delivered-output verification. Static compatibility checks remain complete.",
+  "scope": "Metadata/count rendering of already-retained nominated outputs and results only. No outcome-source rows, case ordinal lists, forecast rows, model state or private locators published. No scoring, join, fit, inference, source acquisition or network request.",
+  "resource": {
+    "controlled_process_CPU_seconds": 0.106333312,
+    "conservative_preparation_reporting_CPU_seconds": 0.5,
+    "CPU_guard_seconds": 3,
+    "new_fits": 0,
+    "new_joins": 0,
+    "new_grades": 0,
+    "HTTP_requests": 0,
+    "account": "Existing B reporting/retained-contribution scope only; no closed DEN-PIT delivery or peer scientific balance transfer; overhead incomplete.",
+    "preparation_failures": [
+      "One extra closing parenthesis in metadata-report helper caused SyntaxError before any report write; corrected formatting only, no model/join/grade executed.",
+      "Final metadata-shape check expected a top-level category field; field copied from unchanged freeze to make report self-contained. No calculation or source row changed."
+    ]
+  }
+}

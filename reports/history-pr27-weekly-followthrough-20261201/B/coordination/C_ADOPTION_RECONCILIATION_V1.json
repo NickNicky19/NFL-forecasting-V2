@@ -1,0 +1,375 @@
+{
+  "id": "B-C-WEEKLY-ADOPTION-RECONCILIATION-v1",
+  "UTC": "2026-12-01T21:23:49.786908+00:00",
+  "C_examined_commit": "39955f55b4eb4de2c74763b845330551a9af934b",
+  "B_controlling_commit": "27c5d956a3e64ae10569a3e580f264acaf3d3e10",
+  "actual_B_adoption": "NOT_YET_EXACT_V2_IN_C_EXAMINED_RECEIPT;C_STILL_REFERENCES_AC4D",
+  "checked_C_bodies": [
+    {
+      "path": "reports/abc-championship/weekly-forecast-20261201/README.md",
+      "bytes": 15493,
+      "SHA256": "e46658c821e670133a12dc7c7b6aad7d7ca52ae25861bfa86a63226738c1246f"
+    },
+    {
+      "path": "reports/abc-championship/weekly-forecast-20261201/REMAINING_DECISION.json",
+      "bytes": 17742,
+      "SHA256": "2274dfcfb2aa260c0b402840d8df23f34ba65766ff076c6c85d01d74a8f79e11"
+    },
+    {
+      "path": "reports/abc-championship/weekly-forecast-20261201/ORIGINS.json",
+      "bytes": 42027,
+      "SHA256": "649998e07e60db65671680b66581082e35e2d4bb2267e4ac5a0cbeb98a9adf68"
+    },
+    {
+      "path": "reports/abc-championship/weekly-forecast-20261201/CAPTURE_CONTRACT.json",
+      "bytes": 7168,
+      "SHA256": "5b97fc4be1aeb27ee176883088447caa6cb4ba42fe1aca94d8cfa8879171fcaf"
+    },
+    {
+      "path": "reports/abc-championship/weekly-forecast-20261201/B_VERIFICATION_INPUTS.json",
+      "bytes": 1158,
+      "SHA256": "4ac20955696ca7e83b5bc8e9b21f64e3cb238f05ef8385baa443d80ad2091869"
+    },
+    {
+      "path": "reports/abc-championship/weekly-forecast-20261201/PRODUCER_READINESS.json",
+      "bytes": 1245,
+      "SHA256": "0a0744465687fffe612dffde0310d3b6138f7e63b46d75107f4686e95c4b5c8f"
+    },
+    {
+      "path": "reports/abc-championship/weekly-forecast-20261201/ACCOUNTING.json",
+      "bytes": 8759,
+      "SHA256": "7419a5b7bd293b54f11134154abd5285adb2aeae7323f1f25ade3d4aa0549158"
+    },
+    {
+      "path": "reports/abc-championship/weekly-forecast-20261201/WEEKLY_ROSTER.json",
+      "bytes": 85706,
+      "SHA256": "fa49339528cd43b33d1a5aed227ec9e06ea5d9f3ad174a258a8d278f900d4565"
+    },
+    {
+      "path": "reports/abc-championship/weekly-forecast-20261201/SOURCE_RECEIPTS.json",
+      "bytes": 15586,
+      "SHA256": "6e3dbdf66102b7a4f1ac417cfc39048ce657287252c676e5f8019488ac6ab856"
+    }
+  ],
+  "scoped_metadata_assertions": 25,
+  "checks": [
+    "EXACT_C_BODY_README.md",
+    "EXACT_C_BODY_REMAINING_DECISION.json",
+    "EXACT_C_BODY_ORIGINS.json",
+    "EXACT_C_BODY_CAPTURE_CONTRACT.json",
+    "EXACT_C_BODY_B_VERIFICATION_INPUTS.json",
+    "EXACT_C_BODY_PRODUCER_READINESS.json",
+    "EXACT_C_BODY_ACCOUNTING.json",
+    "EXACT_C_BODY_WEEKLY_ROSTER.json",
+    "EXACT_C_BODY_SOURCE_RECEIPTS.json",
+    "C_TWELVE_B_SLOTS_PRESENT",
+    "C_B_PRIMARY_ID_OUTPUT_pass_yd",
+    "C_B_PRIMARY_ID_OUTPUT_pass_td",
+    "C_B_PRIMARY_ID_OUTPUT_pass_cmp",
+    "C_B_PRIMARY_ID_OUTPUT_pass_att",
+    "C_B_PRIMARY_ID_OUTPUT_pass_int",
+    "C_B_PRIMARY_ID_OUTPUT_rush_yd",
+    "C_B_PRIMARY_ID_OUTPUT_rush_att",
+    "C_B_PRIMARY_ID_OUTPUT_rec",
+    "C_B_PRIMARY_ID_OUTPUT_rec_yd",
+    "C_B_PRIMARY_ID_OUTPUT_rush_rec_yd",
+    "C_B_PRIMARY_ID_OUTPUT_anytime_td",
+    "C_B_PRIMARY_ID_OUTPUT_nick-chart-ppr-v1",
+    "C_REQUEST_NOT_GRANT",
+    "C_T30_T15_FIRST_GAME_FROZEN",
+    "TWO_PREPARED_WITNESSES_FIT_EXISTING_BODY_GUARDS"
+  ],
+  "roster_alignment": [
+    {
+      "category": "pass_yd",
+      "procedure": "B-SIM-pass_yd-D2_LEAF",
+      "original_output": "mean",
+      "typed_output": "MEAN_POINT",
+      "B_challengers": [],
+      "C_older_challengers": []
+    },
+    {
+      "category": "pass_td",
+      "procedure": "B-SIM-pass_td-D2_LEAF",
+      "original_output": "lower_median",
+      "typed_output": "LOWER_MEDIAN_POINT",
+      "B_challengers": [
+        "B-SIM-pass_td-HGB"
+      ],
+      "C_older_challengers": [
+        "B-SIM-pass_td-HGB"
+      ]
+    },
+    {
+      "category": "pass_cmp",
+      "procedure": "B-SIM-pass_cmp-R3_FTN_LEAF",
+      "original_output": "exact_count_law",
+      "typed_output": "COUNT_LAW",
+      "B_challengers": [
+        "B-SIM-pass_cmp-DIRECT_GLM"
+      ],
+      "C_older_challengers": [
+        "B-SIM-pass_cmp-SKILL_R0_MIX"
+      ]
+    },
+    {
+      "category": "pass_att",
+      "procedure": "B-SIM-pass_att-C02_LEAF",
+      "original_output": "lower_median",
+      "typed_output": "LOWER_MEDIAN_POINT",
+      "B_challengers": [],
+      "C_older_challengers": []
+    },
+    {
+      "category": "pass_int",
+      "procedure": "B-SIM-pass_int-C02_LEAF",
+      "original_output": "lower_median",
+      "typed_output": "LOWER_MEDIAN_POINT",
+      "B_challengers": [],
+      "C_older_challengers": []
+    },
+    {
+      "category": "rush_yd",
+      "procedure": "B-SIM01-9e315e876799c2e77d",
+      "original_output": "absolute_error_point",
+      "typed_output": "ABSOLUTE_LOSS_POINT",
+      "B_challengers": [],
+      "C_older_challengers": []
+    },
+    {
+      "category": "rush_att",
+      "procedure": "B-SIM01-6bac0483d2935fa2c3",
+      "original_output": "lower_median",
+      "typed_output": "LOWER_MEDIAN_POINT",
+      "B_challengers": [],
+      "C_older_challengers": []
+    },
+    {
+      "category": "rec",
+      "procedure": "B-SIM01-2d9fb1d864929a32c4",
+      "original_output": "mean",
+      "typed_output": "MEAN_POINT",
+      "B_challengers": [],
+      "C_older_challengers": [
+        "B-SIM01-c0b1b9acab53581d97"
+      ]
+    },
+    {
+      "category": "rec_yd",
+      "procedure": "B-SIM01-42da71d8bb5df4f101",
+      "original_output": "lower_median",
+      "typed_output": "LOWER_MEDIAN_POINT",
+      "B_challengers": [],
+      "C_older_challengers": []
+    },
+    {
+      "category": "rush_rec_yd",
+      "procedure": "B-SIM01-2e4ee2f3e48fa5acd5",
+      "original_output": "lower_median",
+      "typed_output": "LOWER_MEDIAN_POINT",
+      "B_challengers": [],
+      "C_older_challengers": []
+    },
+    {
+      "category": "anytime_td",
+      "procedure": "B-SIM01-7c0f4afad04b58e53f",
+      "original_output": "event_probability",
+      "typed_output": "EVENT_PROBABILITY",
+      "B_challengers": [],
+      "C_older_challengers": []
+    },
+    {
+      "category": "nick-chart-ppr-v1",
+      "procedure": "B-SIM01-b0c10fe4c98abf87b3",
+      "original_output": "lower_median",
+      "typed_output": "LOWER_MEDIAN_POINT",
+      "B_challengers": [],
+      "C_older_challengers": []
+    }
+  ],
+  "roster_action": "Keep all twelve matching primary IDs/output siblings. Replace C older B challenger list (SKILL_R0_MIX/reception law) with the exact two B27c5 challengers, not a union.",
+  "budget": {
+    "B_controlling": "reports/history-repair-weekly-20261201/B/C_CONSOLIDATED_UNCOVERED_PACKAGE_V2.json",
+    "cycles": 2,
+    "per_cycle_joint_CPU_wall": [
+      90,
+      600
+    ],
+    "B_producer_CPU_wall": [
+      75,
+      510
+    ],
+    "separate_C_reviewer_and_grading_CPU_wall": [
+      15,
+      90
+    ],
+    "included_completion_CPU_wall": [
+      30,
+      180
+    ],
+    "fits_per_cycle": 13,
+    "fits_total": 26,
+    "thirteenth": "Required B0 companion for primary FTN B2 fallback; current reuse not proved. Routine frozen origin production is not a restart of the closed unsuccessful FTN information experiment.",
+    "effective_limits_requested": {
+      "max_threads": 2,
+      "RSS_bytes": 2147483648,
+      "peak_private_bytes": 268435456,
+      "retained_private_bytes": 67108864,
+      "public_safe_bytes_per_cycle": 33554432,
+      "handoff_body_reads_per_cycle": 33,
+      "metadata_reads_per_cycle": 4,
+      "input_bytes_per_cycle": 33554432
+    },
+    "C_older_B_account": {
+      "id": "B-WEEKLY-NATIVE",
+      "owner": "B native research producer",
+      "cycles": 4,
+      "per_cycle": {
+        "CPU_s": 360,
+        "active_wall_s": 2400,
+        "included_CPU_wall_reserve": [
+          75,
+          360
+        ],
+        "retained_MiB": 16,
+        "max_simultaneous_new_MiB": 64
+      },
+      "aggregate": {
+        "CPU_s": 1440,
+        "active_wall_s": 9600,
+        "retained_MiB": 64,
+        "peak_MiB_including_prior_retention": 112
+      },
+      "fit_cap_per_cycle": 12,
+      "fit_cap_total": 48,
+      "RSS_bytes": 1288490188,
+      "ops_per_cycle": "At most 12 logical / 18 wire no-cost requests on the existing permitted owner routes (32 MiB raw, 64 MiB transient-inclusive footprint). Up to 4 batches, 6 persistence stages and 12 exact readbacks, one validated weekly artifact per distinct frozen recipe/target. First use compatible already-fitted outputs; no forced fits. One write per original.",
+      "cost_basis": "Planning ceiling for routine native inference/refits; the complete owner-specific upcoming fit cost is unmeasured. Owner binds its current account, per-method cost and available source bytes before compute. Use a compatible existing funded route first; the request covers only its uncovered component and does not add twice.",
+      "scope": "B's frozen native QB/completion and other supported nominees. C is B's independent reviewer. No TabICL, FTN or other closed-pilot restarts."
+    },
+    "C_older_intake": {
+      "id": "WEEKLY-INTAKE-AND-GRADING",
+      "owner": "C canonical research intake and independent check of B",
+      "cycles": 4,
+      "per_cycle": {
+        "CPU_s": 60,
+        "active_wall_s": 600,
+        "included_CPU_wall_reserve": [
+          15,
+          120
+        ],
+        "retained_MiB": 4,
+        "max_simultaneous_new_MiB": 32
+      },
+      "aggregate": {
+        "CPU_s": 240,
+        "active_wall_s": 2400,
+        "retained_MiB": 16,
+        "peak_MiB_including_prior_retention": 44
+      },
+      "fit_cap_per_cycle": 0,
+      "ops_per_cycle": "No new source collection. Up to 24 approved owner receipt/file reads, 2 score versions and 2 indexed aggregate publications per week. Ingest original bytes and their authenticated evidence, after finality grade own lists, unknowns and matched cases. Outcomes received after the review cutoff append through the seven-day follow-up.",
+      "cost_basis": "Two authentic site archives graded in 0.65 CPU s; two-category retained-margin comparison in 4.47 CPU s. Allow for weekly multilateral intake, source/clock checks, reporting and disparities in future volume."
+    },
+    "required_action": "C maps/replaces the B and overlapping B-review portion once with controlling V2. Do not add the older four-cycle360/2400 account or duplicate-charge the joint reviewer. Actual opened authority remains unobserved; applicable stricter owner/global controls still bind."
+  },
+  "review_owner": {
+    "C_named_in_existing_roster": true,
+    "active_joint_reviewer_account": false,
+    "needed": "C acknowledges named executor and per-cycle15/90 subaccount inside90/600; B self-check is not independent."
+  },
+  "origin": {
+    "Website_landed_registration_parent_verified": "420fb9d390a1c84d11ed5a67d027d75fcf031117",
+    "Website_week13_whole_slate": {
+      "preparation_UTC": "2026-12-02T14:06:00Z",
+      "cutoff_UTC": "2026-12-02T14:30:00Z",
+      "issuance_deadline_UTC": "2026-12-02T16:00:00Z",
+      "scope": "Root-verified config/weekly-comparison-v1.json; B/C common adoption and source eligibility still require exact binding."
+    },
+    "C_first_game": {
+      "preparation": "2026-12-04T00:15:00Z",
+      "model_query_draft_target": "2026-12-04T00:30:00Z",
+      "preissue_site_admission_target": "2026-12-04T00:40:00Z",
+      "last_input": "2026-12-04T00:45:00Z",
+      "immutable_original_and_server": "2026-12-04T01:00:00Z",
+      "maximum_mean_expiry": "2026-12-04T01:10:00Z",
+      "kickoff": "2026-12-04T01:15:00Z"
+    },
+    "disposition": "DIFFERENT_REGISTERED_ORIGINS_NOT_EQUIVALENT",
+    "proposal": "Adopt Website Wednesday whole-slate origin for B/Website and compatible C native products only after owner compatibility/source receipts. Preserve C M3 T30/T15 first-game route separately; do not silently import its later inputs into the Wednesday comparison."
+  },
+  "current_input_route": {
+    "permitted_description": {
+      "source": "B registered research owner, ordinary native route and existing export index. research-checks.yml is a check job.",
+      "trigger": "Owner on-demand capture under the frozen native update rule and approved per-cycle account. Independent B product review is C's responsibility."
+    },
+    "actual_upcoming_B_source_query_model_packet": "NOT_BOUND_IN_C_RECEIPT",
+    "next_action": "Source/contract owner supplies actual reopenable upcoming source/query and model-or-fit-design bodies with identity, freshness, source-clock and durable-retention bindings. Ordinary native route is a description, not qualified bytes. No late-line attachment or inherited horizon relabel."
+  },
+  "historical_review": {
+    "state": "PREPARED_PRIVATE_BODIES;B_ROW_CHECK_PENDING",
+    "packages": [
+      {
+        "policy": "OVER_THEN_CAP",
+        "sha256": "04358570c74174277e35bad7d23f72f5b1275d0e5dbfe49ce6d04bb7db8a33fa",
+        "bytes": 1290052,
+        "decoded": 8584546,
+        "raw_procedure_rows": 12544,
+        "lists": 88
+      },
+      {
+        "policy": "EXISTING_CAP_THEN_OVER",
+        "sha256": "7e26f50d9e232998de85181a983e7472546ce1eee5ec7b61894ccf8e0d0d24d1",
+        "bytes": 1286674,
+        "decoded": 8439632,
+        "raw_procedure_rows": 12544,
+        "lists": 88
+      }
+    ],
+    "no_raw_rows_opened_by_B": true,
+    "C_older_request": {
+      "id": "B-RETAINED-ROW-LIST-VERIFICATION",
+      "owner": "B checks allowed artifact; C only executes where restricted data must stay",
+      "cycles": 1,
+      "CPU_s": 15,
+      "active_wall_s": 120,
+      "included_CPU_wall_reserve": [
+        5,
+        30
+      ],
+      "retained_MiB": 2,
+      "peak_MiB_including_retained": 32,
+      "fit_cap": 0,
+      "RSS_bytes": 1073741824,
+      "inputs": "Two prepared private witnesses, 1,290,052 and 1,286,674 bytes (decoded 8,584,546 and 8,439,632). Reopen sequentially. B's limits 8 MiB compressed / 32 MiB decoded / 32 MiB working. No source GET. One aggregate response/reopen.",
+      "reason": "B's existing reporting assertions and delivered-packet account do not cover this new historical verification. Preserve prior 2,785 assertions. C running B code counts as data-local arithmetic; B reviews permitted results. No new A row access."
+    },
+    "B_controlling_request_CPU_wall": [
+      30,
+      180
+    ],
+    "action": "Prepared two-target bodies now fit existing8MiBcompressed/32MiBdecode bounds. Reuse them, with actual frozen lists/schema checks, under one reopened C-data-local/B-authored stage; C records executor/receipt, B reviews permitted output. Replace old15/120 proposal rather than add. No repeat old2785 or new85,676 summary assertions."
+  },
+  "coordination": {
+    "existing_thread": "https://github.com/NickNicky19/NFL-forecasting-NGS-C/pull/65",
+    "discussion_checked": "TOP_LEVEL_CONVERSATION_FETCH_ONCE;EMPTY",
+    "dispatch": "NOT_SENT_BY_THIS_AGENT;root reviews exact message before posting",
+    "scope": "Coordination only; no PR65 merge, simulator restart, workflow dispatch or cross-repository write permission"
+  },
+  "resource": {
+    "GitHub_GETs": 13,
+    "metadata_assertion_CPU_seconds": 0.0012994470000000022,
+    "metadata_assertion_wall_seconds": 0.0012990359991817968,
+    "source_rows_or_NFL_GETs": 0,
+    "new_fits": 0,
+    "new_forecasts": 0,
+    "new_canonical_grades": 0,
+    "private_body_reads": 0,
+    "closed_balance_transfer": false,
+    "limitations": "Selected local assertion meter only; plugin/shell/preparation/assistant overhead incomplete.",
+    "preserved_failures": [
+      "First diagnostic roster-print helper incorrectly excluded unsupportedPPR and stopped withKeyError; corrected metadata-only projection. No canonical record or score changed."
+    ]
+  },
+  "limits": "This is metadata/source-contract reconciliation, not C acknowledgement, actual grant, data-local execution, independent original-row or model-fit verification."
+}

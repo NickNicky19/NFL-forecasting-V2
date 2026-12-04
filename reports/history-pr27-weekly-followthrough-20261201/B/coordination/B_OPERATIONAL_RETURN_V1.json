@@ -1,0 +1,172 @@
+{
+  "id": "B-W13-W14-OWNER-OPERATIONAL-RETURN-v1",
+  "UTC": "2026-12-01T21:50:18.676054+00:00",
+  "state": "TIMING_COHORT_ACK_AND_PREPARED_KERNEL;NUMERICAL_EXECUTION_NOT_OPEN",
+  "owner": "B retains own producer execution; no lease transfer",
+  "reply_to": {
+    "commit": "17403c7314259e2c9b9214d55156b5b57d603095",
+    "path": "reports/abc-championship/weekly-forecast-20261201/owner-binding-v2/OWNER_ORIGIN_HANDOFF.json",
+    "comment": "https://github.com/NickNicky19/NFL-forecasting-NGS-C/pull/65#issuecomment-7326179492"
+  },
+  "owner_binding_due_UTC": "2026-12-02T13:45:00Z",
+  "controlling_request": {
+    "commit": "27c5d956a3e64ae10569a3e580f264acaf3d3e10",
+    "path": "reports/history-repair-weekly-20261201/B/C_CONSOLIDATED_UNCOVERED_PACKAGE_V2.json",
+    "cycles": 2,
+    "fit_cap_per_cycle": 13,
+    "fit_total": 26,
+    "B0_companion": "Required within13, not an extra fit or failed-FTN restart",
+    "nominees": "Unchanged12category states plus onlypassTDHGB and completionDIRECT_GLM challengers; no SKILL_R0/reception-law additions"
+  },
+  "account": {
+    "joint_cycle_CPU_wall": [
+      90,
+      600
+    ],
+    "B_producer_CPU_wall": [
+      75,
+      510
+    ],
+    "B_reserve_included": [
+      20,
+      120
+    ],
+    "C_separate_reviewer_CPU_wall": [
+      15,
+      90
+    ],
+    "C_reserve_included": [
+      10,
+      60
+    ],
+    "C_review_owner": "C accepted this role and split at17403",
+    "active_receipt": null,
+    "old_DEN_balance": "Closed25CPU/540wall/4operations contributes no spend authority"
+  },
+  "limits": {
+    "worker": 1,
+    "prepared_empirical_actual_threads": 1,
+    "other_learned_max_threads_requested": 2,
+    "RSS_maximum_bytes": 2147483648,
+    "retained_private_maximum_bytes": 67108864,
+    "peak_private_including_retained_bytes": 268435456,
+    "input_bytes_per_cycle": 33554432,
+    "handoff_reads_per_cycle": 33,
+    "metadata_reads_per_cycle": 4,
+    "effective": "These are controlling-request ceilings and prepared controller gates, not an active running account. Lower actual approved/global bounds must be explicit and whole path must fit before launch."
+  },
+  "origins": {
+    "Website_Wednesday": {
+      "registration": "NFL-WEEKLY-COMPARISON-20261201-v1",
+      "W13_cutoff": "2026-12-02T14:30:00Z",
+      "W13_persist_by": "2026-12-02T16:00:00Z",
+      "B_status": "Recognized separate whole-board reference. No complete B board or first-six claim; no second funded numerical run is assumed."
+    },
+    "Thursday": {
+      "contract": "COMMON-ASOF-T30-ISSUE-T15-v1",
+      "B_ack": "Accept clock/cohort as proposed pre-outcome research target, conditional on exact source/native-horizon/consumer admission; not an assertion all13 current paths are executable.",
+      "W13": {
+        "event": "401873096",
+        "prepare": "2026-12-04T00:15:00Z",
+        "cutoff": "2026-12-04T00:45:00Z",
+        "persist_by": "2026-12-04T01:00:00Z",
+        "kickoff": "2026-12-04T01:15:00Z"
+      },
+      "W14": {
+        "event": "401873109",
+        "prepare": "2026-12-11T00:15:00Z",
+        "cutoff": "2026-12-11T00:45:00Z",
+        "persist_by": "2026-12-11T01:00:00Z",
+        "kickoff": "2026-12-11T01:15:00Z"
+      },
+      "source_scope": "Event/kickoff bindings are C-proposed until actual source requalification. Do not inherit M3 expiry for B; B expiry must be bound explicitly. One funded origin per weekly cycle unless exact compatible reuse/update is separately covered; no extra fit or rolling event."
+    },
+    "early": "Existing early Website W13 reference is separate SHADOW; never promote or relabel it."
+  },
+  "actual_runner": {
+    "id": "B-EMPIRICAL-CURRENT-ADAPTER-BINDING-v1",
+    "candidate_id": "B-SIM01-42da71d8bb5df4f101",
+    "origin": "B",
+    "target": "rec_yd",
+    "procedure_id": "empirical-player-history-control-v1:known-target-time-v1",
+    "history_policy_id": "H-RECENT",
+    "product": "LOWER_MEDIAN_POINT",
+    "state": "CURRENT_CAPABLE_KERNEL_PREPARED_NOT_CURRENT_SOURCE_OR_EXECUTION_READY",
+    "adapter": {
+      "path": "nfl_v2/empirical_current_adapter.py",
+      "bytes": 19653,
+      "SHA256": "68a4684f66b323c13c9f8b2cd84e66e1cd867db9c5fa85d0237ffdb52845bfb9"
+    },
+    "kernel": {
+      "path": "nfl_v2/empirical_benchmark.py",
+      "bytes": 24136,
+      "SHA256": "53ea90595bdc83a11289ef4daeec795b0bb320ce23b8c8ee8dddcdb6ca88d085",
+      "changed": false
+    },
+    "mechanism": "Unchanged prefix lower median from own eligible history; same-position pool if none, literal0 if neither; no optimization fit.",
+    "availability": "max(original kickoff+7days, actual source available clock, actual observed clock), strictly before frozen origin. Future source metadata gates do not authenticate earlier publication.",
+    "source": "Original NFLverse basic weekly stats + games only, exact2025/2026stats andgames body commitments; source-owner qualified normalized view with explicit stable namespace. No automatic GSIS/Sleeper/ESPN conversion. Website/Sleeper numerical values are not substitutes.",
+    "conditioning": "Retained appearance/stat-row conditional product; not participation/starter probability. Exact frozen roster conditioning/native-horizon IDs retained.",
+    "account": "Genuinely opened controllingV2 Bproducer account externally verified; max75CPU/510controlledwall with20CPU/120wall completion reserve. CLI mechanically binds typed receipt/hash, not user approval.",
+    "runtime": {
+      "worker": 1,
+      "threads": 1,
+      "maximum_RSS_bytes": 2147483648,
+      "maximum_input_body_bytes": 33554432,
+      "maximum_retained_private_bytes": 67108864,
+      "maximum_peak_private_bytes": 268435456,
+      "effective": "Actual supplied account may be narrower and is enforced; no allowance created."
+    },
+    "retention": "SafeJSON state+typed values+attempt+selfcheck, exclusive private recipient path bound by SHA and reopening; local fsync is not server persistence/offhost durability.",
+    "frozen_roster_changed": false,
+    "other_nominees": "Not implemented by this one-product adapter; every other expected case remains explicitly UNAVAILABLE if supplied to it.",
+    "handoff": "Use existing weekly_producer assemble and genuine source/catalog/consumer/server/independent checks. Kernel/adaptor/source/query/receipt hashes require C/Website preissue admission. No whole13-fit-family readiness claim.",
+    "remaining": [
+      "Actual source and query supplier/identity bridge and current body admission",
+      "Actual opened account/complete path and approved durable recipient",
+      "C/Website native-horizon/current consumer admission and genuine server proof",
+      "Actual current packet independent review; software self-check is not independent NFL verification"
+    ],
+    "source_interface_version": "B-EMPIRICAL-REC-YD-CURRENT-ADAPTER-v1",
+    "exact_execution_recipe_id": "empirical-player-history-control-v1:known-target-time-v1::B-EMPIRICAL-REC-YD-CURRENT-ADAPTER-v1",
+    "parent_procedure_id": "empirical-player-history-control-v1:known-target-time-v1",
+    "export_adapter": {
+      "path": "nfl_v2/weekly_producer.py",
+      "SHA256": "69592586d0c54260aaf3be47ba0d7f968f8124e9695afaec6b40167afe19eb56",
+      "gate": "New wrapper hash must occur in the actual C/Website common-origin admission receipt; old native-horizon admission alone cannot qualify it. Actual wrapper bytes must be reopened in the artifact manifest."
+    }
+  },
+  "actual_source": {
+    "state": "NOT_CURRENT_QUALIFIED",
+    "supplier": "B approved NFLverse basic-statistics source family; actual current supplier/body/identity bridge and receipt not bound",
+    "required_bodies": [
+      "stats_player_week_2025.csv",
+      "stats_player_week_2026.csv",
+      "games.csv"
+    ],
+    "existing_evidence": "Retained approved historical source-family receipts and exact code are available; old bytes are not claimed fresh/current. Website/Sleeper values cannot substitute.",
+    "source_permission": "Use existing source routes and permitted owner handoffs only, no credentials/new collector/source spending inferred."
+  },
+  "durable_recipient": {
+    "state": "UNBOUND",
+    "private_source_model_query": "Approved actual private route needed before invocation; local fsync is not offhost durability.",
+    "permitted_typed_public": "B existing GitHub EXPORT_INDEX and reviewed typed envelope route; actual immutable reference/server proof only after genuine issue."
+  },
+  "expected_cases": {
+    "state": "PLAN_READY_ACTUAL_FREEZE_NOT_CREATED",
+    "count": null,
+    "source": "Actual qualified canonical current board/query packet with exact native identity bridge, after common owner admission.",
+    "rule": "Outcome-independent eligible role/product cases fixed before deadline; preserve unknown/unavailable/stale/late and unsupported category states. No expected identities invented from old/early board."
+  },
+  "other_review_accounts": {
+    "B_checks_A_C_live": "C proposed B-PACKET-CHECK35CPU/540wall percycle is separate and ungranted in received records; cannot use C15reviewofB, historical30, Bproducer75 or oldDEN25 for it.",
+    "historical_C_rows": "Cdata-local B-authored assertions under separate30/180 if actual authority bound; reuse two prepared8.58/8.44MB decoded witnesses. B receipt review is not independent opening of inaccessible originals.",
+    "routine_current_review": "PR27 code/two-real-case and migration/reporting checks run under existing read-only audit/integration authority, not future proposal accounts."
+  },
+  "single_remaining_binding": "C/Website/B bind one actual adoption/account/current-source-and-approved-retention/current-adapter receipt covering the chosen cohort. Do not start a fit hoping suppliers or an account appear.",
+  "packet": "NO_PACKET",
+  "new_fits": 0,
+  "new_forecasts": 0,
+  "automatic_future_attendance": false,
+  "new_scheduler": false
+}

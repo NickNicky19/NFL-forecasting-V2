@@ -1,0 +1,11 @@
+# B independent contract review — requested W1–12 strength study
+
+**The new full W1–12 protocol has not been delivered in the bounded source view reviewed here.** The actual reopened main bodies at `6894e30222fd6523c31a4bcc726deadd91375fb3` describe an older, one-week W12 study. This is a specific missing contract, not a global scientific PASS or evidence that supported W12 calculations cannot be reviewed.
+
+The opened W12 registration fixes alpha 0, 0.5 and 1, exact-base/native-Python rounding, separate immutable/raw-provider references, a pass-INT MAE primary and game-cluster descriptive uncertainty. It explicitly labels the 837-player board roster as a proxy; **event-membership repair is excluded**. Its single pre-slate Top 12 and ordered first-six are not a full-week sequential replay. Original quote clocks and offer classification remain unknown. Reading owner declarations does not independently validate source clocks, outcomes, factor regeneration, list membership or served values.
+
+The full-period successor still needs the exact W1–12 protocol and week/view inventory, retained W1–3 original search, source/control lanes, outcome-free origin and primary-book rules, direction-free opportunity identities, exact selector versions, full boards and own arm histories, complete outcome bindings and missingness, unique-player-game weighting/equal-week sensitivity and whole-week ticket treatment. Missing originals or authentic source vintages must stay missing. Later code may be backtested; later information cannot become historically available.
+
+All twelve category states remain visible: the ten numerical factor targets are pass_yd, pass_td, pass_cmp, pass_att, pass_int, rush_yd, rush_att, rec, rec_yd and rush_rec_yd. Anytime TD bypasses the factor; exact chart PPR is unsupported here. All strength products remain SHADOW; no old or new accuracy result is certified by this contract-only review.
+
+Exact body commitments, twelve actionable findings and scope are in [CONTRACT_REVIEW_V1.json](CONTRACT_REVIEW_V1.json). The first three actual opened body hashes independently match the delivered W12 result index. This does not validate every body listed by that index. Root's separate actual W12 result-body calculations must be reported on their own evidence.

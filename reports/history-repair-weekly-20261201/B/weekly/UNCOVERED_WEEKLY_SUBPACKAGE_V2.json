@@ -1,0 +1,104 @@
+{
+  "id": "B-WEEKLY-TWO-CYCLE-UNCOVERED-SUBPACKAGE-v2",
+  "state": "PLANNING_REQUEST_NOT_A_GRANT",
+  "route": "C single consolidated package; not separate balance transfer",
+  "scope": "Two consecutive supported weekly cycles, existing frozen B nominees only; no new algorithm/feature/threshold search. Account allocation/current sources/retention needed before numerical invocation.",
+  "cycles": 2,
+  "per_cycle": {
+    "CPU_seconds": 90,
+    "controlled_wall_seconds": 600,
+    "reserve_included_CPU_wall": [
+      30,
+      180
+    ],
+    "max_fit_attempts": 13,
+    "max_threads": 2,
+    "RSS_bytes": 2147483648,
+    "peak_private_bytes": 268435456,
+    "retained_private_bytes": 67108864,
+    "public_safe_bytes": 33554432,
+    "maximum_owner_handoff_body_reads": 33,
+    "maximum_metadata_reads": 4,
+    "maximum_input_body_bytes": 33554432,
+    "body_read_reservation": {
+      "query_packet": 1,
+      "source_bodies": 8,
+      "models_or_safe_replay_records": 13,
+      "policy_code_contracts": 4,
+      "outputs_proofs_readbacks": 7
+    },
+    "role_accounts_included_in_total": {
+      "B_producer": {
+        "CPU_seconds": 75,
+        "controlled_wall_seconds": 510,
+        "completion_reserve_included_CPU_wall": [
+          20,
+          120
+        ],
+        "handoff_body_reads": 31,
+        "metadata_reads": 3
+      },
+      "separate_reviewer_and_common_grading_owner": {
+        "CPU_seconds": 15,
+        "controlled_wall_seconds": 90,
+        "completion_reserve_included_CPU_wall": [
+          10,
+          60
+        ],
+        "handoff_body_reads": 2,
+        "metadata_reads": 1
+      },
+      "rules": "Joint requested cycle ceilings only:75+15=90 and510+90=600, reserves20+10=30/120+60=180. Bound actual named separate reviewer/account before launch. No existing B/C balance is transferred. Reviewer stage is delivered-output/metadata and later canonical grading, not private fit reproduction. Controlled wall is active worker time, not calendar time until outcomes. Website release uses separately valid owner authority or stays SHADOW."
+    }
+  },
+  "cumulative": {
+    "CPU_seconds": 180,
+    "controlled_wall_seconds": 1200,
+    "max_fit_attempts": 26,
+    "public_safe_bytes": 67108864,
+    "maximum_owner_handoff_body_reads": 66,
+    "maximum_metadata_reads": 8,
+    "maximum_input_body_bytes": 67108864
+  },
+  "sources": "Zero new collector or NFL/price collection. At most33 permitted existing-owner handoff bodies/4metadata reads per cycle (32MiB input), with exact bodies/locators/hashes and retention rights bound by C/Website before launch. Actual fewer inputs remain fewer; no replacement route or bulk archive search.",
+  "renewal": "After two consecutive cycles or any binding/resource failure; preserve failures and unused balances, no automatic extension.",
+  "cost_basis": [
+    {
+      "source": "reports/continuation-20261030c/strict-hgb-future-v1/RUN_RECEIPT.json",
+      "fits": 21,
+      "views": 3193,
+      "CPU": 4.037578713,
+      "wall": 3.2598501430002216,
+      "RSS": 182538240,
+      "private_bytes": 1648832,
+      "limit": "W8-only fixed query/source adapter cannot be relabeled a current runner"
+    },
+    {
+      "source": "reports/information-first-20261112-01/B/current-conditional-shadow-v1/CAPTURE_RECEIPT_V1.json",
+      "fits": 2,
+      "conditional_forecasts": 8,
+      "CPU": 2.158755671,
+      "wall": 1.9627020260013524,
+      "RSS": 295575552,
+      "limit": "Late W10 one-use conditional forecast-only; not W12 or current."
+    }
+  ],
+  "dependencies": [
+    "Current source/query bytes, clocks/identity/freshness and approved durable retention",
+    "C/Website common deadline + reviewer/account",
+    "Exact current model reuse compatibility or original-policy weekly fit with safe serializer",
+    "Model-specific code still hardbound W8 must receive narrow current adapter validation before use; no schema relabel"
+  ],
+  "independent_review": "Separate reviewer of B and review allocation must be inside C consolidated measured package; B self-check not independent.",
+  "completion": "Expected cases predeadline, immutable original current outputs/server readback, forecast-only where offers missing, all unavailable/late cells retained, C canonical grading after outcomes, website exact policy intake only under its own admission.",
+  "supersedes": "UNCOVERED_WEEKLY_SUBPACKAGE_V1.json; ungranted proposal, not an added allowance",
+  "fit_accounting": {
+    "ten_nonempirical_primary_models": 10,
+    "rec_yd_empirical": 0,
+    "pass_td_HGB_challenger": 1,
+    "pass_cmp_direct_GLM_challenger": 1,
+    "required_B0_companion_for_FTN_B2_fallback": 1,
+    "total_fresh_per_cycle": 13,
+    "rule": "One registered procedure/target model, not separate player/role fits; failures count. Current compatible reuse not proved. CPU/wall/reserves unchanged; no new method or extra fit beyond frozen path."
+  }
+}
